@@ -100,6 +100,15 @@ def bodentransponder(hexcode: str) -> bool:
     return _boden_laden().get(hexcode, 0) > 1200
 
 
+def orte_aussen() -> list:
+    """Ortschaften in Südbaden und im Elsass (nur für Ortsangaben, nicht für die Karte)."""
+    try:
+        with open(os.path.join(HIER, "karte", "orte_aussen.json"), encoding="utf-8") as f:
+            return [(o["name"], o["lat"], o["lon"]) for o in json.load(f)["orte"]]
+    except (OSError, ValueError, KeyError):
+        return []
+
+
 def _ort(lat, lon) -> str:
     global _orte
     if _orte is None:
@@ -110,6 +119,7 @@ def _ort(lat, lon) -> str:
                     [(g["name"], g["lat"], g["lon"]) for g in d["gipfel"]]
         except (OSError, ValueError, KeyError):
             _orte = []
+        _orte += orte_aussen()
     if not _orte:
         return ""
     n, la, lo = min(_orte, key=lambda o: _km(lat, lon, o[1], o[2]))

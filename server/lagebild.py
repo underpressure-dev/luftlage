@@ -57,7 +57,13 @@ def ist_heli(a) -> bool:
 
 
 def ist_rega(a) -> bool:
-    return (a.get("flight") or "").upper().startswith("REGA")
+    """Rettungshelikopter: Rega (Schweiz) oder Christoph (deutsche Luftrettung, ICAO CHX)."""
+    cs = (a.get("flight") or "").upper().replace(" ", "")
+    return cs.startswith(("REGA", "CHRISTOPH")) or (cs.startswith("CHX") and cs[3:4].isdigit())
+
+
+def rettung_titel(a) -> str:
+    return "REGA IM EINSATZ" if (a.get("flight") or "").upper().startswith("REGA") else "LUFTRETTUNG IM EINSATZ"
 
 
 def stumm(a) -> bool:
@@ -136,7 +142,10 @@ def _platzname(p) -> str:
     if p["art"] == "spital":
         return _spital_kurz(p["name"])
     if p["art"] == "rega":
-        return p["name"] if "Rega" in p["name"] else f"Rega-Basis {_ort_kurz(p['lat'], p['lon'])}"
+        if re.fullmatch(r"Rega-Basis \S.*|Christoph\w* \d+.*", p["name"]):
+            return p["name"]
+        ort = _ort_kurz(p["lat"], p["lon"]).removeprefix("Raum ")
+        return f"Rega-Basis {ort}" if re.search(r"rega", p["name"], re.I) else f"Luftrettung {ort}"
     if p["art"] == "basis":
         n = re.sub(r"\s*\b(Heliport|Héliport|Eliporto)\b\s*", " ", p["name"]).strip()
         if n and len(n) <= 24:
@@ -154,6 +163,7 @@ def _ort_kurz(lat, lon) -> str:
                 d = [(o["name"], o["lat"], o["lon"]) for o in json.load(f)["orte"]]
         except (OSError, ValueError, KeyError):
             d = []
+        d += ereignisse.orte_aussen()
         ereignisse._ortschaften = d
     if not d:
         return ""
@@ -655,7 +665,7 @@ def alarm(cfg: dict, ac: list | None = None) -> dict | None:
                 f"IN {max(1, round(u['min']))} MIN, {u['km']:.1f} KM".replace(".", ",") if u["min"] > 0.4
                 else f"{u['jetzt_km']:.1f} KM".replace(".", ","))
             kand.append({"prio": 6 + (0.5 if ist_rega(a) else 0), "art": "heli", "fokus": a, "partner": [],
-                         "titel": "REGA IM EINSATZ" if ist_rega(a) else "HELIKOPTER GANZ NAH",
+                         "titel": rettung_titel(a) if ist_rega(a) else "HELIKOPTER GANZ NAH",
                          "zeile": f"{kurzname(a).upper()} {name(a)}  ·  {wann}", "ueberflug": u})
     for a in nah:
         if a.get("ground") or not ist_jet(a):

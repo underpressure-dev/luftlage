@@ -38,7 +38,7 @@ AIRLINES = {
     "LOT": "LOT Polish Airlines", "AEE": "Aegean Airlines", "ELY": "El Al", "SIA": "Singapore Airlines",
     "CPA": "Cathay Pacific", "UAL": "United Airlines", "DAL": "Delta Air Lines", "AAL": "American Airlines",
     "ACA": "Air Canada", "FDX": "FedEx", "UPS": "UPS", "BCS": "European Air Transport (DHL)",
-    "REGA": "Rega",
+    "REGA": "Rega", "CHX": "Luftrettung Christoph",
 }
 
 # Schweizer Militärkennzeichen: Buchstabe, Bindestrich, Zahl (J-5011, A-101, T-312, V-612)
@@ -53,6 +53,8 @@ def airline(callsign: str) -> str:
     cs = (callsign or "").upper()
     if cs.startswith("REGA"):
         return "Rega"
+    if cs.startswith("CHRISTOPH"):
+        return "Luftrettung Christoph"
     m = re.match(r"^([A-Z]{3})\d", cs)
     return AIRLINES.get(m.group(1), "") if m else ""
 

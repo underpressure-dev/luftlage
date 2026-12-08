@@ -1,0 +1,10139 @@
+{
+"quelle": "OpenStreetMap-Mitwirkende, ODbL",
+"orte": [
+{
+"name": "Alpirsbach",
+"art": "town",
+"lat": 48.3456,
+"lon": 8.40331
+},
+{
+"name": "Littenweiler",
+"art": "village",
+"lat": 47.97732,
+"lon": 7.89611
+},
+{
+"name": "Günterstal",
+"art": "village",
+"lat": 47.96589,
+"lon": 7.85591
+},
+{
+"name": "Kappel",
+"art": "village",
+"lat": 47.96467,
+"lon": 7.9087
+},
+{
+"name": "Ebnet",
+"art": "village",
+"lat": 47.98598,
+"lon": 7.90384
+},
+{
+"name": "Mulhouse",
+"art": "city",
+"lat": 47.74672,
+"lon": 7.33899
+},
+{
+"name": "Valentigney",
+"art": "town",
+"lat": 47.46229,
+"lon": 6.83088
+},
+{
+"name": "Wittelsheim",
+"art": "town",
+"lat": 47.80911,
+"lon": 7.24024
+},
+{
+"name": "Kingersheim",
+"art": "town",
+"lat": 47.7923,
+"lon": 7.33869
+},
+{
+"name": "Cernay",
+"art": "town",
+"lat": 47.80868,
+"lon": 7.17877
+},
+{
+"name": "Audincourt",
+"art": "town",
+"lat": 47.48198,
+"lon": 6.84137
+},
+{
+"name": "Wittenheim",
+"art": "town",
+"lat": 47.80808,
+"lon": 7.33737
+},
+{
+"name": "Rixheim",
+"art": "town",
+"lat": 47.7442,
+"lon": 7.39688
+},
+{
+"name": "Sélestat",
+"art": "town",
+"lat": 48.25944,
+"lon": 7.45422
+},
+{
+"name": "Saint-Dié-des-Vosges",
+"art": "town",
+"lat": 48.28723,
+"lon": 6.94744
+},
+{
+"name": "Riedisheim",
+"art": "town",
+"lat": 47.74925,
+"lon": 7.36829
+},
+{
+"name": "Belfort",
+"art": "city",
+"lat": 47.63796,
+"lon": 6.86289
+},
+{
+"name": "Illzach",
+"art": "town",
+"lat": 47.78158,
+"lon": 7.34718
+},
+{
+"name": "Guebwiller",
+"art": "town",
+"lat": 47.90946,
+"lon": 7.21133
+},
+{
+"name": "Saint-Louis",
+"art": "town",
+"lat": 47.58605,
+"lon": 7.56158
+},
+{
+"name": "Ruelisheim",
+"art": "village",
+"lat": 47.82595,
+"lon": 7.35822
+},
+{
+"name": "Soultzmatt",
+"art": "village",
+"lat": 47.96211,
+"lon": 7.23893
+},
+{
+"name": "Orbey",
+"art": "village",
+"lat": 48.12725,
+"lon": 7.16222
+},
+{
+"name": "Vieux-Charmont",
+"art": "village",
+"lat": 47.52374,
+"lon": 6.83931
+},
+{
+"name": "Bollwiller",
+"art": "village",
+"lat": 47.86006,
+"lon": 7.26237
+},
+{
+"name": "Exincourt",
+"art": "village",
+"lat": 47.5009,
+"lon": 6.83595
+},
+{
+"name": "Moyenmoutier",
+"art": "village",
+"lat": 48.37946,
+"lon": 6.91285
+},
+{
+"name": "Châtenois-les-Forges",
+"art": "village",
+"lat": 47.5582,
+"lon": 6.84972
+},
+{
+"name": "Rouffach",
+"art": "village",
+"lat": 47.95691,
+"lon": 7.29941
+},
+{
+"name": "Bartenheim",
+"art": "village",
+"lat": 47.63549,
+"lon": 7.47664
+},
+{
+"name": "La Bresse",
+"art": "village",
+"lat": 48.00663,
+"lon": 6.87669
+},
+{
+"name": "Fessenheim",
+"art": "village",
+"lat": 47.91544,
+"lon": 7.53602
+},
+{
+"name": "Staffelfelden",
+"art": "village",
+"lat": 47.827,
+"lon": 7.25522
+},
+{
+"name": "Seloncourt",
+"art": "village",
+"lat": 47.46166,
+"lon": 6.85929
+},
+{
+"name": "Sainte-Marie-aux-Mines",
+"art": "village",
+"lat": 48.24767,
+"lon": 7.18512
+},
+{
+"name": "Hirsingue",
+"art": "village",
+"lat": 47.58636,
+"lon": 7.25338
+},
+{
+"name": "Hégenheim",
+"art": "village",
+"lat": 47.56247,
+"lon": 7.52617
+},
+{
+"name": "Scherwiller",
+"art": "village",
+"lat": 48.28616,
+"lon": 7.41954
+},
+{
+"name": "Vieux-Thann",
+"art": "village",
+"lat": 47.80708,
+"lon": 7.1217
+},
+{
+"name": "Beaucourt",
+"art": "village",
+"lat": 47.48514,
+"lon": 6.92564
+},
+{
+"name": "Thann",
+"art": "town",
+"lat": 47.8101,
+"lon": 7.1021
+},
+{
+"name": "Rhinau",
+"art": "village",
+"lat": 48.3181,
+"lon": 7.70549
+},
+{
+"name": "Pfastatt",
+"art": "town",
+"lat": 47.76974,
+"lon": 7.30251
+},
+{
+"name": "Kembs",
+"art": "village",
+"lat": 47.68956,
+"lon": 7.50481
+},
+{
+"name": "Danjoutin",
+"art": "village",
+"lat": 47.61852,
+"lon": 6.86283
+},
+{
+"name": "Lutterbach",
+"art": "village",
+"lat": 47.75998,
+"lon": 7.28136
+},
+{
+"name": "Munster",
+"art": "town",
+"lat": 48.04086,
+"lon": 7.13716
+},
+{
+"name": "Sausheim",
+"art": "village",
+"lat": 47.78799,
+"lon": 7.37209
+},
+{
+"name": "Kaysersberg",
+"art": "village",
+"lat": 48.13934,
+"lon": 7.26133
+},
+{
+"name": "Châtenois",
+"art": "village",
+"lat": 48.27255,
+"lon": 7.40137
+},
+{
+"name": "Bavilliers",
+"art": "village",
+"lat": 47.62207,
+"lon": 6.83476
+},
+{
+"name": "Habsheim",
+"art": "village",
+"lat": 47.72866,
+"lon": 7.41648
+},
+{
+"name": "Issenheim",
+"art": "village",
+"lat": 47.90241,
+"lon": 7.25347
+},
+{
+"name": "Saint-Amarin",
+"art": "village",
+"lat": 47.87303,
+"lon": 7.0317
+},
+{
+"name": "Grandvillars",
+"art": "village",
+"lat": 47.53798,
+"lon": 6.97695
+},
+{
+"name": "Giromagny",
+"art": "village",
+"lat": 47.74186,
+"lon": 6.82518
+},
+{
+"name": "Wintzenheim",
+"art": "village",
+"lat": 48.07245,
+"lon": 7.29255
+},
+{
+"name": "Gerstheim",
+"art": "village",
+"lat": 48.38037,
+"lon": 7.70184
+},
+{
+"name": "Bitschwiller-lès-Thann",
+"art": "village",
+"lat": 47.82928,
+"lon": 7.07909
+},
+{
+"name": "Étival-Clairefontaine",
+"art": "village",
+"lat": 48.36407,
+"lon": 6.86522
+},
+{
+"name": "Sochaux",
+"art": "village",
+"lat": 47.51386,
+"lon": 6.83053
+},
+{
+"name": "Raon-l'Étape",
+"art": "village",
+"lat": 48.40698,
+"lon": 6.84372
+},
+{
+"name": "Marckolsheim",
+"art": "village",
+"lat": 48.16544,
+"lon": 7.54442
+},
+{
+"name": "Senones",
+"art": "village",
+"lat": 48.39515,
+"lon": 6.98165
+},
+{
+"name": "Village-Neuf",
+"art": "village",
+"lat": 47.60548,
+"lon": 7.56968
+},
+{
+"name": "Baldersheim",
+"art": "village",
+"lat": 47.8007,
+"lon": 7.37823
+},
+{
+"name": "Turckheim",
+"art": "village",
+"lat": 48.08782,
+"lon": 7.27801
+},
+{
+"name": "Grand-Charmont",
+"art": "village",
+"lat": 47.52758,
+"lon": 6.82303
+},
+{
+"name": "Cornimont",
+"art": "village",
+"lat": 47.96393,
+"lon": 6.83976
+},
+{
+"name": "Morschwiller-le-Bas",
+"art": "village",
+"lat": 47.73655,
+"lon": 7.27067
+},
+{
+"name": "Ribeauvillé",
+"art": "village",
+"lat": 48.19246,
+"lon": 7.32489
+},
+{
+"name": "Essert",
+"art": "village",
+"lat": 47.63236,
+"lon": 6.81762
+},
+{
+"name": "Huttenheim",
+"art": "village",
+"lat": 48.35898,
+"lon": 7.58072
+},
+{
+"name": "Horbourg-Wihr",
+"art": "village",
+"lat": 48.08058,
+"lon": 7.40024
+},
+{
+"name": "Blotzheim",
+"art": "village",
+"lat": 47.60141,
+"lon": 7.49665
+},
+{
+"name": "Lapoutroie",
+"art": "village",
+"lat": 48.15332,
+"lon": 7.17024
+},
+{
+"name": "Buhl",
+"art": "village",
+"lat": 47.92775,
+"lon": 7.18846
+},
+{
+"name": "Ensisheim",
+"art": "village",
+"lat": 47.86652,
+"lon": 7.35291
+},
+{
+"name": "Fraize",
+"art": "village",
+"lat": 48.18635,
+"lon": 7.00221
+},
+{
+"name": "Benfeld",
+"art": "town",
+"lat": 48.37073,
+"lon": 7.59524
+},
+{
+"name": "Pulversheim",
+"art": "village",
+"lat": 47.83591,
+"lon": 7.30298
+},
+{
+"name": "Anould",
+"art": "village",
+"lat": 48.1851,
+"lon": 6.94693
+},
+{
+"name": "Sainte-Marguerite",
+"art": "village",
+"lat": 48.26849,
+"lon": 6.97887
+},
+{
+"name": "Offemont",
+"art": "village",
+"lat": 47.66099,
+"lon": 6.87575
+},
+{
+"name": "Altkirch",
+"art": "village",
+"lat": 47.62382,
+"lon": 7.24015
+},
+{
+"name": "Biesheim",
+"art": "village",
+"lat": 48.04085,
+"lon": 7.54486
+},
+{
+"name": "Volgelsheim",
+"art": "village",
+"lat": 48.01648,
+"lon": 7.54712
+},
+{
+"name": "Valdoie",
+"art": "village",
+"lat": 47.66516,
+"lon": 6.84138
+},
+{
+"name": "Erstein",
+"art": "town",
+"lat": 48.42274,
+"lon": 7.66326
+},
+{
+"name": "Neuf-Brisach",
+"art": "village",
+"lat": 48.01768,
+"lon": 7.52828
+},
+{
+"name": "Huningue",
+"art": "village",
+"lat": 47.59415,
+"lon": 7.57946
+},
+{
+"name": "Masevaux",
+"art": "village",
+"lat": 47.77495,
+"lon": 6.99583
+},
+{
+"name": "Sierentz",
+"art": "village",
+"lat": 47.65362,
+"lon": 7.45339
+},
+{
+"name": "Eimeldingen",
+"art": "village",
+"lat": 47.63219,
+"lon": 7.59549
+},
+{
+"name": "Kandern",
+"art": "town",
+"lat": 47.7147,
+"lon": 7.66109
+},
+{
+"name": "Lörrach",
+"art": "town",
+"lat": 47.61209,
+"lon": 7.66072
+},
+{
+"name": "Haltingen",
+"art": "village",
+"lat": 47.61525,
+"lon": 7.61636
+},
+{
+"name": "Weil am Rhein",
+"art": "town",
+"lat": 47.59328,
+"lon": 7.61161
+},
+{
+"name": "Efringen-Kirchen",
+"art": "village",
+"lat": 47.65564,
+"lon": 7.56517
+},
+{
+"name": "Märkt",
+"art": "village",
+"lat": 47.62484,
+"lon": 7.58139
+},
+{
+"name": "Schopfheim",
+"art": "town",
+"lat": 47.65005,
+"lon": 7.8217
+},
+{
+"name": "Todtmoos",
+"art": "village",
+"lat": 47.73874,
+"lon": 8.00136
+},
+{
+"name": "Langenau",
+"art": "village",
+"lat": 47.65801,
+"lon": 7.79997
+},
+{
+"name": "Hasel",
+"art": "village",
+"lat": 47.65261,
+"lon": 7.89697
+},
+{
+"name": "Dossenbach",
+"art": "village",
+"lat": 47.61516,
+"lon": 7.85727
+},
+{
+"name": "Schluchsee",
+"art": "village",
+"lat": 47.81859,
+"lon": 8.17704
+},
+{
+"name": "Umkirch",
+"art": "village",
+"lat": 48.03356,
+"lon": 7.76491
+},
+{
+"name": "Höchenschwand",
+"art": "village",
+"lat": 47.73544,
+"lon": 8.16599
+},
+{
+"name": "St. Blasien",
+"art": "town",
+"lat": 47.76021,
+"lon": 8.13143
+},
+{
+"name": "Görwihl",
+"art": "village",
+"lat": 47.64116,
+"lon": 8.07849
+},
+{
+"name": "Zell im Wiesental",
+"art": "town",
+"lat": 47.70802,
+"lon": 7.85228
+},
+{
+"name": "Mambach",
+"art": "village",
+"lat": 47.72795,
+"lon": 7.87816
+},
+{
+"name": "Atzenbach",
+"art": "village",
+"lat": 47.71404,
+"lon": 7.87198
+},
+{
+"name": "Rümmingen",
+"art": "village",
+"lat": 47.64196,
+"lon": 7.64293
+},
+{
+"name": "Todtnau",
+"art": "town",
+"lat": 47.83034,
+"lon": 7.94524
+},
+{
+"name": "Ötlingen",
+"art": "village",
+"lat": 47.62277,
+"lon": 7.6247
+},
+{
+"name": "Untertüllingen",
+"art": "village",
+"lat": 47.60263,
+"lon": 7.64443
+},
+{
+"name": "St. Ulrich",
+"art": "village",
+"lat": 47.90844,
+"lon": 7.83746
+},
+{
+"name": "Münstertal",
+"art": "village",
+"lat": 47.85553,
+"lon": 7.78298
+},
+{
+"name": "Mappach",
+"art": "village",
+"lat": 47.68257,
+"lon": 7.59826
+},
+{
+"name": "Wintersweiler",
+"art": "village",
+"lat": 47.67413,
+"lon": 7.5679
+},
+{
+"name": "Bamlach",
+"art": "village",
+"lat": 47.7173,
+"lon": 7.54735
+},
+{
+"name": "Rheinweiler",
+"art": "village",
+"lat": 47.71029,
+"lon": 7.53295
+},
+{
+"name": "Kleinkems",
+"art": "village",
+"lat": 47.68621,
+"lon": 7.52357
+},
+{
+"name": "Istein",
+"art": "village",
+"lat": 47.65848,
+"lon": 7.53962
+},
+{
+"name": "Bad Krozingen",
+"art": "town",
+"lat": 47.91591,
+"lon": 7.69998
+},
+{
+"name": "Rüßwihl",
+"art": "village",
+"lat": 47.63113,
+"lon": 8.0703
+},
+{
+"name": "Niederwihl",
+"art": "village",
+"lat": 47.61952,
+"lon": 8.07312
+},
+{
+"name": "Oberwihl",
+"art": "village",
+"lat": 47.62116,
+"lon": 8.04817
+},
+{
+"name": "Segeten",
+"art": "village",
+"lat": 47.66044,
+"lon": 8.026
+},
+{
+"name": "Strittmatt",
+"art": "village",
+"lat": 47.6647,
+"lon": 8.04711
+},
+{
+"name": "Hugstetten",
+"art": "village",
+"lat": 48.05337,
+"lon": 7.78135
+},
+{
+"name": "Haigerloch",
+"art": "town",
+"lat": 48.36752,
+"lon": 8.79851
+},
+{
+"name": "Brombach",
+"art": "village",
+"lat": 47.63456,
+"lon": 7.69252
+},
+{
+"name": "Höllstein",
+"art": "village",
+"lat": 47.63954,
+"lon": 7.74814
+},
+{
+"name": "Degerfelden",
+"art": "village",
+"lat": 47.57174,
+"lon": 7.74564
+},
+{
+"name": "Egringen",
+"art": "village",
+"lat": 47.66439,
+"lon": 7.59847
+},
+{
+"name": "Schallbach",
+"art": "village",
+"lat": 47.6552,
+"lon": 7.62623
+},
+{
+"name": "Schenkenzell",
+"art": "village",
+"lat": 48.31056,
+"lon": 8.37179
+},
+{
+"name": "Trois-Épis",
+"art": "village",
+"lat": 48.09987,
+"lon": 7.23107
+},
+{
+"name": "Dunningen",
+"art": "village",
+"lat": 48.21215,
+"lon": 8.50691
+},
+{
+"name": "Heuweiler",
+"art": "village",
+"lat": 48.05475,
+"lon": 7.90561
+},
+{
+"name": "Gailingen am Hochrhein",
+"art": "village",
+"lat": 47.69679,
+"lon": 8.75502
+},
+{
+"name": "Erzingen",
+"art": "village",
+"lat": 47.65733,
+"lon": 8.42159
+},
+{
+"name": "Gottmadingen",
+"art": "village",
+"lat": 47.73401,
+"lon": 8.77634
+},
+{
+"name": "Randegg",
+"art": "village",
+"lat": 47.72148,
+"lon": 8.75293
+},
+{
+"name": "Gottenheim",
+"art": "village",
+"lat": 48.05029,
+"lon": 7.72617
+},
+{
+"name": "Bötzingen",
+"art": "village",
+"lat": 48.07131,
+"lon": 7.7185
+},
+{
+"name": "Buchheim",
+"art": "village",
+"lat": 48.06195,
+"lon": 7.77844
+},
+{
+"name": "Geschwend",
+"art": "village",
+"lat": 47.80445,
+"lon": 7.93897
+},
+{
+"name": "Hogschür",
+"art": "village",
+"lat": 47.64784,
+"lon": 8.01596
+},
+{
+"name": "Hofsgrund",
+"art": "village",
+"lat": 47.90095,
+"lon": 7.8981
+},
+{
+"name": "Schlatt am Randen",
+"art": "village",
+"lat": 47.76956,
+"lon": 8.70179
+},
+{
+"name": "Inzlingen",
+"art": "village",
+"lat": 47.58876,
+"lon": 7.68695
+},
+{
+"name": "Rührberg",
+"art": "village",
+"lat": 47.56957,
+"lon": 7.7028
+},
+{
+"name": "Auggen",
+"art": "village",
+"lat": 47.78643,
+"lon": 7.59705
+},
+{
+"name": "Oberndorf am Neckar",
+"art": "town",
+"lat": 48.29086,
+"lon": 8.57112
+},
+{
+"name": "Bochingen",
+"art": "village",
+"lat": 48.30021,
+"lon": 8.61706
+},
+{
+"name": "Boll",
+"art": "village",
+"lat": 48.30065,
+"lon": 8.59822
+},
+{
+"name": "Wollbach",
+"art": "village",
+"lat": 47.67026,
+"lon": 7.6533
+},
+{
+"name": "Gütenbach",
+"art": "village",
+"lat": 48.04545,
+"lon": 8.13816
+},
+{
+"name": "Bleibach",
+"art": "village",
+"lat": 48.12246,
+"lon": 8.00838
+},
+{
+"name": "Simonswald",
+"art": "village",
+"lat": 48.10016,
+"lon": 8.05547
+},
+{
+"name": "Adelhausen",
+"art": "village",
+"lat": 47.61361,
+"lon": 7.75956
+},
+{
+"name": "Minseln",
+"art": "village",
+"lat": 47.60142,
+"lon": 7.79056
+},
+{
+"name": "Beuggen",
+"art": "village",
+"lat": 47.58238,
+"lon": 7.80611
+},
+{
+"name": "Nordschwaben",
+"art": "village",
+"lat": 47.61879,
+"lon": 7.81789
+},
+{
+"name": "Wiechs",
+"art": "village",
+"lat": 47.63668,
+"lon": 7.81329
+},
+{
+"name": "Maulburg",
+"art": "village",
+"lat": 47.64153,
+"lon": 7.77951
+},
+{
+"name": "Fluorn",
+"art": "village",
+"lat": 48.29982,
+"lon": 8.48938
+},
+{
+"name": "St. Nikolaus",
+"art": "village",
+"lat": 48.01294,
+"lon": 7.72506
+},
+{
+"name": "Opfingen",
+"art": "village",
+"lat": 48.00084,
+"lon": 7.71699
+},
+{
+"name": "Dauchingen",
+"art": "village",
+"lat": 48.09032,
+"lon": 8.55041
+},
+{
+"name": "Kippenheim",
+"art": "village",
+"lat": 48.29522,
+"lon": 7.8236
+},
+{
+"name": "Orschweier",
+"art": "village",
+"lat": 48.27707,
+"lon": 7.79827
+},
+{
+"name": "Altdorf",
+"art": "village",
+"lat": 48.26635,
+"lon": 7.81295
+},
+{
+"name": "Ettenheim",
+"art": "town",
+"lat": 48.25523,
+"lon": 7.81349
+},
+{
+"name": "Wildersbach",
+"art": "village",
+"lat": 48.43778,
+"lon": 7.22389
+},
+{
+"name": "Natzwiller",
+"art": "village",
+"lat": 48.43875,
+"lon": 7.25449
+},
+{
+"name": "Solbach",
+"art": "village",
+"lat": 48.42753,
+"lon": 7.20169
+},
+{
+"name": "Fouday",
+"art": "village",
+"lat": 48.42175,
+"lon": 7.18677
+},
+{
+"name": "Bellefosse",
+"art": "village",
+"lat": 48.40202,
+"lon": 7.21765
+},
+{
+"name": "Belmont",
+"art": "village",
+"lat": 48.40959,
+"lon": 7.23486
+},
+{
+"name": "Barr",
+"art": "village",
+"lat": 48.40887,
+"lon": 7.44928
+},
+{
+"name": "Albé",
+"art": "village",
+"lat": 48.35657,
+"lon": 7.31942
+},
+{
+"name": "Andlau",
+"art": "village",
+"lat": 48.38652,
+"lon": 7.41774
+},
+{
+"name": "Artolsheim",
+"art": "village",
+"lat": 48.20918,
+"lon": 7.57383
+},
+{
+"name": "Baldenheim",
+"art": "village",
+"lat": 48.23822,
+"lon": 7.53809
+},
+{
+"name": "Bassemberg",
+"art": "village",
+"lat": 48.33485,
+"lon": 7.28394
+},
+{
+"name": "Bernardvillé",
+"art": "village",
+"lat": 48.37178,
+"lon": 7.40379
+},
+{
+"name": "Bindernheim",
+"art": "village",
+"lat": 48.28283,
+"lon": 7.61177
+},
+{
+"name": "Blienschwiller",
+"art": "village",
+"lat": 48.3418,
+"lon": 7.41856
+},
+{
+"name": "Bolsenheim",
+"art": "village",
+"lat": 48.41962,
+"lon": 7.60995
+},
+{
+"name": "Boofzheim",
+"art": "village",
+"lat": 48.33233,
+"lon": 7.68053
+},
+{
+"name": "Bœsenbiesen",
+"art": "village",
+"lat": 48.22765,
+"lon": 7.56358
+},
+{
+"name": "Bourg-Bruche",
+"art": "village",
+"lat": 48.35878,
+"lon": 7.13507
+},
+{
+"name": "Bourgheim",
+"art": "village",
+"lat": 48.41859,
+"lon": 7.49336
+},
+{
+"name": "Bootzheim",
+"art": "village",
+"lat": 48.18822,
+"lon": 7.57114
+},
+{
+"name": "Breitenbach",
+"art": "village",
+"lat": 48.3658,
+"lon": 7.29304
+},
+{
+"name": "Breitenau",
+"art": "village",
+"lat": 48.32753,
+"lon": 7.29276
+},
+{
+"name": "Colroy-la-Roche",
+"art": "village",
+"lat": 48.38953,
+"lon": 7.18119
+},
+{
+"name": "Daubensand",
+"art": "village",
+"lat": 48.34772,
+"lon": 7.72256
+},
+{
+"name": "Diebolsheim",
+"art": "village",
+"lat": 48.29006,
+"lon": 7.66379
+},
+{
+"name": "Dambach-la-Ville",
+"art": "village",
+"lat": 48.32366,
+"lon": 7.42495
+},
+{
+"name": "Dieffenbach-au-Val",
+"art": "village",
+"lat": 48.31536,
+"lon": 7.32617
+},
+{
+"name": "Dieffenthal",
+"art": "village",
+"lat": 48.30923,
+"lon": 7.41906
+},
+{
+"name": "Ebersmunster",
+"art": "village",
+"lat": 48.31105,
+"lon": 7.52566
+},
+{
+"name": "Ebersheim",
+"art": "village",
+"lat": 48.30398,
+"lon": 7.50144
+},
+{
+"name": "Epfig",
+"art": "village",
+"lat": 48.35972,
+"lon": 7.46389
+},
+{
+"name": "Eichhoffen",
+"art": "village",
+"lat": 48.38433,
+"lon": 7.44283
+},
+{
+"name": "Elsenheim",
+"art": "village",
+"lat": 48.16121,
+"lon": 7.4977
+},
+{
+"name": "Friesenheim",
+"art": "village",
+"lat": 48.30895,
+"lon": 7.67225
+},
+{
+"name": "Fouchy",
+"art": "village",
+"lat": 48.32876,
+"lon": 7.26979
+},
+{
+"name": "Gertwiller",
+"art": "village",
+"lat": 48.41116,
+"lon": 7.46765
+},
+{
+"name": "Goxwiller",
+"art": "village",
+"lat": 48.43309,
+"lon": 7.48512
+},
+{
+"name": "Herbsheim",
+"art": "village",
+"lat": 48.34969,
+"lon": 7.63144
+},
+{
+"name": "Hessenheim",
+"art": "village",
+"lat": 48.21063,
+"lon": 7.55301
+},
+{
+"name": "Hilsenheim",
+"art": "village",
+"lat": 48.28777,
+"lon": 7.56324
+},
+{
+"name": "Heidolsheim",
+"art": "village",
+"lat": 48.20178,
+"lon": 7.51719
+},
+{
+"name": "Heiligenstein",
+"art": "village",
+"lat": 48.42389,
+"lon": 7.45083
+},
+{
+"name": "Itterswiller",
+"art": "village",
+"lat": 48.36409,
+"lon": 7.43144
+},
+{
+"name": "Kintzheim",
+"art": "village",
+"lat": 48.255,
+"lon": 7.39616
+},
+{
+"name": "Kertzfeld",
+"art": "village",
+"lat": 48.38037,
+"lon": 7.56808
+},
+{
+"name": "La Vancelle",
+"art": "village",
+"lat": 48.28694,
+"lon": 7.3047
+},
+{
+"name": "Lalaye",
+"art": "village",
+"lat": 48.32983,
+"lon": 7.26476
+},
+{
+"name": "Kogenheim",
+"art": "village",
+"lat": 48.33707,
+"lon": 7.54093
+},
+{
+"name": "Mackenheim",
+"art": "village",
+"lat": 48.18429,
+"lon": 7.56381
+},
+{
+"name": "Le Hohwald",
+"art": "village",
+"lat": 48.40382,
+"lon": 7.32674
+},
+{
+"name": "Mittelbergheim",
+"art": "village",
+"lat": 48.39667,
+"lon": 7.4425
+},
+{
+"name": "Meistratzheim",
+"art": "village",
+"lat": 48.4491,
+"lon": 7.54256
+},
+{
+"name": "Matzenheim",
+"art": "village",
+"lat": 48.39501,
+"lon": 7.62395
+},
+{
+"name": "Maisonsgoutte",
+"art": "village",
+"lat": 48.35282,
+"lon": 7.26382
+},
+{
+"name": "Neuve-Église",
+"art": "village",
+"lat": 48.32833,
+"lon": 7.31459
+},
+{
+"name": "Neubois",
+"art": "village",
+"lat": 48.30526,
+"lon": 7.33971
+},
+{
+"name": "Muttersholtz",
+"art": "village",
+"lat": 48.26931,
+"lon": 7.53584
+},
+{
+"name": "Mussig",
+"art": "village",
+"lat": 48.22805,
+"lon": 7.52237
+},
+{
+"name": "Orschwiller",
+"art": "village",
+"lat": 48.24224,
+"lon": 7.37998
+},
+{
+"name": "Ohnenheim",
+"art": "village",
+"lat": 48.18404,
+"lon": 7.50819
+},
+{
+"name": "Neuviller-la-Roche",
+"art": "village",
+"lat": 48.43871,
+"lon": 7.23997
+},
+{
+"name": "Obenheim",
+"art": "village",
+"lat": 48.36087,
+"lon": 7.69088
+},
+{
+"name": "Nordhouse",
+"art": "village",
+"lat": 48.44921,
+"lon": 7.67351
+},
+{
+"name": "Nothalten",
+"art": "village",
+"lat": 48.35518,
+"lon": 7.41935
+},
+{
+"name": "Ranrupt",
+"art": "village",
+"lat": 48.37406,
+"lon": 7.19869
+},
+{
+"name": "Richtolsheim",
+"art": "village",
+"lat": 48.22511,
+"lon": 7.59547
+},
+{
+"name": "Osthouse",
+"art": "village",
+"lat": 48.40298,
+"lon": 7.64331
+},
+{
+"name": "Plaine",
+"art": "village",
+"lat": 48.41909,
+"lon": 7.14611
+},
+{
+"name": "Saint-Pierre-Bois",
+"art": "village",
+"lat": 48.33024,
+"lon": 7.36219
+},
+{
+"name": "Saint-Pierre",
+"art": "village",
+"lat": 48.38327,
+"lon": 7.47187
+},
+{
+"name": "Saint-Nabor",
+"art": "village",
+"lat": 48.44591,
+"lon": 7.42441
+},
+{
+"name": "Saint-Maurice",
+"art": "village",
+"lat": 48.32752,
+"lon": 7.33634
+},
+{
+"name": "Saint-Martin",
+"art": "village",
+"lat": 48.35005,
+"lon": 7.29049
+},
+{
+"name": "Saint-Blaise-la-Roche",
+"art": "village",
+"lat": 48.40388,
+"lon": 7.16175
+},
+{
+"name": "Schaeffersheim",
+"art": "village",
+"lat": 48.42805,
+"lon": 7.62204
+},
+{
+"name": "Saulxures",
+"art": "village",
+"lat": 48.39076,
+"lon": 7.13284
+},
+{
+"name": "Sand",
+"art": "village",
+"lat": 48.38365,
+"lon": 7.61388
+},
+{
+"name": "Rossfeld",
+"art": "village",
+"lat": 48.34006,
+"lon": 7.61667
+},
+{
+"name": "Saasenheim",
+"art": "village",
+"lat": 48.23609,
+"lon": 7.61972
+},
+{
+"name": "Saâles",
+"art": "village",
+"lat": 48.34848,
+"lon": 7.10649
+},
+{
+"name": "Sermersheim",
+"art": "village",
+"lat": 48.34521,
+"lon": 7.55343
+},
+{
+"name": "Stotzheim",
+"art": "village",
+"lat": 48.37884,
+"lon": 7.49735
+},
+{
+"name": "Steige",
+"art": "village",
+"lat": 48.36122,
+"lon": 7.23565
+},
+{
+"name": "Schwobsheim",
+"art": "village",
+"lat": 48.23237,
+"lon": 7.57615
+},
+{
+"name": "Schœnau",
+"art": "village",
+"lat": 48.22263,
+"lon": 7.64744
+},
+{
+"name": "Waldersbach",
+"art": "village",
+"lat": 48.41348,
+"lon": 7.21354
+},
+{
+"name": "Valff",
+"art": "village",
+"lat": 48.42224,
+"lon": 7.52279
+},
+{
+"name": "Uttenheim",
+"art": "village",
+"lat": 48.41196,
+"lon": 7.59807
+},
+{
+"name": "Villé",
+"art": "village",
+"lat": 48.34266,
+"lon": 7.30347
+},
+{
+"name": "Triembach-au-Val",
+"art": "village",
+"lat": 48.33764,
+"lon": 7.32535
+},
+{
+"name": "Urbeis",
+"art": "village",
+"lat": 48.32617,
+"lon": 7.22464
+},
+{
+"name": "Sundhouse",
+"art": "village",
+"lat": 48.25156,
+"lon": 7.60417
+},
+{
+"name": "Thanvillé",
+"art": "village",
+"lat": 48.3204,
+"lon": 7.34973
+},
+{
+"name": "Zellwiller",
+"art": "village",
+"lat": 48.3979,
+"lon": 7.49823
+},
+{
+"name": "Witternheim",
+"art": "village",
+"lat": 48.31299,
+"lon": 7.61207
+},
+{
+"name": "Wittisheim",
+"art": "village",
+"lat": 48.26441,
+"lon": 7.58649
+},
+{
+"name": "Westhouse",
+"art": "village",
+"lat": 48.39716,
+"lon": 7.59057
+},
+{
+"name": "Algolsheim",
+"art": "village",
+"lat": 48.00524,
+"lon": 7.56066
+},
+{
+"name": "Altenach",
+"art": "village",
+"lat": 47.60623,
+"lon": 7.11236
+},
+{
+"name": "Ammerschwihr",
+"art": "village",
+"lat": 48.12614,
+"lon": 7.28254
+},
+{
+"name": "Andolsheim",
+"art": "village",
+"lat": 48.06359,
+"lon": 7.41816
+},
+{
+"name": "Appenwihr",
+"art": "village",
+"lat": 48.02712,
+"lon": 7.4406
+},
+{
+"name": "Artzenheim",
+"art": "village",
+"lat": 48.11499,
+"lon": 7.54401
+},
+{
+"name": "Aspach",
+"art": "village",
+"lat": 47.64284,
+"lon": 7.23409
+},
+{
+"name": "Aspach-le-Bas",
+"art": "village",
+"lat": 47.76278,
+"lon": 7.15297
+},
+{
+"name": "Aspach-le-Haut",
+"art": "village",
+"lat": 47.77665,
+"lon": 7.13249
+},
+{
+"name": "Attenschwiller",
+"art": "village",
+"lat": 47.56584,
+"lon": 7.4638
+},
+{
+"name": "Aubure",
+"art": "village",
+"lat": 48.19752,
+"lon": 7.22189
+},
+{
+"name": "Balgau",
+"art": "village",
+"lat": 47.92779,
+"lon": 7.54045
+},
+{
+"name": "Ballersdorf",
+"art": "village",
+"lat": 47.62527,
+"lon": 7.16157
+},
+{
+"name": "Balschwiller",
+"art": "village",
+"lat": 47.66962,
+"lon": 7.16883
+},
+{
+"name": "Baltzenheim",
+"art": "village",
+"lat": 48.09372,
+"lon": 7.55371
+},
+{
+"name": "Battenheim",
+"art": "village",
+"lat": 47.81962,
+"lon": 7.38079
+},
+{
+"name": "Bantzenheim",
+"art": "village",
+"lat": 47.82452,
+"lon": 7.51499
+},
+{
+"name": "Bellemagny",
+"art": "village",
+"lat": 47.68908,
+"lon": 7.06692
+},
+{
+"name": "Beblenheim",
+"art": "village",
+"lat": 48.15864,
+"lon": 7.32575
+},
+{
+"name": "Bennwihr",
+"art": "village",
+"lat": 48.14378,
+"lon": 7.32603
+},
+{
+"name": "Bendorf",
+"art": "village",
+"lat": 47.48831,
+"lon": 7.28219
+},
+{
+"name": "Bergheim",
+"art": "village",
+"lat": 48.20567,
+"lon": 7.36218
+},
+{
+"name": "Berentzwiller",
+"art": "village",
+"lat": 47.58686,
+"lon": 7.38332
+},
+{
+"name": "Bergholtz-Zell",
+"art": "village",
+"lat": 47.93059,
+"lon": 7.23426
+},
+{
+"name": "Bergholtz",
+"art": "village",
+"lat": 47.91762,
+"lon": 7.24699
+},
+{
+"name": "Berrwiller",
+"art": "village",
+"lat": 47.84972,
+"lon": 7.21767
+},
+{
+"name": "Bernwiller",
+"art": "village",
+"lat": 47.69218,
+"lon": 7.19132
+},
+{
+"name": "Bettlach",
+"art": "village",
+"lat": 47.50959,
+"lon": 7.41533
+},
+{
+"name": "Bettendorf",
+"art": "village",
+"lat": 47.58525,
+"lon": 7.27709
+},
+{
+"name": "Biltzheim",
+"art": "village",
+"lat": 47.95852,
+"lon": 7.38961
+},
+{
+"name": "Biederthal",
+"art": "village",
+"lat": 47.4698,
+"lon": 7.44784
+},
+{
+"name": "Blodelsheim",
+"art": "village",
+"lat": 47.88614,
+"lon": 7.5393
+},
+{
+"name": "Bourbach-le-Bas",
+"art": "village",
+"lat": 47.77342,
+"lon": 7.06148
+},
+{
+"name": "Bischwihr",
+"art": "village",
+"lat": 48.0974,
+"lon": 7.43744
+},
+{
+"name": "Bisel",
+"art": "village",
+"lat": 47.53731,
+"lon": 7.21598
+},
+{
+"name": "Bréchaumont",
+"art": "village",
+"lat": 47.66901,
+"lon": 7.07221
+},
+{
+"name": "Breitenbach-Haut-Rhin",
+"art": "village",
+"lat": 48.02345,
+"lon": 7.10186
+},
+{
+"name": "Bourbach-le-Haut",
+"art": "village",
+"lat": 47.79629,
+"lon": 7.02984
+},
+{
+"name": "Bouxwiller",
+"art": "village",
+"lat": 47.50612,
+"lon": 7.34485
+},
+{
+"name": "Bruebach",
+"art": "village",
+"lat": 47.70074,
+"lon": 7.36069
+},
+{
+"name": "Buethwiller",
+"art": "village",
+"lat": 47.65658,
+"lon": 7.15018
+},
+{
+"name": "Bretten",
+"art": "village",
+"lat": 47.70137,
+"lon": 7.06842
+},
+{
+"name": "Brinckheim",
+"art": "village",
+"lat": 47.62603,
+"lon": 7.45982
+},
+{
+"name": "Buschwiller",
+"art": "village",
+"lat": 47.55799,
+"lon": 7.50723
+},
+{
+"name": "Carspach",
+"art": "village",
+"lat": 47.61785,
+"lon": 7.20904
+},
+{
+"name": "Burnhaupt-le-Bas",
+"art": "village",
+"lat": 47.71957,
+"lon": 7.16471
+},
+{
+"name": "Burnhaupt-le-Haut",
+"art": "village",
+"lat": 47.73169,
+"lon": 7.14632
+},
+{
+"name": "Dannemarie",
+"art": "village",
+"lat": 47.63188,
+"lon": 7.11651
+},
+{
+"name": "Courtavon",
+"art": "village",
+"lat": 47.4616,
+"lon": 7.19821
+},
+{
+"name": "Chavannes-sur-l'Étang",
+"art": "village",
+"lat": 47.63193,
+"lon": 7.02323
+},
+{
+"name": "Chalampé",
+"art": "village",
+"lat": 47.82089,
+"lon": 7.54105
+},
+{
+"name": "Dietwiller",
+"art": "village",
+"lat": 47.69174,
+"lon": 7.40366
+},
+{
+"name": "Diefmatten",
+"art": "village",
+"lat": 47.70782,
+"lon": 7.11417
+},
+{
+"name": "Didenheim",
+"art": "village",
+"lat": 47.71927,
+"lon": 7.3019
+},
+{
+"name": "Dessenheim",
+"art": "village",
+"lat": 47.97628,
+"lon": 7.48919
+},
+{
+"name": "Durrenentzen",
+"art": "village",
+"lat": 48.09338,
+"lon": 7.50368
+},
+{
+"name": "Durmenach",
+"art": "village",
+"lat": 47.52782,
+"lon": 7.33849
+},
+{
+"name": "Durlinsdorf",
+"art": "village",
+"lat": 47.48695,
+"lon": 7.24116
+},
+{
+"name": "Dolleren",
+"art": "village",
+"lat": 47.8052,
+"lon": 6.93281
+},
+{
+"name": "Emlingen",
+"art": "village",
+"lat": 47.62373,
+"lon": 7.28971
+},
+{
+"name": "Elbach",
+"art": "village",
+"lat": 47.64121,
+"lon": 7.08052
+},
+{
+"name": "Eguisheim",
+"art": "village",
+"lat": 48.0448,
+"lon": 7.30796
+},
+{
+"name": "Eglingen",
+"art": "village",
+"lat": 47.66522,
+"lon": 7.18278
+},
+{
+"name": "Feldbach",
+"art": "village",
+"lat": 47.53492,
+"lon": 7.26398
+},
+{
+"name": "Feldkirch",
+"art": "village",
+"lat": 47.86475,
+"lon": 7.27307
+},
+{
+"name": "Fellering",
+"art": "village",
+"lat": 47.89651,
+"lon": 6.98584
+},
+{
+"name": "Ferrette",
+"art": "village",
+"lat": 47.49445,
+"lon": 7.31414
+},
+{
+"name": "Eschbach-au-Val",
+"art": "village",
+"lat": 48.03196,
+"lon": 7.14587
+},
+{
+"name": "Eschentzwiller",
+"art": "village",
+"lat": 47.71338,
+"lon": 7.39864
+},
+{
+"name": "Eteimbes",
+"art": "village",
+"lat": 47.70278,
+"lon": 7.0511
+},
+{
+"name": "Falkwiller",
+"art": "village",
+"lat": 47.68109,
+"lon": 7.13322
+},
+{
+"name": "Franken",
+"art": "village",
+"lat": 47.6024,
+"lon": 7.35453
+},
+{
+"name": "Fréland",
+"art": "village",
+"lat": 48.17195,
+"lon": 7.19466
+},
+{
+"name": "Friesen",
+"art": "village",
+"lat": 47.5648,
+"lon": 7.15069
+},
+{
+"name": "Frœningen",
+"art": "village",
+"lat": 47.69119,
+"lon": 7.27055
+},
+{
+"name": "Fislis",
+"art": "village",
+"lat": 47.50397,
+"lon": 7.38169
+},
+{
+"name": "Flaxlanden",
+"art": "village",
+"lat": 47.69586,
+"lon": 7.31626
+},
+{
+"name": "Folgensbourg",
+"art": "village",
+"lat": 47.55052,
+"lon": 7.44643
+},
+{
+"name": "Fortschwihr",
+"art": "village",
+"lat": 48.08835,
+"lon": 7.4503
+},
+{
+"name": "Gildwiller",
+"art": "village",
+"lat": 47.69046,
+"lon": 7.13222
+},
+{
+"name": "Geiswasser",
+"art": "village",
+"lat": 47.9783,
+"lon": 7.60275
+},
+{
+"name": "Gommersdorf",
+"art": "village",
+"lat": 47.63937,
+"lon": 7.13009
+},
+{
+"name": "Goldbach-Altenbach",
+"art": "village",
+"lat": 47.87387,
+"lon": 7.10454
+},
+{
+"name": "Galfingue",
+"art": "village",
+"lat": 47.70449,
+"lon": 7.22366
+},
+{
+"name": "Fulleren",
+"art": "village",
+"lat": 47.59471,
+"lon": 7.1469
+},
+{
+"name": "Geispitzen",
+"art": "village",
+"lat": 47.6683,
+"lon": 7.42162
+},
+{
+"name": "Geishouse",
+"art": "village",
+"lat": 47.88344,
+"lon": 7.0603
+},
+{
+"name": "Guevenatten",
+"art": "village",
+"lat": 47.68277,
+"lon": 7.07942
+},
+{
+"name": "Guémar",
+"art": "village",
+"lat": 48.18949,
+"lon": 7.39754
+},
+{
+"name": "Gundolsheim",
+"art": "village",
+"lat": 47.9305,
+"lon": 7.29414
+},
+{
+"name": "Guewenheim",
+"art": "village",
+"lat": 47.75195,
+"lon": 7.09326
+},
+{
+"name": "Griesbach-au-Val",
+"art": "village",
+"lat": 48.03474,
+"lon": 7.17194
+},
+{
+"name": "Gueberschwihr",
+"art": "village",
+"lat": 48.00419,
+"lon": 7.27594
+},
+{
+"name": "Grussenheim",
+"art": "village",
+"lat": 48.14588,
+"lon": 7.48687
+},
+{
+"name": "Hausgauen",
+"art": "village",
+"lat": 47.60443,
+"lon": 7.32323
+},
+{
+"name": "Hecken",
+"art": "village",
+"lat": 47.69206,
+"lon": 7.12208
+},
+{
+"name": "Hartmannswiller",
+"art": "village",
+"lat": 47.86263,
+"lon": 7.21367
+},
+{
+"name": "Hattstatt",
+"art": "village",
+"lat": 48.0109,
+"lon": 7.30014
+},
+{
+"name": "Hagenthal-le-Bas",
+"art": "village",
+"lat": 47.52546,
+"lon": 7.47821
+},
+{
+"name": "Hagenthal-le-Haut",
+"art": "village",
+"lat": 47.52017,
+"lon": 7.46865
+},
+{
+"name": "Gunsbach",
+"art": "village",
+"lat": 48.04661,
+"lon": 7.17512
+},
+{
+"name": "Hagenbach",
+"art": "village",
+"lat": 47.65021,
+"lon": 7.15656
+},
+{
+"name": "Herrlisheim-près-Colmar",
+"art": "village",
+"lat": 48.01857,
+"lon": 7.32929
+},
+{
+"name": "Heiwiller",
+"art": "village",
+"lat": 47.62343,
+"lon": 7.31896
+},
+{
+"name": "Helfrantzkirch",
+"art": "village",
+"lat": 47.60848,
+"lon": 7.41757
+},
+{
+"name": "Heimsbrunn",
+"art": "village",
+"lat": 47.72731,
+"lon": 7.2258
+},
+{
+"name": "Heiteren",
+"art": "village",
+"lat": 47.97038,
+"lon": 7.53963
+},
+{
+"name": "Heidwiller",
+"art": "village",
+"lat": 47.66065,
+"lon": 7.24204
+},
+{
+"name": "Heimersdorf",
+"art": "village",
+"lat": 47.57177,
+"lon": 7.24158
+},
+{
+"name": "Holtzwihr",
+"art": "village",
+"lat": 48.1123,
+"lon": 7.42013
+},
+{
+"name": "Hohrod",
+"art": "village",
+"lat": 48.05475,
+"lon": 7.12554
+},
+{
+"name": "Hochstatt",
+"art": "village",
+"lat": 47.70313,
+"lon": 7.2771
+},
+{
+"name": "Hirtzfelden",
+"art": "village",
+"lat": 47.911,
+"lon": 7.44838
+},
+{
+"name": "Hirtzbach",
+"art": "village",
+"lat": 47.59748,
+"lon": 7.22274
+},
+{
+"name": "Hindlingen",
+"art": "village",
+"lat": 47.57248,
+"lon": 7.13776
+},
+{
+"name": "Hettenschlag",
+"art": "village",
+"lat": 48.00547,
+"lon": 7.45696
+},
+{
+"name": "Hésingue",
+"art": "village",
+"lat": 47.57516,
+"lon": 7.51861
+},
+{
+"name": "Illhaeusern",
+"art": "village",
+"lat": 48.18406,
+"lon": 7.43415
+},
+{
+"name": "Illfurth",
+"art": "village",
+"lat": 47.67405,
+"lon": 7.26697
+},
+{
+"name": "Husseren-Wesserling",
+"art": "village",
+"lat": 47.88337,
+"lon": 6.99202
+},
+{
+"name": "Husseren-les-Châteaux",
+"art": "village",
+"lat": 48.03363,
+"lon": 7.28067
+},
+{
+"name": "Hundsbach",
+"art": "village",
+"lat": 47.60204,
+"lon": 7.33681
+},
+{
+"name": "Hunawihr",
+"art": "village",
+"lat": 48.18142,
+"lon": 7.31358
+},
+{
+"name": "Houssen",
+"art": "village",
+"lat": 48.12616,
+"lon": 7.3787
+},
+{
+"name": "Hombourg",
+"art": "village",
+"lat": 47.75872,
+"lon": 7.50633
+},
+{
+"name": "Kœstlach",
+"art": "village",
+"lat": 47.50575,
+"lon": 7.27313
+},
+{
+"name": "Knœringue",
+"art": "village",
+"lat": 47.56383,
+"lon": 7.40329
+},
+{
+"name": "Kruth",
+"art": "village",
+"lat": 47.93056,
+"lon": 6.96459
+},
+{
+"name": "Kœtzingue",
+"art": "village",
+"lat": 47.64975,
+"lon": 7.39227
+},
+{
+"name": "Labaroche",
+"art": "village",
+"lat": 48.10987,
+"lon": 7.19421
+},
+{
+"name": "Kunheim",
+"art": "village",
+"lat": 48.07706,
+"lon": 7.53501
+},
+{
+"name": "Largitzen",
+"art": "village",
+"lat": 47.56194,
+"lon": 7.18839
+},
+{
+"name": "Landser",
+"art": "village",
+"lat": 47.68498,
+"lon": 7.39104
+},
+{
+"name": "Jettingen",
+"art": "village",
+"lat": 47.59855,
+"lon": 7.37276
+},
+{
+"name": "Jebsheim",
+"art": "village",
+"lat": 48.12275,
+"lon": 7.47663
+},
+{
+"name": "Kappelen",
+"art": "village",
+"lat": 47.61797,
+"lon": 7.43843
+},
+{
+"name": "Jungholtz",
+"art": "village",
+"lat": 47.88536,
+"lon": 7.19668
+},
+{
+"name": "Kientzheim",
+"art": "village",
+"lat": 48.13574,
+"lon": 7.28659
+},
+{
+"name": "Katzenthal",
+"art": "village",
+"lat": 48.10807,
+"lon": 7.28475
+},
+{
+"name": "Kirchberg",
+"art": "village",
+"lat": 47.79798,
+"lon": 6.95373
+},
+{
+"name": "Kiffis",
+"art": "village",
+"lat": 47.4409,
+"lon": 7.35784
+},
+{
+"name": "Liebsdorf",
+"art": "village",
+"lat": 47.47801,
+"lon": 7.23156
+},
+{
+"name": "Lièpvre",
+"art": "village",
+"lat": 48.27308,
+"lon": 7.28335
+},
+{
+"name": "Ligsdorf",
+"art": "village",
+"lat": 47.47174,
+"lon": 7.30692
+},
+{
+"name": "Linsdorf",
+"art": "village",
+"lat": 47.50556,
+"lon": 7.397
+},
+{
+"name": "Linthal",
+"art": "village",
+"lat": 47.94809,
+"lon": 7.12879
+},
+{
+"name": "Logelheim",
+"art": "village",
+"lat": 48.02038,
+"lon": 7.40648
+},
+{
+"name": "Lucelle",
+"art": "village",
+"lat": 47.42151,
+"lon": 7.24655
+},
+{
+"name": "Luemschwiller",
+"art": "village",
+"lat": 47.65603,
+"lon": 7.28922
+},
+{
+"name": "Lautenbach",
+"art": "village",
+"lat": 47.94126,
+"lon": 7.15902
+},
+{
+"name": "Lautenbach-Zell",
+"art": "village",
+"lat": 47.94113,
+"lon": 7.15007
+},
+{
+"name": "Lauw",
+"art": "village",
+"lat": 47.75639,
+"lon": 7.01944
+},
+{
+"name": "Le Bonhomme",
+"art": "village",
+"lat": 48.17251,
+"lon": 7.11399
+},
+{
+"name": "Leimbach",
+"art": "village",
+"lat": 47.79345,
+"lon": 7.1032
+},
+{
+"name": "Levoncourt",
+"art": "village",
+"lat": 47.45005,
+"lon": 7.20417
+},
+{
+"name": "Leymen",
+"art": "village",
+"lat": 47.49404,
+"lon": 7.48269
+},
+{
+"name": "Liebenswiller",
+"art": "village",
+"lat": 47.49895,
+"lon": 7.45556
+},
+{
+"name": "Michelbach",
+"art": "village",
+"lat": 47.76351,
+"lon": 7.12101
+},
+{
+"name": "Meyenheim",
+"art": "village",
+"lat": 47.91404,
+"lon": 7.35283
+},
+{
+"name": "Metzeral",
+"art": "village",
+"lat": 48.01289,
+"lon": 7.0712
+},
+{
+"name": "Merxheim",
+"art": "village",
+"lat": 47.91139,
+"lon": 7.29334
+},
+{
+"name": "Mittlach",
+"art": "village",
+"lat": 48.00373,
+"lon": 7.03123
+},
+{
+"name": "Mittelwihr",
+"art": "village",
+"lat": 48.15024,
+"lon": 7.3204
+},
+{
+"name": "Michelbach-le-Haut",
+"art": "village",
+"lat": 47.56624,
+"lon": 7.44549
+},
+{
+"name": "Michelbach-le-Bas",
+"art": "village",
+"lat": 47.59259,
+"lon": 7.4666
+},
+{
+"name": "Magstatt-le-Bas",
+"art": "village",
+"lat": 47.63943,
+"lon": 7.40976
+},
+{
+"name": "Magny",
+"art": "village",
+"lat": 47.60315,
+"lon": 7.05433
+},
+{
+"name": "Lutter",
+"art": "village",
+"lat": 47.46618,
+"lon": 7.3814
+},
+{
+"name": "Luttenbach-près-Munster",
+"art": "village",
+"lat": 48.03122,
+"lon": 7.11777
+},
+{
+"name": "Mertzen",
+"art": "village",
+"lat": 47.58944,
+"lon": 7.13083
+},
+{
+"name": "Manspach",
+"art": "village",
+"lat": 47.6168,
+"lon": 7.10551
+},
+{
+"name": "Malmerspach",
+"art": "village",
+"lat": 47.86522,
+"lon": 7.0352
+},
+{
+"name": "Magstatt-le-Haut",
+"art": "village",
+"lat": 47.63194,
+"lon": 7.3966
+},
+{
+"name": "Muhlbach-sur-Munster",
+"art": "village",
+"lat": 48.02539,
+"lon": 7.08475
+},
+{
+"name": "Munchhouse",
+"art": "village",
+"lat": 47.86901,
+"lon": 7.45182
+},
+{
+"name": "Muespach",
+"art": "village",
+"lat": 47.54907,
+"lon": 7.37413
+},
+{
+"name": "Muespach-le-Haut",
+"art": "village",
+"lat": 47.54405,
+"lon": 7.40363
+},
+{
+"name": "Murbach",
+"art": "village",
+"lat": 47.92332,
+"lon": 7.15716
+},
+{
+"name": "Nambsheim",
+"art": "village",
+"lat": 47.93378,
+"lon": 7.56309
+},
+{
+"name": "Muntzenheim",
+"art": "village",
+"lat": 48.10308,
+"lon": 7.47445
+},
+{
+"name": "Munwiller",
+"art": "village",
+"lat": 47.93093,
+"lon": 7.34452
+},
+{
+"name": "Mollau",
+"art": "village",
+"lat": 47.87083,
+"lon": 6.9738
+},
+{
+"name": "Montreux-Jeune",
+"art": "village",
+"lat": 47.61267,
+"lon": 7.03244
+},
+{
+"name": "Mitzach",
+"art": "village",
+"lat": 47.87098,
+"lon": 7.00508
+},
+{
+"name": "Mœrnach",
+"art": "village",
+"lat": 47.50341,
+"lon": 7.25497
+},
+{
+"name": "Mooslargue",
+"art": "village",
+"lat": 47.50991,
+"lon": 7.22021
+},
+{
+"name": "Mortzwiller",
+"art": "village",
+"lat": 47.74003,
+"lon": 7.03822
+},
+{
+"name": "Montreux-Vieux",
+"art": "village",
+"lat": 47.62047,
+"lon": 7.02327
+},
+{
+"name": "Moosch",
+"art": "village",
+"lat": 47.85976,
+"lon": 7.04866
+},
+{
+"name": "Obersaasheim",
+"art": "village",
+"lat": 47.99079,
+"lon": 7.55638
+},
+{
+"name": "Obermorschwiller",
+"art": "village",
+"lat": 47.64442,
+"lon": 7.31095
+},
+{
+"name": "Oltingue",
+"art": "village",
+"lat": 47.49101,
+"lon": 7.39142
+},
+{
+"name": "Oderen",
+"art": "village",
+"lat": 47.90968,
+"lon": 6.97561
+},
+{
+"name": "Oberhergheim",
+"art": "village",
+"lat": 47.96684,
+"lon": 7.39393
+},
+{
+"name": "Oberentzen",
+"art": "village",
+"lat": 47.94347,
+"lon": 7.37832
+},
+{
+"name": "Obermorschwihr",
+"art": "village",
+"lat": 48.01825,
+"lon": 7.29716
+},
+{
+"name": "Oberlarg",
+"art": "village",
+"lat": 47.45814,
+"lon": 7.23354
+},
+{
+"name": "Niffer",
+"art": "village",
+"lat": 47.71294,
+"lon": 7.50825
+},
+{
+"name": "Niedermorschwihr",
+"art": "village",
+"lat": 48.09985,
+"lon": 7.2746
+},
+{
+"name": "Oberbruck",
+"art": "village",
+"lat": 47.80835,
+"lon": 6.94216
+},
+{
+"name": "Niederbruck",
+"art": "village",
+"lat": 47.78331,
+"lon": 6.96678
+},
+{
+"name": "Neuwiller",
+"art": "village",
+"lat": 47.52342,
+"lon": 7.51565
+},
+{
+"name": "Niederhergheim",
+"art": "village",
+"lat": 47.98564,
+"lon": 7.39987
+},
+{
+"name": "Niederentzen",
+"art": "village",
+"lat": 47.94859,
+"lon": 7.38269
+},
+{
+"name": "Ranspach-le-Haut",
+"art": "village",
+"lat": 47.57691,
+"lon": 7.41955
+},
+{
+"name": "Rantzwiller",
+"art": "village",
+"lat": 47.64999,
+"lon": 7.37499
+},
+{
+"name": "Réguisheim",
+"art": "village",
+"lat": 47.89323,
+"lon": 7.35438
+},
+{
+"name": "Reiningue",
+"art": "village",
+"lat": 47.75074,
+"lon": 7.23559
+},
+{
+"name": "Raedersheim",
+"art": "village",
+"lat": 47.88783,
+"lon": 7.28367
+},
+{
+"name": "Rammersmatt",
+"art": "village",
+"lat": 47.79045,
+"lon": 7.0698
+},
+{
+"name": "Ranspach",
+"art": "village",
+"lat": 47.88613,
+"lon": 7.01108
+},
+{
+"name": "Ranspach-le-Bas",
+"art": "village",
+"lat": 47.58778,
+"lon": 7.44752
+},
+{
+"name": "Petit-Landau",
+"art": "village",
+"lat": 47.73149,
+"lon": 7.51775
+},
+{
+"name": "Pfaffenheim",
+"art": "village",
+"lat": 47.98556,
+"lon": 7.28961
+},
+{
+"name": "Pfetterhouse",
+"art": "village",
+"lat": 47.50256,
+"lon": 7.16673
+},
+{
+"name": "Raedersdorf",
+"art": "village",
+"lat": 47.475,
+"lon": 7.36614
+},
+{
+"name": "Orschwihr",
+"art": "village",
+"lat": 47.93497,
+"lon": 7.2331
+},
+{
+"name": "Osenbach",
+"art": "village",
+"lat": 47.9855,
+"lon": 7.21909
+},
+{
+"name": "Ostheim",
+"art": "village",
+"lat": 48.15958,
+"lon": 7.37093
+},
+{
+"name": "Ottmarsheim",
+"art": "village",
+"lat": 47.78888,
+"lon": 7.50949
+},
+{
+"name": "Ruederbach",
+"art": "village",
+"lat": 47.56329,
+"lon": 7.26918
+},
+{
+"name": "Rosenau",
+"art": "village",
+"lat": 47.63752,
+"lon": 7.53715
+},
+{
+"name": "Rorschwihr",
+"art": "village",
+"lat": 48.21714,
+"lon": 7.36216
+},
+{
+"name": "Roppentzwiller",
+"art": "village",
+"lat": 47.53946,
+"lon": 7.33305
+},
+{
+"name": "Rombach-le-Franc",
+"art": "village",
+"lat": 48.28261,
+"lon": 7.26284
+},
+{
+"name": "Romagny",
+"art": "village",
+"lat": 47.60969,
+"lon": 7.06581
+},
+{
+"name": "Roggenhouse",
+"art": "village",
+"lat": 47.88971,
+"lon": 7.4716
+},
+{
+"name": "Rodern",
+"art": "village",
+"lat": 48.22512,
+"lon": 7.35347
+},
+{
+"name": "Roderen",
+"art": "village",
+"lat": 47.77948,
+"lon": 7.08985
+},
+{
+"name": "Rimbachzell",
+"art": "village",
+"lat": 47.90044,
+"lon": 7.17635
+},
+{
+"name": "Rimbach-près-Masevaux",
+"art": "village",
+"lat": 47.82778,
+"lon": 6.95242
+},
+{
+"name": "Rimbach-près-Guebwiller",
+"art": "village",
+"lat": 47.90437,
+"lon": 7.15547
+},
+{
+"name": "Riespach",
+"art": "village",
+"lat": 47.54152,
+"lon": 7.28713
+},
+{
+"name": "Riedwihr",
+"art": "village",
+"lat": 48.12629,
+"lon": 7.44541
+},
+{
+"name": "Retzwiller",
+"art": "village",
+"lat": 47.63172,
+"lon": 7.09276
+},
+{
+"name": "Sickert",
+"art": "village",
+"lat": 47.78509,
+"lon": 6.97896
+},
+{
+"name": "Sigolsheim",
+"art": "village",
+"lat": 48.13484,
+"lon": 7.30172
+},
+{
+"name": "Seppois-le-Haut",
+"art": "village",
+"lat": 47.53232,
+"lon": 7.1838
+},
+{
+"name": "Sewen",
+"art": "village",
+"lat": 47.80766,
+"lon": 6.90422
+},
+{
+"name": "Sentheim",
+"art": "village",
+"lat": 47.755,
+"lon": 7.05325
+},
+{
+"name": "Seppois-le-Bas",
+"art": "village",
+"lat": 47.53746,
+"lon": 7.17553
+},
+{
+"name": "Schweighouse-Thann",
+"art": "village",
+"lat": 47.75345,
+"lon": 7.16217
+},
+{
+"name": "Schwoben",
+"art": "village",
+"lat": 47.61644,
+"lon": 7.30492
+},
+{
+"name": "Sainte-Croix-en-Plaine",
+"art": "village",
+"lat": 48.00793,
+"lon": 7.38594
+},
+{
+"name": "Schlierbach",
+"art": "village",
+"lat": 47.68282,
+"lon": 7.40573
+},
+{
+"name": "Saint-Ulrich",
+"art": "village",
+"lat": 47.59521,
+"lon": 7.11823
+},
+{
+"name": "Sainte-Croix-aux-Mines",
+"art": "village",
+"lat": 48.26269,
+"lon": 7.22596
+},
+{
+"name": "Saint-Hippolyte",
+"art": "village",
+"lat": 48.2327,
+"lon": 7.36982
+},
+{
+"name": "Rumersheim-le-Haut",
+"art": "village",
+"lat": 47.85231,
+"lon": 7.52085
+},
+{
+"name": "Rustenhart",
+"art": "village",
+"lat": 47.94132,
+"lon": 7.46366
+},
+{
+"name": "Tagsdorf",
+"art": "village",
+"lat": 47.62229,
+"lon": 7.30251
+},
+{
+"name": "Tagolsheim",
+"art": "village",
+"lat": 47.65661,
+"lon": 7.27093
+},
+{
+"name": "Sundhoffen",
+"art": "village",
+"lat": 48.04377,
+"lon": 7.41414
+},
+{
+"name": "Strueth",
+"art": "village",
+"lat": 47.58284,
+"lon": 7.12493
+},
+{
+"name": "Ueberstrass",
+"art": "village",
+"lat": 47.54928,
+"lon": 7.15711
+},
+{
+"name": "Traubach-le-Haut",
+"art": "village",
+"lat": 47.67037,
+"lon": 7.09109
+},
+{
+"name": "Traubach-le-Bas",
+"art": "village",
+"lat": 47.65739,
+"lon": 7.09803
+},
+{
+"name": "Thannenkirch",
+"art": "village",
+"lat": 48.23235,
+"lon": 7.30321
+},
+{
+"name": "Urbès",
+"art": "village",
+"lat": 47.88387,
+"lon": 6.9567
+},
+{
+"name": "Ungersheim",
+"art": "village",
+"lat": 47.87755,
+"lon": 7.30657
+},
+{
+"name": "Uffholtz",
+"art": "village",
+"lat": 47.82021,
+"lon": 7.17941
+},
+{
+"name": "Uffheim",
+"art": "village",
+"lat": 47.6509,
+"lon": 7.4449
+},
+{
+"name": "Vœgtlinshoffen",
+"art": "village",
+"lat": 48.02038,
+"lon": 7.28191
+},
+{
+"name": "Vieux-Ferrette",
+"art": "village",
+"lat": 47.50409,
+"lon": 7.30124
+},
+{
+"name": "Valdieu-Lutran",
+"art": "village",
+"lat": 47.62885,
+"lon": 7.05901
+},
+{
+"name": "Urschenheim",
+"art": "village",
+"lat": 48.08685,
+"lon": 7.48727
+},
+{
+"name": "Soppe-le-Bas",
+"art": "village",
+"lat": 47.71744,
+"lon": 7.08918
+},
+{
+"name": "Soppe-le-Haut",
+"art": "village",
+"lat": 47.73288,
+"lon": 7.05659
+},
+{
+"name": "Sondernach",
+"art": "village",
+"lat": 47.99758,
+"lon": 7.07417
+},
+{
+"name": "Sondersdorf",
+"art": "village",
+"lat": 47.48275,
+"lon": 7.33527
+},
+{
+"name": "Soultzbach-les-Bains",
+"art": "village",
+"lat": 48.03569,
+"lon": 7.20114
+},
+{
+"name": "Soultzeren",
+"art": "village",
+"lat": 48.06289,
+"lon": 7.10338
+},
+{
+"name": "Steinbrunn-le-Haut",
+"art": "village",
+"lat": 47.66269,
+"lon": 7.34792
+},
+{
+"name": "Steinsoultz",
+"art": "village",
+"lat": 47.55298,
+"lon": 7.33893
+},
+{
+"name": "Steinbach",
+"art": "village",
+"lat": 47.82108,
+"lon": 7.15338
+},
+{
+"name": "Steinbrunn-le-Bas",
+"art": "village",
+"lat": 47.67583,
+"lon": 7.3682
+},
+{
+"name": "Storckensohn",
+"art": "village",
+"lat": 47.87808,
+"lon": 6.95853
+},
+{
+"name": "Stosswihr",
+"art": "village",
+"lat": 48.05226,
+"lon": 7.10698
+},
+{
+"name": "Sternenberg",
+"art": "village",
+"lat": 47.69645,
+"lon": 7.09368
+},
+{
+"name": "Stetten",
+"art": "village",
+"lat": 47.62512,
+"lon": 7.42755
+},
+{
+"name": "Wildenstein",
+"art": "village",
+"lat": 47.97806,
+"lon": 6.96144
+},
+{
+"name": "Wihr-au-Val",
+"art": "village",
+"lat": 48.05218,
+"lon": 7.20352
+},
+{
+"name": "Willer-sur-Thur",
+"art": "village",
+"lat": 47.84372,
+"lon": 7.07062
+},
+{
+"name": "Willer",
+"art": "village",
+"lat": 47.58627,
+"lon": 7.32013
+},
+{
+"name": "Wittersdorf",
+"art": "village",
+"lat": 47.62185,
+"lon": 7.27622
+},
+{
+"name": "Winkel",
+"art": "village",
+"lat": 47.46087,
+"lon": 7.26445
+},
+{
+"name": "Wolfgantzen",
+"art": "village",
+"lat": 48.02849,
+"lon": 7.50245
+},
+{
+"name": "Wolfersdorf",
+"art": "village",
+"lat": 47.64111,
+"lon": 7.11423
+},
+{
+"name": "Wuenheim",
+"art": "village",
+"lat": 47.87469,
+"lon": 7.20739
+},
+{
+"name": "Wolschwiller",
+"art": "village",
+"lat": 47.46368,
+"lon": 7.41144
+},
+{
+"name": "Zellenberg",
+"art": "village",
+"lat": 48.16987,
+"lon": 7.32007
+},
+{
+"name": "Zimmerbach",
+"art": "village",
+"lat": 48.07342,
+"lon": 7.23764
+},
+{
+"name": "Zillisheim",
+"art": "village",
+"lat": 47.69644,
+"lon": 7.29388
+},
+{
+"name": "Zimmersheim",
+"art": "village",
+"lat": 47.72032,
+"lon": 7.38817
+},
+{
+"name": "Vogelgrun",
+"art": "village",
+"lat": 48.01278,
+"lon": 7.57232
+},
+{
+"name": "Wahlbach",
+"art": "village",
+"lat": 47.63149,
+"lon": 7.34755
+},
+{
+"name": "Walbach",
+"art": "village",
+"lat": 48.064,
+"lon": 7.22384
+},
+{
+"name": "Waldighoffen",
+"art": "village",
+"lat": 47.55324,
+"lon": 7.31713
+},
+{
+"name": "Walheim",
+"art": "village",
+"lat": 47.6427,
+"lon": 7.26692
+},
+{
+"name": "Waltenheim",
+"art": "village",
+"lat": 47.6577,
+"lon": 7.4263
+},
+{
+"name": "Wasserbourg",
+"art": "village",
+"lat": 48.00302,
+"lon": 7.16031
+},
+{
+"name": "Wattwiller",
+"art": "village",
+"lat": 47.83718,
+"lon": 7.18049
+},
+{
+"name": "Weckolsheim",
+"art": "village",
+"lat": 48.00259,
+"lon": 7.51388
+},
+{
+"name": "Wegscheid",
+"art": "village",
+"lat": 47.80202,
+"lon": 6.95744
+},
+{
+"name": "Wentzwiller",
+"art": "village",
+"lat": 47.55035,
+"lon": 7.4818
+},
+{
+"name": "Werentzhouse",
+"art": "village",
+"lat": 47.51696,
+"lon": 7.35881
+},
+{
+"name": "Westhalten",
+"art": "village",
+"lat": 47.95776,
+"lon": 7.25946
+},
+{
+"name": "Wettolsheim",
+"art": "village",
+"lat": 48.05793,
+"lon": 7.30055
+},
+{
+"name": "Wickerschwihr",
+"art": "village",
+"lat": 48.10786,
+"lon": 7.43508
+},
+{
+"name": "Widensolen",
+"art": "village",
+"lat": 48.06308,
+"lon": 7.4809
+},
+{
+"name": "Hänner",
+"art": "village",
+"lat": 47.5953,
+"lon": 8.03426
+},
+{
+"name": "Hottingen",
+"art": "village",
+"lat": 47.623,
+"lon": 8.00799
+},
+{
+"name": "Rickenbach",
+"art": "village",
+"lat": 47.62092,
+"lon": 7.97886
+},
+{
+"name": "Wittenschwand",
+"art": "village",
+"lat": 47.72999,
+"lon": 8.09897
+},
+{
+"name": "Winzeln",
+"art": "village",
+"lat": 48.28624,
+"lon": 8.49174
+},
+{
+"name": "Rheinheim",
+"art": "village",
+"lat": 47.58928,
+"lon": 8.3047
+},
+{
+"name": "Baltersweil",
+"art": "village",
+"lat": 47.63718,
+"lon": 8.51104
+},
+{
+"name": "Vörstetten",
+"art": "village",
+"lat": 48.06458,
+"lon": 7.8494
+},
+{
+"name": "Wasser",
+"art": "village",
+"lat": 48.09838,
+"lon": 7.85686
+},
+{
+"name": "Teningen",
+"art": "village",
+"lat": 48.12701,
+"lon": 7.81016
+},
+{
+"name": "Windenreute",
+"art": "village",
+"lat": 48.11633,
+"lon": 7.88008
+},
+{
+"name": "Maleck",
+"art": "village",
+"lat": 48.12945,
+"lon": 7.88514
+},
+{
+"name": "Kollmarsreute",
+"art": "village",
+"lat": 48.10194,
+"lon": 7.88009
+},
+{
+"name": "Sexau",
+"art": "village",
+"lat": 48.10244,
+"lon": 7.90826
+},
+{
+"name": "Heimbach",
+"art": "village",
+"lat": 48.1623,
+"lon": 7.83019
+},
+{
+"name": "Landeck",
+"art": "village",
+"lat": 48.14955,
+"lon": 7.84112
+},
+{
+"name": "Malterdingen",
+"art": "village",
+"lat": 48.16217,
+"lon": 7.79516
+},
+{
+"name": "Kenzingen",
+"art": "town",
+"lat": 48.19183,
+"lon": 7.76894
+},
+{
+"name": "Blansingen",
+"art": "village",
+"lat": 47.69095,
+"lon": 7.54098
+},
+{
+"name": "Huttingen",
+"art": "village",
+"lat": 47.67249,
+"lon": 7.54874
+},
+{
+"name": "Dettighofen",
+"art": "village",
+"lat": 47.62406,
+"lon": 8.48514
+},
+{
+"name": "Bärental",
+"art": "village",
+"lat": 47.86987,
+"lon": 8.09548
+},
+{
+"name": "Niedereschach",
+"art": "village",
+"lat": 48.13227,
+"lon": 8.52812
+},
+{
+"name": "Gruol",
+"art": "village",
+"lat": 48.34573,
+"lon": 8.77498
+},
+{
+"name": "Schramberg",
+"art": "town",
+"lat": 48.22548,
+"lon": 8.38522
+},
+{
+"name": "Mariazell",
+"art": "village",
+"lat": 48.18462,
+"lon": 8.4571
+},
+{
+"name": "Locherhof",
+"art": "village",
+"lat": 48.1961,
+"lon": 8.47681
+},
+{
+"name": "Seedorf",
+"art": "village",
+"lat": 48.24854,
+"lon": 8.48997
+},
+{
+"name": "Waldmössingen",
+"art": "village",
+"lat": 48.26883,
+"lon": 8.48568
+},
+{
+"name": "Beffendorf",
+"art": "village",
+"lat": 48.28144,
+"lon": 8.5403
+},
+{
+"name": "Täbingen",
+"art": "village",
+"lat": 48.24141,
+"lon": 8.72395
+},
+{
+"name": "Zimmern unter der Burg",
+"art": "village",
+"lat": 48.22059,
+"lon": 8.71885
+},
+{
+"name": "Dotternhausen",
+"art": "village",
+"lat": 48.2277,
+"lon": 8.79207
+},
+{
+"name": "Schörzingen",
+"art": "village",
+"lat": 48.17933,
+"lon": 8.74627
+},
+{
+"name": "Reichenbach",
+"art": "village",
+"lat": 48.15815,
+"lon": 7.92435
+},
+{
+"name": "Breitnau",
+"art": "village",
+"lat": 47.93995,
+"lon": 8.07703
+},
+{
+"name": "Elzach",
+"art": "town",
+"lat": 48.17387,
+"lon": 8.07133
+},
+{
+"name": "Niederwinden",
+"art": "village",
+"lat": 48.14377,
+"lon": 8.02275
+},
+{
+"name": "Oberwinden",
+"art": "village",
+"lat": 48.15295,
+"lon": 8.045
+},
+{
+"name": "Heiligenbronn",
+"art": "village",
+"lat": 48.25619,
+"lon": 8.44828
+},
+{
+"name": "Mundingen",
+"art": "village",
+"lat": 48.13562,
+"lon": 7.8361
+},
+{
+"name": "Le Beulay",
+"art": "village",
+"lat": 48.30133,
+"lon": 7.07244
+},
+{
+"name": "Provenchères-sur-Fave",
+"art": "village",
+"lat": 48.30775,
+"lon": 7.07943
+},
+{
+"name": "Colroy-la-Grande",
+"art": "village",
+"lat": 48.31595,
+"lon": 7.11181
+},
+{
+"name": "La Grande-Fosse",
+"art": "village",
+"lat": 48.33979,
+"lon": 7.0703
+},
+{
+"name": "Lubine",
+"art": "village",
+"lat": 48.31673,
+"lon": 7.15312
+},
+{
+"name": "Lusse",
+"art": "village",
+"lat": 48.29287,
+"lon": 7.10371
+},
+{
+"name": "La Petite-Fosse",
+"art": "village",
+"lat": 48.32138,
+"lon": 7.05411
+},
+{
+"name": "Ban-de-Laveline",
+"art": "village",
+"lat": 48.24469,
+"lon": 7.06665
+},
+{
+"name": "Bertrimoutier",
+"art": "village",
+"lat": 48.2711,
+"lon": 7.05355
+},
+{
+"name": "Coinches",
+"art": "village",
+"lat": 48.25306,
+"lon": 7.02305
+},
+{
+"name": "Combrimont",
+"art": "village",
+"lat": 48.27669,
+"lon": 7.06477
+},
+{
+"name": "Frapelle",
+"art": "village",
+"lat": 48.29363,
+"lon": 7.06408
+},
+{
+"name": "Gemaingoutte",
+"art": "village",
+"lat": 48.25388,
+"lon": 7.08512
+},
+{
+"name": "Lesseux",
+"art": "village",
+"lat": 48.28515,
+"lon": 7.08153
+},
+{
+"name": "Nayemont-les-Fosses",
+"art": "village",
+"lat": 48.29765,
+"lon": 7.00554
+},
+{
+"name": "Neuvillers-sur-Fave",
+"art": "village",
+"lat": 48.27864,
+"lon": 7.03813
+},
+{
+"name": "Pair-et-Grandrupt",
+"art": "village",
+"lat": 48.28101,
+"lon": 7.01608
+},
+{
+"name": "Raves",
+"art": "village",
+"lat": 48.26471,
+"lon": 7.04837
+},
+{
+"name": "Remomeix",
+"art": "village",
+"lat": 48.26988,
+"lon": 7.00189
+},
+{
+"name": "Saulcy-sur-Meurthe",
+"art": "village",
+"lat": 48.23769,
+"lon": 6.96043
+},
+{
+"name": "Schonach im Schwarzwald",
+"art": "village",
+"lat": 48.14271,
+"lon": 8.19749
+},
+{
+"name": "Blancherupt",
+"art": "village",
+"lat": 48.40845,
+"lon": 7.19238
+},
+{
+"name": "Saig",
+"art": "village",
+"lat": 47.89294,
+"lon": 8.17806
+},
+{
+"name": "Lenzkirch",
+"art": "village",
+"lat": 47.8682,
+"lon": 8.20228
+},
+{
+"name": "Kappel",
+"art": "village",
+"lat": 47.87322,
+"lon": 8.2323
+},
+{
+"name": "Glatten",
+"art": "village",
+"lat": 48.44417,
+"lon": 8.51342
+},
+{
+"name": "Lombach",
+"art": "village",
+"lat": 48.42967,
+"lon": 8.47138
+},
+{
+"name": "Schömberg",
+"art": "village",
+"lat": 48.39548,
+"lon": 8.40769
+},
+{
+"name": "Schwörstadt",
+"art": "village",
+"lat": 47.59228,
+"lon": 7.87382
+},
+{
+"name": "Niederdossenbach",
+"art": "village",
+"lat": 47.60561,
+"lon": 7.86962
+},
+{
+"name": "Schönau im Schwarzwald",
+"art": "town",
+"lat": 47.78618,
+"lon": 7.8934
+},
+{
+"name": "Muggenbrunn",
+"art": "village",
+"lat": 47.85719,
+"lon": 7.91681
+},
+{
+"name": "Hausen ob Verena",
+"art": "village",
+"lat": 48.05351,
+"lon": 8.72428
+},
+{
+"name": "Frittlingen",
+"art": "village",
+"lat": 48.12676,
+"lon": 8.70588
+},
+{
+"name": "Weilen unter den Rinnen",
+"art": "village",
+"lat": 48.18925,
+"lon": 8.76623
+},
+{
+"name": "Oberwolfach",
+"art": "village",
+"lat": 48.31697,
+"lon": 8.21724
+},
+{
+"name": "Wittnau",
+"art": "village",
+"lat": 47.94627,
+"lon": 7.81438
+},
+{
+"name": "Löffingen",
+"art": "town",
+"lat": 47.8839,
+"lon": 8.34466
+},
+{
+"name": "Schönwald",
+"art": "village",
+"lat": 48.10535,
+"lon": 8.20345
+},
+{
+"name": "Eisenbach",
+"art": "village",
+"lat": 47.96244,
+"lon": 8.27105
+},
+{
+"name": "Staufen im Breisgau",
+"art": "town",
+"lat": 47.88321,
+"lon": 7.73293
+},
+{
+"name": "Lauchringen",
+"art": "village",
+"lat": 47.62798,
+"lon": 8.31377
+},
+{
+"name": "Jestetten",
+"art": "village",
+"lat": 47.65,
+"lon": 8.56667
+},
+{
+"name": "Pfaffenweiler",
+"art": "village",
+"lat": 47.93613,
+"lon": 7.75417
+},
+{
+"name": "St. Georgen",
+"art": "town",
+"lat": 48.12576,
+"lon": 8.33302
+},
+{
+"name": "Talheim",
+"art": "village",
+"lat": 48.01096,
+"lon": 8.66175
+},
+{
+"name": "Sallneck",
+"art": "village",
+"lat": 47.72352,
+"lon": 7.77184
+},
+{
+"name": "Endingen am Kaiserstuhl",
+"art": "town",
+"lat": 48.14113,
+"lon": 7.7031
+},
+{
+"name": "Wellendingen",
+"art": "village",
+"lat": 48.1477,
+"lon": 8.69927
+},
+{
+"name": "Gengenbach",
+"art": "town",
+"lat": 48.40354,
+"lon": 8.01531
+},
+{
+"name": "Balgheim",
+"art": "village",
+"lat": 48.06653,
+"lon": 8.76468
+},
+{
+"name": "Seelbach",
+"art": "village",
+"lat": 48.31456,
+"lon": 7.94007
+},
+{
+"name": "Donaueschingen",
+"art": "town",
+"lat": 47.95342,
+"lon": 8.49593
+},
+{
+"name": "Reute",
+"art": "village",
+"lat": 48.08217,
+"lon": 7.82059
+},
+{
+"name": "Bad Säckingen",
+"art": "town",
+"lat": 47.55305,
+"lon": 7.94888
+},
+{
+"name": "Rheinfelden (Baden)",
+"art": "town",
+"lat": 47.56026,
+"lon": 7.78678
+},
+{
+"name": "Büsingen am Hochrhein",
+"art": "village",
+"lat": 47.6975,
+"lon": 8.69071
+},
+{
+"name": "Königsfeld im Schwarzwald",
+"art": "village",
+"lat": 48.14019,
+"lon": 8.4194
+},
+{
+"name": "Weilheim",
+"art": "village",
+"lat": 47.6582,
+"lon": 8.2413
+},
+{
+"name": "Horben",
+"art": "village",
+"lat": 47.9353,
+"lon": 7.85847
+},
+{
+"name": "Trossingen",
+"art": "town",
+"lat": 48.07506,
+"lon": 8.6363
+},
+{
+"name": "Herrischried",
+"art": "village",
+"lat": 47.66655,
+"lon": 8.00065
+},
+{
+"name": "Betzweiler",
+"art": "village",
+"lat": 48.36079,
+"lon": 8.48356
+},
+{
+"name": "Hilzingen",
+"art": "village",
+"lat": 47.765,
+"lon": 8.78477
+},
+{
+"name": "Wyhl am Kaiserstuhl",
+"art": "village",
+"lat": 48.16782,
+"lon": 7.65014
+},
+{
+"name": "Wurmlingen",
+"art": "village",
+"lat": 48.00266,
+"lon": 8.7766
+},
+{
+"name": "Bad Dürrheim",
+"art": "town",
+"lat": 48.02223,
+"lon": 8.52998
+},
+{
+"name": "Neuenweg",
+"art": "village",
+"lat": 47.79582,
+"lon": 7.82683
+},
+{
+"name": "Triberg",
+"art": "town",
+"lat": 48.1298,
+"lon": 8.23227
+},
+{
+"name": "Buchenbach",
+"art": "village",
+"lat": 47.96076,
+"lon": 8.00928
+},
+{
+"name": "Merdingen",
+"art": "village",
+"lat": 48.01958,
+"lon": 7.6848
+},
+{
+"name": "Haslach im Kinzigtal",
+"art": "town",
+"lat": 48.2769,
+"lon": 8.08716
+},
+{
+"name": "Ihringen",
+"art": "village",
+"lat": 48.04398,
+"lon": 7.64838
+},
+{
+"name": "Dietingen",
+"art": "village",
+"lat": 48.20548,
+"lon": 8.64673
+},
+{
+"name": "Müllheim im Markgräflerland",
+"art": "town",
+"lat": 47.80996,
+"lon": 7.62573
+},
+{
+"name": "Rheinhausen",
+"art": "village",
+"lat": 48.23384,
+"lon": 7.71449
+},
+{
+"name": "Hohentengen am Hochrhein",
+"art": "village",
+"lat": 47.57067,
+"lon": 8.43451
+},
+{
+"name": "Fischingen",
+"art": "village",
+"lat": 47.65001,
+"lon": 7.6
+},
+{
+"name": "Au",
+"art": "village",
+"lat": 47.95529,
+"lon": 7.82961
+},
+{
+"name": "Wutöschingen",
+"art": "village",
+"lat": 47.65962,
+"lon": 8.36518
+},
+{
+"name": "Berghaupten",
+"art": "village",
+"lat": 48.40755,
+"lon": 7.98676
+},
+{
+"name": "Unterkirnach",
+"art": "village",
+"lat": 48.07771,
+"lon": 8.36595
+},
+{
+"name": "Bad Bellingen",
+"art": "village",
+"lat": 47.73087,
+"lon": 7.55692
+},
+{
+"name": "St. Peter",
+"art": "village",
+"lat": 48.01774,
+"lon": 8.03585
+},
+{
+"name": "Schönenberg",
+"art": "village",
+"lat": 47.79304,
+"lon": 7.88221
+},
+{
+"name": "Bösingen",
+"art": "village",
+"lat": 48.23873,
+"lon": 8.55838
+},
+{
+"name": "Badenweiler",
+"art": "village",
+"lat": 47.80255,
+"lon": 7.67397
+},
+{
+"name": "Steinen",
+"art": "village",
+"lat": 47.64356,
+"lon": 7.73952
+},
+{
+"name": "Wolfach",
+"art": "town",
+"lat": 48.29858,
+"lon": 8.22261
+},
+{
+"name": "Grafenhausen",
+"art": "village",
+"lat": 47.77448,
+"lon": 8.26062
+},
+{
+"name": "Fischerbach",
+"art": "village",
+"lat": 48.28781,
+"lon": 8.11143
+},
+{
+"name": "Oberried",
+"art": "village",
+"lat": 47.93301,
+"lon": 7.94987
+},
+{
+"name": "Eschbach",
+"art": "village",
+"lat": 47.89039,
+"lon": 7.65429
+},
+{
+"name": "Sulz am Neckar",
+"art": "town",
+"lat": 48.36175,
+"lon": 8.63143
+},
+{
+"name": "Furtwangen",
+"art": "town",
+"lat": 48.05122,
+"lon": 8.20738
+},
+{
+"name": "Merzhausen",
+"art": "village",
+"lat": 47.96483,
+"lon": 7.82544
+},
+{
+"name": "Ühlingen",
+"art": "village",
+"lat": 47.7185,
+"lon": 8.31735
+},
+{
+"name": "Mühlenbach",
+"art": "village",
+"lat": 48.25404,
+"lon": 8.11058
+},
+{
+"name": "Ottenheim",
+"art": "village",
+"lat": 48.38616,
+"lon": 7.758
+},
+{
+"name": "Sasbach am Kaiserstuhl",
+"art": "village",
+"lat": 48.14027,
+"lon": 7.61578
+},
+{
+"name": "Dogern",
+"art": "village",
+"lat": 47.60846,
+"lon": 8.16912
+},
+{
+"name": "Denkingen",
+"art": "village",
+"lat": 48.1107,
+"lon": 8.73869
+},
+{
+"name": "Hausach",
+"art": "town",
+"lat": 48.28363,
+"lon": 8.17497
+},
+{
+"name": "Forchheim",
+"art": "village",
+"lat": 48.1638,
+"lon": 7.7036
+},
+{
+"name": "Aldingen",
+"art": "village",
+"lat": 48.09222,
+"lon": 8.70253
+},
+{
+"name": "Friesenheim",
+"art": "village",
+"lat": 48.37349,
+"lon": 7.88233
+},
+{
+"name": "Vöhrenbach",
+"art": "village",
+"lat": 48.04582,
+"lon": 8.30392
+},
+{
+"name": "Schömberg",
+"art": "town",
+"lat": 48.21106,
+"lon": 8.76046
+},
+{
+"name": "Gunningen",
+"art": "village",
+"lat": 48.04629,
+"lon": 8.69935
+},
+{
+"name": "Wembach",
+"art": "village",
+"lat": 47.7735,
+"lon": 7.88518
+},
+{
+"name": "Hofstetten",
+"art": "village",
+"lat": 48.25896,
+"lon": 8.06775
+},
+{
+"name": "Hardt",
+"art": "village",
+"lat": 48.18305,
+"lon": 8.40847
+},
+{
+"name": "Aitern",
+"art": "village",
+"lat": 47.8038,
+"lon": 7.89472
+},
+{
+"name": "Wies",
+"art": "village",
+"lat": 47.74936,
+"lon": 7.76897
+},
+{
+"name": "Dornhan",
+"art": "town",
+"lat": 48.35028,
+"lon": 8.50785
+},
+{
+"name": "Wehingen",
+"art": "village",
+"lat": 48.14849,
+"lon": 8.7933
+},
+{
+"name": "Hartheim",
+"art": "village",
+"lat": 47.93463,
+"lon": 7.62774
+},
+{
+"name": "Gutach im Breisgau",
+"art": "village",
+"lat": 48.11659,
+"lon": 7.99113
+},
+{
+"name": "Eichstetten am Kaiserstuhl",
+"art": "village",
+"lat": 48.09383,
+"lon": 7.73143
+},
+{
+"name": "Ehrsberg",
+"art": "village",
+"lat": 47.7437,
+"lon": 7.90611
+},
+{
+"name": "Epfendorf",
+"art": "village",
+"lat": 48.24786,
+"lon": 8.5969
+},
+{
+"name": "Heitersheim",
+"art": "town",
+"lat": 47.87351,
+"lon": 7.65903
+},
+{
+"name": "Gundelfingen",
+"art": "town",
+"lat": 48.04246,
+"lon": 7.86717
+},
+{
+"name": "Freiburg im Breisgau",
+"art": "city",
+"lat": 47.99609,
+"lon": 7.8494
+},
+{
+"name": "Rust",
+"art": "village",
+"lat": 48.26593,
+"lon": 7.72632
+},
+{
+"name": "Wehr",
+"art": "town",
+"lat": 47.62861,
+"lon": 7.90464
+},
+{
+"name": "Immendingen",
+"art": "village",
+"lat": 47.93916,
+"lon": 8.73442
+},
+{
+"name": "Herbolzheim",
+"art": "town",
+"lat": 48.22129,
+"lon": 7.77776
+},
+{
+"name": "Durchhausen",
+"art": "village",
+"lat": 48.0389,
+"lon": 8.67483
+},
+{
+"name": "Wittlingen",
+"art": "village",
+"lat": 47.65586,
+"lon": 7.64984
+},
+{
+"name": "Tengen",
+"art": "town",
+"lat": 47.8166,
+"lon": 8.65942
+},
+{
+"name": "St. Märgen",
+"art": "village",
+"lat": 48.00776,
+"lon": 8.09277
+},
+{
+"name": "Geisingen",
+"art": "town",
+"lat": 47.92297,
+"lon": 8.64918
+},
+{
+"name": "Bad Rippoldsau",
+"art": "village",
+"lat": 48.42854,
+"lon": 8.32859
+},
+{
+"name": "Nordrach",
+"art": "village",
+"lat": 48.40044,
+"lon": 8.08365
+},
+{
+"name": "Waldkirch",
+"art": "town",
+"lat": 48.09394,
+"lon": 7.96101
+},
+{
+"name": "Breisach am Rhein",
+"art": "town",
+"lat": 48.02914,
+"lon": 7.58061
+},
+{
+"name": "Stühlingen",
+"art": "village",
+"lat": 47.74704,
+"lon": 8.44745
+},
+{
+"name": "Bonndorf",
+"art": "town",
+"lat": 47.81902,
+"lon": 8.34155
+},
+{
+"name": "Engen",
+"art": "town",
+"lat": 47.85324,
+"lon": 8.77045
+},
+{
+"name": "Gutach (Schwarzwaldbahn)",
+"art": "village",
+"lat": 48.2487,
+"lon": 8.21166
+},
+{
+"name": "Denzlingen",
+"art": "town",
+"lat": 48.06692,
+"lon": 7.88627
+},
+{
+"name": "Wieslet",
+"art": "village",
+"lat": 47.68868,
+"lon": 7.79809
+},
+{
+"name": "Tuningen",
+"art": "village",
+"lat": 48.02562,
+"lon": 8.60164
+},
+{
+"name": "Villingen-Schwenningen",
+"art": "town",
+"lat": 48.06315,
+"lon": 8.49296
+},
+{
+"name": "Ringsheim",
+"art": "village",
+"lat": 48.24781,
+"lon": 7.77964
+},
+{
+"name": "Dautmergen",
+"art": "village",
+"lat": 48.24225,
+"lon": 8.74129
+},
+{
+"name": "Ebringen",
+"art": "village",
+"lat": 47.95788,
+"lon": 7.77555
+},
+{
+"name": "Loßburg",
+"art": "village",
+"lat": 48.41305,
+"lon": 8.45157
+},
+{
+"name": "Stegen",
+"art": "village",
+"lat": 47.98155,
+"lon": 7.96415
+},
+{
+"name": "Ohlsbach",
+"art": "village",
+"lat": 48.43167,
+"lon": 7.9939
+},
+{
+"name": "Friedenweiler",
+"art": "village",
+"lat": 47.91708,
+"lon": 8.25719
+},
+{
+"name": "Riegel am Kaiserstuhl",
+"art": "village",
+"lat": 48.15094,
+"lon": 7.7505
+},
+{
+"name": "Weisweil",
+"art": "village",
+"lat": 48.20104,
+"lon": 7.67563
+},
+{
+"name": "Bahlingen am Kaiserstuhl",
+"art": "village",
+"lat": 48.12362,
+"lon": 7.73578
+},
+{
+"name": "Meißenheim",
+"art": "village",
+"lat": 48.41051,
+"lon": 7.77347
+},
+{
+"name": "Bräunlingen",
+"art": "town",
+"lat": 47.93006,
+"lon": 8.44833
+},
+{
+"name": "Dormettingen",
+"art": "village",
+"lat": 48.23857,
+"lon": 8.7734
+},
+{
+"name": "Ratshausen",
+"art": "village",
+"lat": 48.19356,
+"lon": 8.79471
+},
+{
+"name": "Hausen im Wiesental",
+"art": "village",
+"lat": 47.68291,
+"lon": 7.83954
+},
+{
+"name": "Sölden",
+"art": "village",
+"lat": 47.93359,
+"lon": 7.81195
+},
+{
+"name": "Tunau",
+"art": "village",
+"lat": 47.78652,
+"lon": 7.92444
+},
+{
+"name": "Hüfingen",
+"art": "town",
+"lat": 47.92695,
+"lon": 8.48922
+},
+{
+"name": "Emmendingen",
+"art": "town",
+"lat": 48.12066,
+"lon": 7.85099
+},
+{
+"name": "Hinterzarten",
+"art": "village",
+"lat": 47.90637,
+"lon": 8.10362
+},
+{
+"name": "Lauterbach",
+"art": "village",
+"lat": 48.2281,
+"lon": 8.34302
+},
+{
+"name": "Binzen",
+"art": "village",
+"lat": 47.63123,
+"lon": 7.62435
+},
+{
+"name": "Tegernau",
+"art": "village",
+"lat": 47.71939,
+"lon": 7.79503
+},
+{
+"name": "Mahlberg",
+"art": "village",
+"lat": 48.28715,
+"lon": 7.81242
+},
+{
+"name": "Vöhringen",
+"art": "village",
+"lat": 48.33483,
+"lon": 8.66308
+},
+{
+"name": "Biberach",
+"art": "village",
+"lat": 48.33888,
+"lon": 8.02814
+},
+{
+"name": "Murg",
+"art": "village",
+"lat": 47.55653,
+"lon": 8.02511
+},
+{
+"name": "Kirchzarten",
+"art": "town",
+"lat": 47.96515,
+"lon": 7.95733
+},
+{
+"name": "Deißlingen",
+"art": "village",
+"lat": 48.11215,
+"lon": 8.60489
+},
+{
+"name": "Utzenfeld",
+"art": "village",
+"lat": 47.80105,
+"lon": 7.91579
+},
+{
+"name": "Aichhalden",
+"art": "village",
+"lat": 48.26793,
+"lon": 8.39956
+},
+{
+"name": "Oberharmersbach",
+"art": "village",
+"lat": 48.37277,
+"lon": 8.12678
+},
+{
+"name": "Eggingen",
+"art": "village",
+"lat": 47.69626,
+"lon": 8.39544
+},
+{
+"name": "Mönchweiler",
+"art": "village",
+"lat": 48.09934,
+"lon": 8.42676
+},
+{
+"name": "Hüsingen",
+"art": "village",
+"lat": 47.63067,
+"lon": 7.74034
+},
+{
+"name": "Ehrenstetten",
+"art": "village",
+"lat": 47.91377,
+"lon": 7.75259
+},
+{
+"name": "Hecklingen",
+"art": "village",
+"lat": 48.16988,
+"lon": 7.77123
+},
+{
+"name": "Dießen",
+"art": "village",
+"lat": 48.42935,
+"lon": 8.59211
+},
+{
+"name": "Neckarhausen",
+"art": "village",
+"lat": 48.39784,
+"lon": 8.64689
+},
+{
+"name": "Dettingen",
+"art": "village",
+"lat": 48.4165,
+"lon": 8.63149
+},
+{
+"name": "Dettlingen",
+"art": "village",
+"lat": 48.44233,
+"lon": 8.56987
+},
+{
+"name": "Bittelbronn",
+"art": "village",
+"lat": 48.44363,
+"lon": 8.58716
+},
+{
+"name": "Niederrotweil",
+"art": "village",
+"lat": 48.08519,
+"lon": 7.61158
+},
+{
+"name": "Oberrotweil",
+"art": "village",
+"lat": 48.08983,
+"lon": 7.63056
+},
+{
+"name": "Oberbergen",
+"art": "village",
+"lat": 48.09608,
+"lon": 7.65697
+},
+{
+"name": "Schelingen",
+"art": "village",
+"lat": 48.10405,
+"lon": 7.68272
+},
+{
+"name": "Grißheim",
+"art": "village",
+"lat": 47.87205,
+"lon": 7.59047
+},
+{
+"name": "Seefelden",
+"art": "village",
+"lat": 47.85921,
+"lon": 7.63929
+},
+{
+"name": "Tiengen",
+"art": "village",
+"lat": 47.98424,
+"lon": 7.71531
+},
+{
+"name": "Mengen",
+"art": "village",
+"lat": 47.95778,
+"lon": 7.70945
+},
+{
+"name": "Oberiflingen",
+"art": "village",
+"lat": 48.42433,
+"lon": 8.55485
+},
+{
+"name": "Unteriflingen",
+"art": "village",
+"lat": 48.42018,
+"lon": 8.54655
+},
+{
+"name": "Dürrenmettstetten",
+"art": "village",
+"lat": 48.38613,
+"lon": 8.58077
+},
+{
+"name": "Munzingen",
+"art": "village",
+"lat": 47.96964,
+"lon": 7.69823
+},
+{
+"name": "Lackendorf",
+"art": "village",
+"lat": 48.19122,
+"lon": 8.53304
+},
+{
+"name": "Stetten",
+"art": "village",
+"lat": 48.17878,
+"lon": 8.53676
+},
+{
+"name": "Flözlingen",
+"art": "village",
+"lat": 48.16636,
+"lon": 8.52957
+},
+{
+"name": "Horgen",
+"art": "village",
+"lat": 48.14741,
+"lon": 8.54997
+},
+{
+"name": "Offnadingen",
+"art": "village",
+"lat": 47.93392,
+"lon": 7.71301
+},
+{
+"name": "Pfohren",
+"art": "village",
+"lat": 47.9389,
+"lon": 8.55235
+},
+{
+"name": "Grüningen",
+"art": "village",
+"lat": 47.9842,
+"lon": 8.47158
+},
+{
+"name": "Marbach",
+"art": "village",
+"lat": 48.03191,
+"lon": 8.47132
+},
+{
+"name": "Ottoschwanden",
+"art": "village",
+"lat": 48.18676,
+"lon": 7.89771
+},
+{
+"name": "Schönenbach",
+"art": "village",
+"lat": 48.04611,
+"lon": 8.23172
+},
+{
+"name": "Neuneck",
+"art": "village",
+"lat": 48.42031,
+"lon": 8.52584
+},
+{
+"name": "Böffingen",
+"art": "village",
+"lat": 48.4321,
+"lon": 8.5231
+},
+{
+"name": "Bickensohl",
+"art": "village",
+"lat": 48.07726,
+"lon": 7.64686
+},
+{
+"name": "Wolterdingen",
+"art": "village",
+"lat": 47.96871,
+"lon": 8.42709
+},
+{
+"name": "Schweighof",
+"art": "village",
+"lat": 47.80586,
+"lon": 7.7025
+},
+{
+"name": "Bergfelden",
+"art": "village",
+"lat": 48.34606,
+"lon": 8.68478
+},
+{
+"name": "Langenschiltach",
+"art": "village",
+"lat": 48.16018,
+"lon": 8.3166
+},
+{
+"name": "Kirnbach",
+"art": "village",
+"lat": 48.2712,
+"lon": 8.23016
+},
+{
+"name": "Wittenweier",
+"art": "village",
+"lat": 48.32882,
+"lon": 7.75722
+},
+{
+"name": "Aasen",
+"art": "village",
+"lat": 47.98099,
+"lon": 8.54955
+},
+{
+"name": "Biesingen",
+"art": "village",
+"lat": 47.98774,
+"lon": 8.58515
+},
+{
+"name": "Hopfau",
+"art": "village",
+"lat": 48.3721,
+"lon": 8.57771
+},
+{
+"name": "Oberbaldingen",
+"art": "village",
+"lat": 47.97593,
+"lon": 8.60437
+},
+{
+"name": "Aufen",
+"art": "village",
+"lat": 47.96328,
+"lon": 8.47288
+},
+{
+"name": "Überauchen",
+"art": "village",
+"lat": 48.01259,
+"lon": 8.45349
+},
+{
+"name": "Kirchdorf",
+"art": "village",
+"lat": 48.01513,
+"lon": 8.47012
+},
+{
+"name": "Klengen",
+"art": "village",
+"lat": 48.00688,
+"lon": 8.46858
+},
+{
+"name": "Tannheim",
+"art": "village",
+"lat": 47.99913,
+"lon": 8.41008
+},
+{
+"name": "Pfaffenweiler",
+"art": "village",
+"lat": 48.03364,
+"lon": 8.41958
+},
+{
+"name": "Rietheim",
+"art": "village",
+"lat": 48.03153,
+"lon": 8.45667
+},
+{
+"name": "Mauchen",
+"art": "village",
+"lat": 47.76362,
+"lon": 7.59273
+},
+{
+"name": "Unterbaldingen",
+"art": "village",
+"lat": 47.96885,
+"lon": 8.61383
+},
+{
+"name": "Neudingen",
+"art": "village",
+"lat": 47.91169,
+"lon": 8.57112
+},
+{
+"name": "Gutmadingen",
+"art": "village",
+"lat": 47.91064,
+"lon": 8.61582
+},
+{
+"name": "Erdmannsweiler",
+"art": "village",
+"lat": 48.14357,
+"lon": 8.45258
+},
+{
+"name": "Gremmelsbach",
+"art": "village",
+"lat": 48.15907,
+"lon": 8.25552
+},
+{
+"name": "Eschbach",
+"art": "village",
+"lat": 48.00223,
+"lon": 7.97905
+},
+{
+"name": "Unteribental",
+"art": "village",
+"lat": 47.98111,
+"lon": 8.00696
+},
+{
+"name": "Saint-Maurice-sur-Moselle",
+"art": "village",
+"lat": 47.85883,
+"lon": 6.82449
+},
+{
+"name": "Bussang",
+"art": "village",
+"lat": 47.88562,
+"lon": 6.85548
+},
+{
+"name": "Ventron",
+"art": "village",
+"lat": 47.94143,
+"lon": 6.87203
+},
+{
+"name": "Ettenheimmünster",
+"art": "village",
+"lat": 48.24304,
+"lon": 7.87532
+},
+{
+"name": "Niederweiler",
+"art": "village",
+"lat": 47.80712,
+"lon": 7.65332
+},
+{
+"name": "Königschaffhausen",
+"art": "village",
+"lat": 48.13498,
+"lon": 7.65617
+},
+{
+"name": "Rötenbach",
+"art": "village",
+"lat": 47.89272,
+"lon": 8.29537
+},
+{
+"name": "Brigach",
+"art": "village",
+"lat": 48.11446,
+"lon": 8.30842
+},
+{
+"name": "Bollenbach",
+"art": "village",
+"lat": 48.29211,
+"lon": 8.0735
+},
+{
+"name": "Brunstatt",
+"art": "village",
+"lat": 47.72804,
+"lon": 7.32546
+},
+{
+"name": "Hintschingen",
+"art": "village",
+"lat": 47.9243,
+"lon": 8.69805
+},
+{
+"name": "Enkenstein",
+"art": "village",
+"lat": 47.68054,
+"lon": 7.80925
+},
+{
+"name": "Hausen an der Möhlin",
+"art": "village",
+"lat": 47.95507,
+"lon": 7.67088
+},
+{
+"name": "Schlatt",
+"art": "village",
+"lat": 47.92492,
+"lon": 7.67298
+},
+{
+"name": "Grezhausen",
+"art": "village",
+"lat": 47.96707,
+"lon": 7.6448
+},
+{
+"name": "Feldkirch",
+"art": "village",
+"lat": 47.93609,
+"lon": 7.64739
+},
+{
+"name": "Biengen",
+"art": "village",
+"lat": 47.93876,
+"lon": 7.69123
+},
+{
+"name": "Neuhausen",
+"art": "village",
+"lat": 48.13221,
+"lon": 8.45814
+},
+{
+"name": "Betra",
+"art": "village",
+"lat": 48.41179,
+"lon": 8.66282
+},
+{
+"name": "Löcherberg",
+"art": "village",
+"lat": 48.43295,
+"lon": 8.17588
+},
+{
+"name": "Oberrimsingen",
+"art": "village",
+"lat": 47.97722,
+"lon": 7.66273
+},
+{
+"name": "Felldorf",
+"art": "village",
+"lat": 48.43221,
+"lon": 8.78437
+},
+{
+"name": "Harthausen",
+"art": "village",
+"lat": 48.26194,
+"lon": 8.6305
+},
+{
+"name": "Trichtingen",
+"art": "village",
+"lat": 48.27634,
+"lon": 8.65126
+},
+{
+"name": "Talhausen",
+"art": "village",
+"lat": 48.2245,
+"lon": 8.59742
+},
+{
+"name": "Irslingen",
+"art": "village",
+"lat": 48.22926,
+"lon": 8.63978
+},
+{
+"name": "Schapbach",
+"art": "village",
+"lat": 48.37776,
+"lon": 8.29131
+},
+{
+"name": "Halbmeil",
+"art": "village",
+"lat": 48.29013,
+"lon": 8.2709
+},
+{
+"name": "Schura",
+"art": "village",
+"lat": 48.05453,
+"lon": 8.64405
+},
+{
+"name": "Mühlheim",
+"art": "village",
+"lat": 48.38011,
+"lon": 8.69851
+},
+{
+"name": "Dettensee",
+"art": "village",
+"lat": 48.42011,
+"lon": 8.72183
+},
+{
+"name": "Welmlingen",
+"art": "village",
+"lat": 47.69009,
+"lon": 7.56181
+},
+{
+"name": "Leidringen",
+"art": "village",
+"lat": 48.266,
+"lon": 8.70752
+},
+{
+"name": "Gündlingen",
+"art": "village",
+"lat": 48.01405,
+"lon": 7.64129
+},
+{
+"name": "Niederrimsingen",
+"art": "village",
+"lat": 47.98536,
+"lon": 7.66766
+},
+{
+"name": "Wittershausen",
+"art": "village",
+"lat": 48.31645,
+"lon": 8.63872
+},
+{
+"name": "Heiligenzimmern",
+"art": "village",
+"lat": 48.33064,
+"lon": 8.7276
+},
+{
+"name": "Britzingen",
+"art": "village",
+"lat": 47.82907,
+"lon": 7.67059
+},
+{
+"name": "Schmidhofen",
+"art": "village",
+"lat": 47.89063,
+"lon": 7.69298
+},
+{
+"name": "Gallenweiler",
+"art": "village",
+"lat": 47.88349,
+"lon": 7.67984
+},
+{
+"name": "Wettelbrunn",
+"art": "village",
+"lat": 47.87167,
+"lon": 7.69486
+},
+{
+"name": "Grunern",
+"art": "village",
+"lat": 47.87137,
+"lon": 7.72079
+},
+{
+"name": "Hügelheim",
+"art": "village",
+"lat": 47.82902,
+"lon": 7.62149
+},
+{
+"name": "Zunzingen",
+"art": "village",
+"lat": 47.82077,
+"lon": 7.65272
+},
+{
+"name": "Gößlingen",
+"art": "village",
+"lat": 48.23056,
+"lon": 8.69515
+},
+{
+"name": "Neuhausen",
+"art": "village",
+"lat": 47.83872,
+"lon": 8.77369
+},
+{
+"name": "Anselfingen",
+"art": "village",
+"lat": 47.84589,
+"lon": 8.7629
+},
+{
+"name": "Hütten",
+"art": "village",
+"lat": 47.62756,
+"lon": 7.95007
+},
+{
+"name": "Bad Imnau",
+"art": "village",
+"lat": 48.40418,
+"lon": 8.77728
+},
+{
+"name": "Altoberndorf",
+"art": "village",
+"lat": 48.27491,
+"lon": 8.59634
+},
+{
+"name": "Dattingen",
+"art": "village",
+"lat": 47.83375,
+"lon": 7.65749
+},
+{
+"name": "Herrenzimmern",
+"art": "village",
+"lat": 48.22422,
+"lon": 8.57903
+},
+{
+"name": "Kaltbrunn",
+"art": "village",
+"lat": 48.34644,
+"lon": 8.35187
+},
+{
+"name": "Reinerzau",
+"art": "village",
+"lat": 48.35857,
+"lon": 8.37225
+},
+{
+"name": "Römlinsdorf",
+"art": "village",
+"lat": 48.32485,
+"lon": 8.4829
+},
+{
+"name": "Geißlingen",
+"art": "village",
+"lat": 47.62036,
+"lon": 8.39192
+},
+{
+"name": "Aftersteg",
+"art": "village",
+"lat": 47.84302,
+"lon": 7.9284
+},
+{
+"name": "Brittheim",
+"art": "village",
+"lat": 48.29362,
+"lon": 8.68182
+},
+{
+"name": "Rohrbach",
+"art": "village",
+"lat": 48.07465,
+"lon": 8.25596
+},
+{
+"name": "Bickelsberg",
+"art": "village",
+"lat": 48.29258,
+"lon": 8.69867
+},
+{
+"name": "Bombach",
+"art": "village",
+"lat": 48.17883,
+"lon": 7.81776
+},
+{
+"name": "Bannholz",
+"art": "village",
+"lat": 47.67564,
+"lon": 8.16339
+},
+{
+"name": "Tiengen",
+"art": "town",
+"lat": 47.63525,
+"lon": 8.27685
+},
+{
+"name": "Binsdorf",
+"art": "village",
+"lat": 48.30454,
+"lon": 8.75989
+},
+{
+"name": "Wilflingen",
+"art": "village",
+"lat": 48.15315,
+"lon": 8.72461
+},
+{
+"name": "Reichenbach",
+"art": "village",
+"lat": 48.42671,
+"lon": 8.01411
+},
+{
+"name": "Thiaville-sur-Meurthe",
+"art": "village",
+"lat": 48.4132,
+"lon": 6.8093
+},
+{
+"name": "Arrentès-de-Corcieux",
+"art": "village",
+"lat": 48.14557,
+"lon": 6.8651
+},
+{
+"name": "Barbey-Seroux",
+"art": "village",
+"lat": 48.14246,
+"lon": 6.84004
+},
+{
+"name": "Ban-de-Sapt",
+"art": "village",
+"lat": 48.3435,
+"lon": 7.0145
+},
+{
+"name": "Ban-sur-Meurthe-Clefcy",
+"art": "village",
+"lat": 48.17431,
+"lon": 6.97743
+},
+{
+"name": "Belval",
+"art": "village",
+"lat": 48.41002,
+"lon": 7.05267
+},
+{
+"name": "Biffontaine",
+"art": "village",
+"lat": 48.21132,
+"lon": 6.80516
+},
+{
+"name": "Châtas",
+"art": "village",
+"lat": 48.36221,
+"lon": 7.03556
+},
+{
+"name": "Corcieux",
+"art": "village",
+"lat": 48.17259,
+"lon": 6.87859
+},
+{
+"name": "Denipaire",
+"art": "village",
+"lat": 48.3439,
+"lon": 6.9671
+},
+{
+"name": "Entre-deux-Eaux",
+"art": "village",
+"lat": 48.23195,
+"lon": 6.99251
+},
+{
+"name": "Gerbépal",
+"art": "village",
+"lat": 48.15124,
+"lon": 6.92289
+},
+{
+"name": "Grandrupt",
+"art": "village",
+"lat": 48.3724,
+"lon": 7.0583
+},
+{
+"name": "Hurbache",
+"art": "village",
+"lat": 48.35046,
+"lon": 6.93525
+},
+{
+"name": "La Croix-aux-Mines",
+"art": "village",
+"lat": 48.2187,
+"lon": 7.04881
+},
+{
+"name": "La Bourgonce",
+"art": "village",
+"lat": 48.31189,
+"lon": 6.82805
+},
+{
+"name": "La Voivre",
+"art": "village",
+"lat": 48.33411,
+"lon": 6.90024
+},
+{
+"name": "La Petite-Raon",
+"art": "village",
+"lat": 48.40719,
+"lon": 6.99552
+},
+{
+"name": "La Salle",
+"art": "village",
+"lat": 48.32376,
+"lon": 6.82747
+},
+{
+"name": "La Houssière",
+"art": "village",
+"lat": 48.19605,
+"lon": 6.85414
+},
+{
+"name": "Les Rouges-Eaux",
+"art": "village",
+"lat": 48.26363,
+"lon": 6.80253
+},
+{
+"name": "Liézey",
+"art": "village",
+"lat": 48.09444,
+"lon": 6.80607
+},
+{
+"name": "Le Puid",
+"art": "village",
+"lat": 48.39357,
+"lon": 7.04105
+},
+{
+"name": "Le Mont",
+"art": "village",
+"lat": 48.40969,
+"lon": 7.02716
+},
+{
+"name": "Le Saulcy",
+"art": "village",
+"lat": 48.41345,
+"lon": 7.0428
+},
+{
+"name": "Le Valtin",
+"art": "village",
+"lat": 48.09843,
+"lon": 7.02362
+},
+{
+"name": "Le Vermont",
+"art": "village",
+"lat": 48.38722,
+"lon": 7.05772
+},
+{
+"name": "Mandray",
+"art": "village",
+"lat": 48.21882,
+"lon": 6.99627
+},
+{
+"name": "Nompatelize",
+"art": "village",
+"lat": 48.3261,
+"lon": 6.854
+},
+{
+"name": "Moussey",
+"art": "village",
+"lat": 48.43075,
+"lon": 7.02372
+},
+{
+"name": "Ménil-de-Senones",
+"art": "village",
+"lat": 48.37749,
+"lon": 6.99612
+},
+{
+"name": "Plainfaing",
+"art": "village",
+"lat": 48.17287,
+"lon": 7.01485
+},
+{
+"name": "Saint-Jean-d'Ormont",
+"art": "village",
+"lat": 48.3334,
+"lon": 6.9888
+},
+{
+"name": "Saint-Remy",
+"art": "village",
+"lat": 48.34764,
+"lon": 6.82832
+},
+{
+"name": "Saint-Stail",
+"art": "village",
+"lat": 48.37526,
+"lon": 7.0697
+},
+{
+"name": "Saint-Léonard",
+"art": "village",
+"lat": 48.21542,
+"lon": 6.94527
+},
+{
+"name": "Saint-Michel-sur-Meurthe",
+"art": "village",
+"lat": 48.31676,
+"lon": 6.88757
+},
+{
+"name": "Taintrux",
+"art": "village",
+"lat": 48.24999,
+"lon": 6.90034
+},
+{
+"name": "Wisembach",
+"art": "village",
+"lat": 48.258,
+"lon": 7.10688
+},
+{
+"name": "Vieux-Moulin",
+"art": "village",
+"lat": 48.39607,
+"lon": 6.9997
+},
+{
+"name": "Neuné",
+"art": "village",
+"lat": 48.17582,
+"lon": 6.83243
+},
+{
+"name": "Xonrupt-Longemer",
+"art": "village",
+"lat": 48.08128,
+"lon": 6.92668
+},
+{
+"name": "Riedlingen",
+"art": "village",
+"lat": 47.71491,
+"lon": 7.63543
+},
+{
+"name": "Neuershausen",
+"art": "village",
+"lat": 48.0692,
+"lon": 7.77142
+},
+{
+"name": "Wagenstadt",
+"art": "village",
+"lat": 48.20763,
+"lon": 7.79523
+},
+{
+"name": "Bleichheim",
+"art": "village",
+"lat": 48.20812,
+"lon": 7.83052
+},
+{
+"name": "Tutschfelden",
+"art": "village",
+"lat": 48.21536,
+"lon": 7.80805
+},
+{
+"name": "Broggingen",
+"art": "village",
+"lat": 48.21874,
+"lon": 7.8294
+},
+{
+"name": "Ettenheimweiler",
+"art": "village",
+"lat": 48.23578,
+"lon": 7.82082
+},
+{
+"name": "Nordweil",
+"art": "village",
+"lat": 48.19251,
+"lon": 7.81506
+},
+{
+"name": "Waltershofen",
+"art": "village",
+"lat": 48.02419,
+"lon": 7.71915
+},
+{
+"name": "Göschweiler",
+"art": "village",
+"lat": 47.8583,
+"lon": 8.31117
+},
+{
+"name": "Wildtal",
+"art": "village",
+"lat": 48.03412,
+"lon": 7.8776
+},
+{
+"name": "Vaufrey",
+"art": "village",
+"lat": 47.34815,
+"lon": 6.92356
+},
+{
+"name": "Oberwangen",
+"art": "village",
+"lat": 47.77648,
+"lon": 8.37735
+},
+{
+"name": "Weizen",
+"art": "village",
+"lat": 47.77917,
+"lon": 8.46313
+},
+{
+"name": "Schwaningen",
+"art": "village",
+"lat": 47.77866,
+"lon": 8.42887
+},
+{
+"name": "Nordhalden",
+"art": "village",
+"lat": 47.80722,
+"lon": 8.60685
+},
+{
+"name": "Horheim",
+"art": "village",
+"lat": 47.64887,
+"lon": 8.34709
+},
+{
+"name": "Degernau",
+"art": "village",
+"lat": 47.66791,
+"lon": 8.38256
+},
+{
+"name": "Hochstetten",
+"art": "village",
+"lat": 48.01908,
+"lon": 7.60983
+},
+{
+"name": "Leutersberg",
+"art": "village",
+"lat": 47.96682,
+"lon": 7.77994
+},
+{
+"name": "Bottingen",
+"art": "village",
+"lat": 48.09035,
+"lon": 7.78407
+},
+{
+"name": "Nimburg",
+"art": "village",
+"lat": 48.10493,
+"lon": 7.77482
+},
+{
+"name": "Bachheim",
+"art": "village",
+"lat": 47.85953,
+"lon": 8.40152
+},
+{
+"name": "Endenburg",
+"art": "village",
+"lat": 47.71319,
+"lon": 7.73549
+},
+{
+"name": "Buchenberg",
+"art": "village",
+"lat": 48.16123,
+"lon": 8.37814
+},
+{
+"name": "Glatt",
+"art": "village",
+"lat": 48.38781,
+"lon": 8.6294
+},
+{
+"name": "Bettenhausen",
+"art": "village",
+"lat": 48.3744,
+"lon": 8.54052
+},
+{
+"name": "Andelnans",
+"art": "village",
+"lat": 47.60296,
+"lon": 6.86827
+},
+{
+"name": "Angeot",
+"art": "village",
+"lat": 47.69619,
+"lon": 7.01164
+},
+{
+"name": "Anjoutey",
+"art": "village",
+"lat": 47.70132,
+"lon": 6.93263
+},
+{
+"name": "Argiésans",
+"art": "village",
+"lat": 47.6025,
+"lon": 6.82148
+},
+{
+"name": "Autrechêne",
+"art": "village",
+"lat": 47.59397,
+"lon": 6.95806
+},
+{
+"name": "Banvillars",
+"art": "village",
+"lat": 47.59246,
+"lon": 6.81592
+},
+{
+"name": "Bermont",
+"art": "village",
+"lat": 47.58012,
+"lon": 6.85393
+},
+{
+"name": "Bessoncourt",
+"art": "village",
+"lat": 47.64488,
+"lon": 6.93257
+},
+{
+"name": "Bethonvilliers",
+"art": "village",
+"lat": 47.68063,
+"lon": 6.9641
+},
+{
+"name": "Boron",
+"art": "village",
+"lat": 47.56072,
+"lon": 7.01143
+},
+{
+"name": "Botans",
+"art": "village",
+"lat": 47.59696,
+"lon": 6.84834
+},
+{
+"name": "Bourg-sous-Châtelet",
+"art": "village",
+"lat": 47.70106,
+"lon": 6.94716
+},
+{
+"name": "Bourogne",
+"art": "village",
+"lat": 47.56123,
+"lon": 6.91992
+},
+{
+"name": "Bretagne",
+"art": "village",
+"lat": 47.59515,
+"lon": 6.99844
+},
+{
+"name": "Brebotte",
+"art": "village",
+"lat": 47.57801,
+"lon": 6.97259
+},
+{
+"name": "Charmois",
+"art": "village",
+"lat": 47.57338,
+"lon": 6.94057
+},
+{
+"name": "Chavanatte",
+"art": "village",
+"lat": 47.57921,
+"lon": 7.06665
+},
+{
+"name": "Chaux",
+"art": "village",
+"lat": 47.70514,
+"lon": 6.83638
+},
+{
+"name": "Chèvremont",
+"art": "village",
+"lat": 47.62721,
+"lon": 6.92196
+},
+{
+"name": "Courtelevant",
+"art": "village",
+"lat": 47.51625,
+"lon": 7.08005
+},
+{
+"name": "Courcelles",
+"art": "village",
+"lat": 47.49875,
+"lon": 7.07693
+},
+{
+"name": "Cravanche",
+"art": "village",
+"lat": 47.65554,
+"lon": 6.83661
+},
+{
+"name": "Denney",
+"art": "village",
+"lat": 47.65875,
+"lon": 6.91711
+},
+{
+"name": "Cunelières",
+"art": "village",
+"lat": 47.62576,
+"lon": 6.99908
+},
+{
+"name": "Eguenigue",
+"art": "village",
+"lat": 47.67027,
+"lon": 6.93399
+},
+{
+"name": "Dorans",
+"art": "village",
+"lat": 47.58673,
+"lon": 6.84099
+},
+{
+"name": "Faverois",
+"art": "village",
+"lat": 47.52239,
+"lon": 7.03484
+},
+{
+"name": "Fêche-l'Église",
+"art": "village",
+"lat": 47.5049,
+"lon": 6.95106
+},
+{
+"name": "Éloie",
+"art": "village",
+"lat": 47.6897,
+"lon": 6.87197
+},
+{
+"name": "Étueffont",
+"art": "village",
+"lat": 47.72326,
+"lon": 6.92282
+},
+{
+"name": "Fontaine",
+"art": "village",
+"lat": 47.65999,
+"lon": 6.9996
+},
+{
+"name": "Fontenelle",
+"art": "village",
+"lat": 47.62158,
+"lon": 6.95804
+},
+{
+"name": "Felon",
+"art": "village",
+"lat": 47.70634,
+"lon": 6.97745
+},
+{
+"name": "Florimont",
+"art": "village",
+"lat": 47.51111,
+"lon": 7.06874
+},
+{
+"name": "Froidefontaine",
+"art": "village",
+"lat": 47.565,
+"lon": 6.95059
+},
+{
+"name": "Grosmagny",
+"art": "village",
+"lat": 47.72356,
+"lon": 6.88549
+},
+{
+"name": "Foussemagne",
+"art": "village",
+"lat": 47.63514,
+"lon": 7.004
+},
+{
+"name": "Frais",
+"art": "village",
+"lat": 47.64564,
+"lon": 6.98655
+},
+{
+"name": "Lachapelle-sous-Chaux",
+"art": "village",
+"lat": 47.70319,
+"lon": 6.81974
+},
+{
+"name": "Lachapelle-sous-Rougemont",
+"art": "village",
+"lat": 47.71255,
+"lon": 7.01574
+},
+{
+"name": "Grosne",
+"art": "village",
+"lat": 47.57507,
+"lon": 6.99874
+},
+{
+"name": "Joncherey",
+"art": "village",
+"lat": 47.52603,
+"lon": 7.00208
+},
+{
+"name": "Larivière",
+"art": "village",
+"lat": 47.6757,
+"lon": 6.99817
+},
+{
+"name": "Lamadeleine-Val-des-Anges",
+"art": "village",
+"lat": 47.76164,
+"lon": 6.9141
+},
+{
+"name": "Lagrange",
+"art": "village",
+"lat": 47.6804,
+"lon": 6.97996
+},
+{
+"name": "Leval",
+"art": "village",
+"lat": 47.72917,
+"lon": 6.98101
+},
+{
+"name": "Lepuix-Neuf",
+"art": "village",
+"lat": 47.54011,
+"lon": 7.10029
+},
+{
+"name": "Lepuix",
+"art": "village",
+"lat": 47.7597,
+"lon": 6.81839
+},
+{
+"name": "Méziré",
+"art": "village",
+"lat": 47.53755,
+"lon": 6.92141
+},
+{
+"name": "Meroux",
+"art": "village",
+"lat": 47.59607,
+"lon": 6.89915
+},
+{
+"name": "Menoncourt",
+"art": "village",
+"lat": 47.67059,
+"lon": 6.94398
+},
+{
+"name": "Novillard",
+"art": "village",
+"lat": 47.60652,
+"lon": 6.96959
+},
+{
+"name": "Moval",
+"art": "village",
+"lat": 47.58792,
+"lon": 6.8829
+},
+{
+"name": "Morvillars",
+"art": "village",
+"lat": 47.54721,
+"lon": 6.93414
+},
+{
+"name": "Montreux-Château",
+"art": "village",
+"lat": 47.60803,
+"lon": 7.00315
+},
+{
+"name": "Phaffans",
+"art": "village",
+"lat": 47.66089,
+"lon": 6.9349
+},
+{
+"name": "Réchésy",
+"art": "village",
+"lat": 47.50799,
+"lon": 7.11208
+},
+{
+"name": "Recouvrance",
+"art": "village",
+"lat": 47.57384,
+"lon": 6.98108
+},
+{
+"name": "Reppe",
+"art": "village",
+"lat": 47.6605,
+"lon": 7.02524
+},
+{
+"name": "Pérouse",
+"art": "village",
+"lat": 47.63653,
+"lon": 6.89267
+},
+{
+"name": "Petit-Croix",
+"art": "village",
+"lat": 47.61383,
+"lon": 6.9751
+},
+{
+"name": "Petitefontaine",
+"art": "village",
+"lat": 47.72191,
+"lon": 7.00703
+},
+{
+"name": "Petitmagny",
+"art": "village",
+"lat": 47.72117,
+"lon": 6.89872
+},
+{
+"name": "Rougemont-le-Château",
+"art": "village",
+"lat": 47.73606,
+"lon": 6.96784
+},
+{
+"name": "Saint-Germain-le-Châtelet",
+"art": "village",
+"lat": 47.69776,
+"lon": 6.95861
+},
+{
+"name": "Sermamagny",
+"art": "village",
+"lat": 47.68837,
+"lon": 6.83732
+},
+{
+"name": "Riervescemont",
+"art": "village",
+"lat": 47.76496,
+"lon": 6.88627
+},
+{
+"name": "Romagny-sous-Rougemont",
+"art": "village",
+"lat": 47.71798,
+"lon": 6.96908
+},
+{
+"name": "Roppe",
+"art": "village",
+"lat": 47.66805,
+"lon": 6.9162
+},
+{
+"name": "Rougegoutte",
+"art": "village",
+"lat": 47.73267,
+"lon": 6.85228
+},
+{
+"name": "Vauthiermont",
+"art": "village",
+"lat": 47.68524,
+"lon": 7.03118
+},
+{
+"name": "Urcerey",
+"art": "village",
+"lat": 47.60857,
+"lon": 6.80961
+},
+{
+"name": "Vellescot",
+"art": "village",
+"lat": 47.57222,
+"lon": 7.0144
+},
+{
+"name": "Suarce",
+"art": "village",
+"lat": 47.56487,
+"lon": 7.08186
+},
+{
+"name": "Sevenans",
+"art": "village",
+"lat": 47.58583,
+"lon": 6.86545
+},
+{
+"name": "Trévenans",
+"art": "village",
+"lat": 47.57124,
+"lon": 6.86231
+},
+{
+"name": "Thiancourt",
+"art": "village",
+"lat": 47.52257,
+"lon": 6.98878
+},
+{
+"name": "Vézelois",
+"art": "village",
+"lat": 47.60902,
+"lon": 6.91445
+},
+{
+"name": "Vétrigne",
+"art": "village",
+"lat": 47.66797,
+"lon": 6.89607
+},
+{
+"name": "Wittendorf",
+"art": "village",
+"lat": 48.41949,
+"lon": 8.49872
+},
+{
+"name": "Jechtingen",
+"art": "village",
+"lat": 48.11977,
+"lon": 7.60855
+},
+{
+"name": "Amoltern",
+"art": "village",
+"lat": 48.12719,
+"lon": 7.67935
+},
+{
+"name": "Abbévillers",
+"art": "village",
+"lat": 47.43141,
+"lon": 6.91858
+},
+{
+"name": "Allenjoie",
+"art": "village",
+"lat": 47.53401,
+"lon": 6.89704
+},
+{
+"name": "Arbouans",
+"art": "village",
+"lat": 47.48987,
+"lon": 6.81094
+},
+{
+"name": "Autechaux-Roide",
+"art": "village",
+"lat": 47.39052,
+"lon": 6.81368
+},
+{
+"name": "Badevel",
+"art": "village",
+"lat": 47.49755,
+"lon": 6.94083
+},
+{
+"name": "Blamont",
+"art": "village",
+"lat": 47.38506,
+"lon": 6.85077
+},
+{
+"name": "Bondeval",
+"art": "village",
+"lat": 47.44429,
+"lon": 6.84829
+},
+{
+"name": "Brognard",
+"art": "village",
+"lat": 47.5292,
+"lon": 6.8626
+},
+{
+"name": "Chamesol",
+"art": "village",
+"lat": 47.34715,
+"lon": 6.83502
+},
+{
+"name": "Courtefontaine",
+"art": "village",
+"lat": 47.31944,
+"lon": 6.90816
+},
+{
+"name": "Dambenois",
+"art": "village",
+"lat": 47.5447,
+"lon": 6.86724
+},
+{
+"name": "Dampierre-les-Bois",
+"art": "village",
+"lat": 47.50626,
+"lon": 6.91239
+},
+{
+"name": "Dasle",
+"art": "village",
+"lat": 47.47828,
+"lon": 6.89347
+},
+{
+"name": "Dannemarie",
+"art": "village",
+"lat": 47.38964,
+"lon": 6.89526
+},
+{
+"name": "Écurcey",
+"art": "village",
+"lat": 47.4058,
+"lon": 6.81096
+},
+{
+"name": "Glère",
+"art": "village",
+"lat": 47.34423,
+"lon": 6.9938
+},
+{
+"name": "Glay",
+"art": "village",
+"lat": 47.40547,
+"lon": 6.89064
+},
+{
+"name": "Indevillers",
+"art": "village",
+"lat": 47.31244,
+"lon": 6.95636
+},
+{
+"name": "Les Plains-et-Grands-Essarts",
+"art": "village",
+"lat": 47.30255,
+"lon": 6.89273
+},
+{
+"name": "Meslières",
+"art": "village",
+"lat": 47.41696,
+"lon": 6.88862
+},
+{
+"name": "Montancy",
+"art": "village",
+"lat": 47.36349,
+"lon": 7.02238
+},
+{
+"name": "Montandon",
+"art": "village",
+"lat": 47.30374,
+"lon": 6.83859
+},
+{
+"name": "Pierrefontaine-lès-Blamont",
+"art": "village",
+"lat": 47.37535,
+"lon": 6.84022
+},
+{
+"name": "Montjoie-le-Château",
+"art": "village",
+"lat": 47.34923,
+"lon": 6.9025
+},
+{
+"name": "Montécheroux",
+"art": "village",
+"lat": 47.34961,
+"lon": 6.8063
+},
+{
+"name": "Nommay",
+"art": "village",
+"lat": 47.53798,
+"lon": 6.84748
+},
+{
+"name": "Roches-lès-Blamont",
+"art": "village",
+"lat": 47.40892,
+"lon": 6.84999
+},
+{
+"name": "Saint-Hippolyte",
+"art": "village",
+"lat": 47.31753,
+"lon": 6.81195
+},
+{
+"name": "Vandoncourt",
+"art": "village",
+"lat": 47.46674,
+"lon": 6.90431
+},
+{
+"name": "Soulce-Cernay",
+"art": "village",
+"lat": 47.32406,
+"lon": 6.85737
+},
+{
+"name": "Taillecourt",
+"art": "village",
+"lat": 47.49706,
+"lon": 6.84974
+},
+{
+"name": "Villars-lès-Blamont",
+"art": "village",
+"lat": 47.37323,
+"lon": 6.87307
+},
+{
+"name": "Thulay",
+"art": "village",
+"lat": 47.42377,
+"lon": 6.8612
+},
+{
+"name": "Dommelsberg",
+"art": "village",
+"lat": 48.411,
+"lon": 8.73805
+},
+{
+"name": "Fischingen",
+"art": "village",
+"lat": 48.39043,
+"lon": 8.67469
+},
+{
+"name": "Egg",
+"art": "village",
+"lat": 47.58631,
+"lon": 7.96067
+},
+{
+"name": "Hägelberg",
+"art": "village",
+"lat": 47.66171,
+"lon": 7.72713
+},
+{
+"name": "Weitenau",
+"art": "village",
+"lat": 47.67925,
+"lon": 7.76551
+},
+{
+"name": "Engelschwand",
+"art": "village",
+"lat": 47.6837,
+"lon": 8.02776
+},
+{
+"name": "Wolpadingen",
+"art": "village",
+"lat": 47.69963,
+"lon": 8.10529
+},
+{
+"name": "Burgberg",
+"art": "village",
+"lat": 48.15145,
+"lon": 8.44383
+},
+{
+"name": "Obereichsel",
+"art": "village",
+"lat": 47.59854,
+"lon": 7.75886
+},
+{
+"name": "Obereschach",
+"art": "village",
+"lat": 48.10586,
+"lon": 8.46975
+},
+{
+"name": "Reiselfingen",
+"art": "village",
+"lat": 47.85572,
+"lon": 8.35207
+},
+{
+"name": "Döggingen",
+"art": "village",
+"lat": 47.89259,
+"lon": 8.43639
+},
+{
+"name": "Yach",
+"art": "village",
+"lat": 48.15929,
+"lon": 8.09101
+},
+{
+"name": "Talhausen",
+"art": "village",
+"lat": 47.95053,
+"lon": 7.77567
+},
+{
+"name": "Weilersbach",
+"art": "village",
+"lat": 48.09512,
+"lon": 8.50579
+},
+{
+"name": "Kappel",
+"art": "village",
+"lat": 48.11161,
+"lon": 8.50212
+},
+{
+"name": "Wolfenweiler",
+"art": "village",
+"lat": 47.96323,
+"lon": 7.76332
+},
+{
+"name": "Tannenkirch",
+"art": "village",
+"lat": 47.71174,
+"lon": 7.60582
+},
+{
+"name": "Günzgen",
+"art": "village",
+"lat": 47.58476,
+"lon": 8.45986
+},
+{
+"name": "Schabenhausen",
+"art": "village",
+"lat": 48.1301,
+"lon": 8.49178
+},
+{
+"name": "Scherzingen",
+"art": "village",
+"lat": 47.94553,
+"lon": 7.73527
+},
+{
+"name": "Hofen",
+"art": "village",
+"lat": 47.69222,
+"lon": 7.74764
+},
+{
+"name": "Bremgarten",
+"art": "village",
+"lat": 47.91746,
+"lon": 7.62388
+},
+{
+"name": "Obereggenen",
+"art": "village",
+"lat": 47.75712,
+"lon": 7.64685
+},
+{
+"name": "Niedereggenen",
+"art": "village",
+"lat": 47.75429,
+"lon": 7.62936
+},
+{
+"name": "Liel",
+"art": "village",
+"lat": 47.73939,
+"lon": 7.6066
+},
+{
+"name": "Lipburg",
+"art": "village",
+"lat": 47.78571,
+"lon": 7.6585
+},
+{
+"name": "Sehringen",
+"art": "village",
+"lat": 47.78101,
+"lon": 7.67547
+},
+{
+"name": "Nordrach-Kolonie",
+"art": "village",
+"lat": 48.43283,
+"lon": 8.12722
+},
+{
+"name": "Mühlhausen",
+"art": "village",
+"lat": 48.05354,
+"lon": 8.57998
+},
+{
+"name": "Dottingen",
+"art": "village",
+"lat": 47.85758,
+"lon": 7.69079
+},
+{
+"name": "Ballrechten",
+"art": "village",
+"lat": 47.86019,
+"lon": 7.70184
+},
+{
+"name": "Breitenfeld",
+"art": "village",
+"lat": 47.65392,
+"lon": 8.30751
+},
+{
+"name": "Detzeln",
+"art": "village",
+"lat": 47.66779,
+"lon": 8.32067
+},
+{
+"name": "Rotzel",
+"art": "village",
+"lat": 47.59474,
+"lon": 8.06189
+},
+{
+"name": "Neuenburg am Rhein",
+"art": "town",
+"lat": 47.81559,
+"lon": 7.56279
+},
+{
+"name": "Grießen",
+"art": "village",
+"lat": 47.62649,
+"lon": 8.41092
+},
+{
+"name": "Dangstetten",
+"art": "village",
+"lat": 47.59512,
+"lon": 8.32097
+},
+{
+"name": "Öflingen",
+"art": "village",
+"lat": 47.59216,
+"lon": 7.91382
+},
+{
+"name": "Bühl",
+"art": "village",
+"lat": 47.61549,
+"lon": 8.46461
+},
+{
+"name": "Riedern am Sand",
+"art": "village",
+"lat": 47.62513,
+"lon": 8.44567
+},
+{
+"name": "Elgersweier",
+"art": "village",
+"lat": 48.4403,
+"lon": 7.94699
+},
+{
+"name": "Altenburg",
+"art": "village",
+"lat": 47.65617,
+"lon": 8.60293
+},
+{
+"name": "Mietersheim",
+"art": "village",
+"lat": 48.33078,
+"lon": 7.8436
+},
+{
+"name": "Sulz",
+"art": "village",
+"lat": 48.31039,
+"lon": 7.86114
+},
+{
+"name": "Reichenbach",
+"art": "village",
+"lat": 48.329,
+"lon": 7.92744
+},
+{
+"name": "Hammerstein",
+"art": "village",
+"lat": 47.68996,
+"lon": 7.64487
+},
+{
+"name": "Holzen",
+"art": "village",
+"lat": 47.69483,
+"lon": 7.62783
+},
+{
+"name": "Fürstenberg",
+"art": "village",
+"lat": 47.8922,
+"lon": 8.55274
+},
+{
+"name": "Sumpfohren",
+"art": "village",
+"lat": 47.90819,
+"lon": 8.53789
+},
+{
+"name": "Hubertshofen",
+"art": "village",
+"lat": 47.96024,
+"lon": 8.38946
+},
+{
+"name": "Peterzell",
+"art": "village",
+"lat": 48.13318,
+"lon": 8.37413
+},
+{
+"name": "Rötenberg",
+"art": "village",
+"lat": 48.30541,
+"lon": 8.4229
+},
+{
+"name": "Rötenbach",
+"art": "village",
+"lat": 48.33143,
+"lon": 8.39727
+},
+{
+"name": "Eschbach",
+"art": "village",
+"lat": 47.63255,
+"lon": 8.18199
+},
+{
+"name": "Birkingen",
+"art": "village",
+"lat": 47.6253,
+"lon": 8.14853
+},
+{
+"name": "Buch",
+"art": "village",
+"lat": 47.61385,
+"lon": 8.11167
+},
+{
+"name": "Schachen",
+"art": "village",
+"lat": 47.6037,
+"lon": 8.10018
+},
+{
+"name": "Reutin",
+"art": "village",
+"lat": 48.33576,
+"lon": 8.43912
+},
+{
+"name": "Münchweier",
+"art": "village",
+"lat": 48.2487,
+"lon": 7.85682
+},
+{
+"name": "Wallburg",
+"art": "village",
+"lat": 48.26418,
+"lon": 7.8574
+},
+{
+"name": "Schmieheim",
+"art": "village",
+"lat": 48.27869,
+"lon": 7.8579
+},
+{
+"name": "Kiechlinsbergen",
+"art": "village",
+"lat": 48.12318,
+"lon": 7.65479
+},
+{
+"name": "Bubenbach",
+"art": "village",
+"lat": 47.96525,
+"lon": 8.29603
+},
+{
+"name": "Unterbränd",
+"art": "village",
+"lat": 47.9336,
+"lon": 8.35857
+},
+{
+"name": "Krenkingen",
+"art": "village",
+"lat": 47.68235,
+"lon": 8.30545
+},
+{
+"name": "Welschingen",
+"art": "village",
+"lat": 47.82485,
+"lon": 8.75816
+},
+{
+"name": "Büßlingen",
+"art": "village",
+"lat": 47.79174,
+"lon": 8.68495
+},
+{
+"name": "Laufen",
+"art": "village",
+"lat": 47.843,
+"lon": 7.68312
+},
+{
+"name": "Montbouton",
+"art": "village",
+"lat": 47.47156,
+"lon": 6.9201
+},
+{
+"name": "Croix",
+"art": "village",
+"lat": 47.44448,
+"lon": 6.95519
+},
+{
+"name": "Villars-le-Sec",
+"art": "village",
+"lat": 47.45563,
+"lon": 6.99217
+},
+{
+"name": "Saint-Dizier-l'Évêque",
+"art": "village",
+"lat": 47.47084,
+"lon": 6.96212
+},
+{
+"name": "Lebetain",
+"art": "village",
+"lat": 47.4871,
+"lon": 6.97844
+},
+{
+"name": "Bittelbronn",
+"art": "village",
+"lat": 48.38396,
+"lon": 8.77179
+},
+{
+"name": "Gresgen",
+"art": "village",
+"lat": 47.71189,
+"lon": 7.81886
+},
+{
+"name": "Binningen",
+"art": "village",
+"lat": 47.79413,
+"lon": 8.72565
+},
+{
+"name": "Aulfingen",
+"art": "village",
+"lat": 47.88747,
+"lon": 8.65728
+},
+{
+"name": "Kommingen",
+"art": "village",
+"lat": 47.81611,
+"lon": 8.61449
+},
+{
+"name": "Oberweiler",
+"art": "village",
+"lat": 47.8083,
+"lon": 7.67311
+},
+{
+"name": "Waldhausen",
+"art": "village",
+"lat": 47.92924,
+"lon": 8.40276
+},
+{
+"name": "Unadingen",
+"art": "village",
+"lat": 47.88076,
+"lon": 8.40701
+},
+{
+"name": "Hertingen",
+"art": "village",
+"lat": 47.72373,
+"lon": 7.58668
+},
+{
+"name": "Unteralpfen",
+"art": "village",
+"lat": 47.64693,
+"lon": 8.13205
+},
+{
+"name": "Bechtersbohl",
+"art": "village",
+"lat": 47.60295,
+"lon": 8.34758
+},
+{
+"name": "Gaiß",
+"art": "village",
+"lat": 47.64648,
+"lon": 8.16986
+},
+{
+"name": "Oberalpfen",
+"art": "village",
+"lat": 47.65762,
+"lon": 8.14924
+},
+{
+"name": "Fützen",
+"art": "village",
+"lat": 47.80763,
+"lon": 8.53042
+},
+{
+"name": "Sigmarswangen",
+"art": "village",
+"lat": 48.32893,
+"lon": 8.61434
+},
+{
+"name": "Blumenfeld",
+"art": "village",
+"lat": 47.81502,
+"lon": 8.68249
+},
+{
+"name": "Reichsfeld",
+"art": "village",
+"lat": 48.36791,
+"lon": 7.38365
+},
+{
+"name": "Fischbach",
+"art": "village",
+"lat": 48.15341,
+"lon": 8.49332
+},
+{
+"name": "Fürnsal",
+"art": "village",
+"lat": 48.37645,
+"lon": 8.51974
+},
+{
+"name": "Kuhbach",
+"art": "village",
+"lat": 48.3381,
+"lon": 7.90742
+},
+{
+"name": "Lienheim",
+"art": "village",
+"lat": 47.5735,
+"lon": 8.37626
+},
+{
+"name": "Burkheim",
+"art": "village",
+"lat": 48.1013,
+"lon": 7.5985
+},
+{
+"name": "Berau",
+"art": "village",
+"lat": 47.69568,
+"lon": 8.25876
+},
+{
+"name": "Aichen",
+"art": "village",
+"lat": 47.67564,
+"lon": 8.26172
+},
+{
+"name": "Schmitzingen",
+"art": "village",
+"lat": 47.64926,
+"lon": 8.20241
+},
+{
+"name": "Sunthausen",
+"art": "village",
+"lat": 48.00073,
+"lon": 8.59189
+},
+{
+"name": "Öfingen",
+"art": "village",
+"lat": 47.9909,
+"lon": 8.63535
+},
+{
+"name": "Herdern",
+"art": "village",
+"lat": 47.57577,
+"lon": 8.45779
+},
+{
+"name": "Erlaheim",
+"art": "village",
+"lat": 48.30664,
+"lon": 8.7862
+},
+{
+"name": "Kirchen",
+"art": "village",
+"lat": 47.9087,
+"lon": 8.67194
+},
+{
+"name": "Häg",
+"art": "village",
+"lat": 47.7335,
+"lon": 7.91626
+},
+{
+"name": "Schlechtnau",
+"art": "village",
+"lat": 47.81762,
+"lon": 7.93952
+},
+{
+"name": "Bermersbach",
+"art": "village",
+"lat": 48.38649,
+"lon": 7.99185
+},
+{
+"name": "Fußbach",
+"art": "village",
+"lat": 48.36366,
+"lon": 8.01404
+},
+{
+"name": "Strohbach",
+"art": "village",
+"lat": 48.38628,
+"lon": 8.01079
+},
+{
+"name": "Schwaibach",
+"art": "village",
+"lat": 48.39209,
+"lon": 8.03705
+},
+{
+"name": "Untermettingen",
+"art": "village",
+"lat": 47.70223,
+"lon": 8.34521
+},
+{
+"name": "Mundelfingen",
+"art": "village",
+"lat": 47.86771,
+"lon": 8.4671
+},
+{
+"name": "Herten",
+"art": "village",
+"lat": 47.55603,
+"lon": 7.73472
+},
+{
+"name": "Karsau",
+"art": "village",
+"lat": 47.58707,
+"lon": 7.79879
+},
+{
+"name": "Aixheim",
+"art": "village",
+"lat": 48.10825,
+"lon": 8.6757
+},
+{
+"name": "Duchtlingen",
+"art": "village",
+"lat": 47.78986,
+"lon": 8.79197
+},
+{
+"name": "Sterneck",
+"art": "village",
+"lat": 48.38964,
+"lon": 8.49385
+},
+{
+"name": "Leinstetten",
+"art": "village",
+"lat": 48.39321,
+"lon": 8.54186
+},
+{
+"name": "Ippingen",
+"art": "village",
+"lat": 47.98368,
+"lon": 8.66707
+},
+{
+"name": "Holzhausen",
+"art": "village",
+"lat": 48.36385,
+"lon": 8.65396
+},
+{
+"name": "Steinach",
+"art": "village",
+"lat": 48.30305,
+"lon": 8.05739
+},
+{
+"name": "Hammereisenbach",
+"art": "village",
+"lat": 47.99675,
+"lon": 8.32191
+},
+{
+"name": "Renfrizhausen",
+"art": "village",
+"lat": 48.37117,
+"lon": 8.70396
+},
+{
+"name": "Nöggenschwiel",
+"art": "village",
+"lat": 47.69349,
+"lon": 8.21526
+},
+{
+"name": "Wälde",
+"art": "village",
+"lat": 48.38158,
+"lon": 8.47874
+},
+{
+"name": "Gurtweil",
+"art": "village",
+"lat": 47.64124,
+"lon": 8.24651
+},
+{
+"name": "Weigheim",
+"art": "village",
+"lat": 48.05785,
+"lon": 8.6072
+},
+{
+"name": "Grimmelshofen",
+"art": "village",
+"lat": 47.78617,
+"lon": 8.49784
+},
+{
+"name": "Steinenstadt",
+"art": "village",
+"lat": 47.76877,
+"lon": 7.55496
+},
+{
+"name": "Oberbrändi",
+"art": "village",
+"lat": 48.39449,
+"lon": 8.5014
+},
+{
+"name": "Bietingen",
+"art": "village",
+"lat": 47.73894,
+"lon": 8.73382
+},
+{
+"name": "Ebringen",
+"art": "village",
+"lat": 47.75047,
+"lon": 8.75758
+},
+{
+"name": "Holzhausen",
+"art": "village",
+"lat": 48.07092,
+"lon": 7.79932
+},
+{
+"name": "Schweighausen",
+"art": "village",
+"lat": 48.21944,
+"lon": 7.96616
+},
+{
+"name": "Urberg",
+"art": "village",
+"lat": 47.73495,
+"lon": 8.12416
+},
+{
+"name": "Saint-Cosme",
+"art": "village",
+"lat": 47.68316,
+"lon": 7.06249
+},
+{
+"name": "Nußbach",
+"art": "village",
+"lat": 48.13064,
+"lon": 8.25789
+},
+{
+"name": "Obermettingen",
+"art": "village",
+"lat": 47.72063,
+"lon": 8.35989
+},
+{
+"name": "Schlächtenhaus",
+"art": "village",
+"lat": 47.69105,
+"lon": 7.73734
+},
+{
+"name": "Ofteringen",
+"art": "village",
+"lat": 47.67735,
+"lon": 8.37589
+},
+{
+"name": "Grunholz",
+"art": "village",
+"lat": 47.57682,
+"lon": 8.08708
+},
+{
+"name": "Binzgen",
+"art": "village",
+"lat": 47.57581,
+"lon": 8.06025
+},
+{
+"name": "Luttingen",
+"art": "village",
+"lat": 47.57209,
+"lon": 8.09534
+},
+{
+"name": "Ettikon",
+"art": "village",
+"lat": 47.61586,
+"lon": 8.26791
+},
+{
+"name": "Prinzbach",
+"art": "village",
+"lat": 48.32331,
+"lon": 8.00517
+},
+{
+"name": "Riquewihr",
+"art": "village",
+"lat": 48.16608,
+"lon": 7.29801
+},
+{
+"name": "Oberhof",
+"art": "village",
+"lat": 47.58324,
+"lon": 8.03039
+},
+{
+"name": "Niederhof",
+"art": "village",
+"lat": 47.56895,
+"lon": 8.03481
+},
+{
+"name": "Eberfingen",
+"art": "village",
+"lat": 47.72007,
+"lon": 8.42675
+},
+{
+"name": "Wellendingen",
+"art": "village",
+"lat": 47.79767,
+"lon": 8.3523
+},
+{
+"name": "Harpolingen",
+"art": "village",
+"lat": 47.57235,
+"lon": 8.001
+},
+{
+"name": "Rippolingen",
+"art": "village",
+"lat": 47.57645,
+"lon": 7.98837
+},
+{
+"name": "Lausheim",
+"art": "village",
+"lat": 47.81195,
+"lon": 8.45277
+},
+{
+"name": "Rotenzimmern",
+"art": "village",
+"lat": 48.25436,
+"lon": 8.68419
+},
+{
+"name": "Oberbränd",
+"art": "village",
+"lat": 47.94915,
+"lon": 8.29208
+},
+{
+"name": "Weisweil",
+"art": "village",
+"lat": 47.64528,
+"lon": 8.45889
+},
+{
+"name": "Eßlingen",
+"art": "village",
+"lat": 47.99252,
+"lon": 8.71934
+},
+{
+"name": "Chavannes-les-Grands",
+"art": "village",
+"lat": 47.59189,
+"lon": 7.04675
+},
+{
+"name": "Riedern am Wald",
+"art": "village",
+"lat": 47.71692,
+"lon": 8.28916
+},
+{
+"name": "Hauingen",
+"art": "village",
+"lat": 47.64299,
+"lon": 7.6938
+},
+{
+"name": "Wiechs am Randen",
+"art": "village",
+"lat": 47.78313,
+"lon": 8.63634
+},
+{
+"name": "Stetten",
+"art": "village",
+"lat": 47.87376,
+"lon": 8.71773
+},
+{
+"name": "Bargen",
+"art": "village",
+"lat": 47.88323,
+"lon": 8.76349
+},
+{
+"name": "Zimmerholz",
+"art": "village",
+"lat": 47.86743,
+"lon": 8.74263
+},
+{
+"name": "Weil",
+"art": "village",
+"lat": 47.81948,
+"lon": 8.70447
+},
+{
+"name": "Hausen",
+"art": "village",
+"lat": 47.91523,
+"lon": 8.67615
+},
+{
+"name": "Zepfenhan",
+"art": "village",
+"lat": 48.19189,
+"lon": 8.71413
+},
+{
+"name": "Hattingen",
+"art": "village",
+"lat": 47.92238,
+"lon": 8.78394
+},
+{
+"name": "Zimmern",
+"art": "village",
+"lat": 47.93415,
+"lon": 8.7098
+},
+{
+"name": "Albbruck",
+"art": "village",
+"lat": 47.59433,
+"lon": 8.13369
+},
+{
+"name": "Schönenbach",
+"art": "village",
+"lat": 47.76797,
+"lon": 8.21064
+},
+{
+"name": "Marschalkenzimmern",
+"art": "village",
+"lat": 48.33048,
+"lon": 8.53644
+},
+{
+"name": "Peterzell",
+"art": "village",
+"lat": 48.32651,
+"lon": 8.46362
+},
+{
+"name": "Weiden",
+"art": "village",
+"lat": 48.32492,
+"lon": 8.56438
+},
+{
+"name": "Birkendorf",
+"art": "village",
+"lat": 47.74987,
+"lon": 8.31105
+},
+{
+"name": "Kadelburg",
+"art": "village",
+"lat": 47.61078,
+"lon": 8.29657
+},
+{
+"name": "Feldberg",
+"art": "village",
+"lat": 47.77346,
+"lon": 7.64148
+},
+{
+"name": "Kirchhofen",
+"art": "village",
+"lat": 47.92269,
+"lon": 7.74099
+},
+{
+"name": "Bollschweil",
+"art": "village",
+"lat": 47.92126,
+"lon": 7.78868
+},
+{
+"name": "Ichenheim",
+"art": "village",
+"lat": 48.43348,
+"lon": 7.81053
+},
+{
+"name": "Ingersheim",
+"art": "village",
+"lat": 48.09688,
+"lon": 7.30228
+},
+{
+"name": "Zimmern ob Rottweil",
+"art": "village",
+"lat": 48.16719,
+"lon": 8.59268
+},
+{
+"name": "Norsingen",
+"art": "village",
+"lat": 47.93951,
+"lon": 7.72875
+},
+{
+"name": "Dorf (Biederbach)",
+"art": "village",
+"lat": 48.19423,
+"lon": 8.03394
+},
+{
+"name": "Hausen",
+"art": "village",
+"lat": 48.14811,
+"lon": 8.58765
+},
+{
+"name": "Rottweil",
+"art": "town",
+"lat": 48.16782,
+"lon": 8.62698
+},
+{
+"name": "Villingendorf",
+"art": "village",
+"lat": 48.20306,
+"lon": 8.59012
+},
+{
+"name": "Innerlehen",
+"art": "village",
+"lat": 47.80219,
+"lon": 8.03555
+},
+{
+"name": "Oberlehen",
+"art": "village",
+"lat": 47.78911,
+"lon": 8.04833
+},
+{
+"name": "Unterlehen",
+"art": "village",
+"lat": 47.79134,
+"lon": 8.05995
+},
+{
+"name": "Brenden",
+"art": "village",
+"lat": 47.72717,
+"lon": 8.22582
+},
+{
+"name": "Lauffen",
+"art": "village",
+"lat": 48.12575,
+"lon": 8.62561
+},
+{
+"name": "Schallstadt",
+"art": "village",
+"lat": 47.95681,
+"lon": 7.74967
+},
+{
+"name": "Spaichingen",
+"art": "town",
+"lat": 48.07307,
+"lon": 8.73919
+},
+{
+"name": "Göllsdorf",
+"art": "village",
+"lat": 48.16171,
+"lon": 8.6576
+},
+{
+"name": "Neukirch",
+"art": "village",
+"lat": 48.19744,
+"lon": 8.69797
+},
+{
+"name": "Isingen",
+"art": "village",
+"lat": 48.28209,
+"lon": 8.74531
+},
+{
+"name": "Wasenweiler",
+"art": "village",
+"lat": 48.05124,
+"lon": 7.68068
+},
+{
+"name": "Bühlingen",
+"art": "village",
+"lat": 48.1448,
+"lon": 8.62713
+},
+{
+"name": "Feckenhausen",
+"art": "village",
+"lat": 48.16699,
+"lon": 8.68779
+},
+{
+"name": "Neufra",
+"art": "village",
+"lat": 48.12994,
+"lon": 8.6745
+},
+{
+"name": "Weildorf",
+"art": "village",
+"lat": 48.37098,
+"lon": 8.7779
+},
+{
+"name": "Hugsweier",
+"art": "village",
+"lat": 48.36305,
+"lon": 7.83662
+},
+{
+"name": "Rietheim",
+"art": "village",
+"lat": 48.03918,
+"lon": 8.78061
+},
+{
+"name": "Stetten",
+"art": "village",
+"lat": 47.59053,
+"lon": 8.44046
+},
+{
+"name": "Burg am Wald",
+"art": "village",
+"lat": 47.97162,
+"lon": 7.98198
+},
+{
+"name": "Buggingen",
+"art": "village",
+"lat": 47.84756,
+"lon": 7.63757
+},
+{
+"name": "Vögisheim",
+"art": "village",
+"lat": 47.79275,
+"lon": 7.62192
+},
+{
+"name": "Spielweg",
+"art": "village",
+"lat": 47.87777,
+"lon": 7.83658
+},
+{
+"name": "Sulzburg",
+"art": "town",
+"lat": 47.84051,
+"lon": 7.70776
+},
+{
+"name": "Rosenfeld",
+"art": "town",
+"lat": 48.28638,
+"lon": 8.72325
+},
+{
+"name": "Todtnauberg",
+"art": "village",
+"lat": 47.85168,
+"lon": 7.94209
+},
+{
+"name": "Buchholz",
+"art": "village",
+"lat": 48.0821,
+"lon": 7.91664
+},
+{
+"name": "Neukirch",
+"art": "village",
+"lat": 48.0255,
+"lon": 8.17336
+},
+{
+"name": "Böhringen",
+"art": "village",
+"lat": 48.2474,
+"lon": 8.66015
+},
+{
+"name": "Brandenberg",
+"art": "village",
+"lat": 47.83798,
+"lon": 7.97336
+},
+{
+"name": "Oberweier",
+"art": "village",
+"lat": 48.37713,
+"lon": 7.90074
+},
+{
+"name": "Behla",
+"art": "village",
+"lat": 47.89654,
+"lon": 8.51462
+},
+{
+"name": "Kollnau",
+"art": "village",
+"lat": 48.10681,
+"lon": 7.97156
+},
+{
+"name": "Schwerzen",
+"art": "village",
+"lat": 47.64279,
+"lon": 8.35645
+},
+{
+"name": "Oberschopfheim",
+"art": "village",
+"lat": 48.39675,
+"lon": 7.90277
+},
+{
+"name": "Rechberg",
+"art": "village",
+"lat": 47.65071,
+"lon": 8.40071
+},
+{
+"name": "Heidenhofen",
+"art": "village",
+"lat": 47.98394,
+"lon": 8.56597
+},
+{
+"name": "Neustadt",
+"art": "town",
+"lat": 47.9168,
+"lon": 8.21072
+},
+{
+"name": "Faulenfürst",
+"art": "village",
+"lat": 47.80778,
+"lon": 8.21471
+},
+{
+"name": "Fischbach",
+"art": "village",
+"lat": 47.84434,
+"lon": 8.15982
+},
+{
+"name": "Altglashütten",
+"art": "village",
+"lat": 47.85613,
+"lon": 8.11126
+},
+{
+"name": "Dillendorf",
+"art": "village",
+"lat": 47.79916,
+"lon": 8.40314
+},
+{
+"name": "Münchingen",
+"art": "village",
+"lat": 47.82586,
+"lon": 8.39481
+},
+{
+"name": "Malsburg",
+"art": "village",
+"lat": 47.73643,
+"lon": 7.71226
+},
+{
+"name": "Marzell",
+"art": "village",
+"lat": 47.77118,
+"lon": 7.72621
+},
+{
+"name": "Präg",
+"art": "village",
+"lat": 47.77889,
+"lon": 7.96751
+},
+{
+"name": "Sitzenkirch",
+"art": "village",
+"lat": 47.73618,
+"lon": 7.67196
+},
+{
+"name": "Wieden",
+"art": "village",
+"lat": 47.84078,
+"lon": 7.88012
+},
+{
+"name": "Brunnadern",
+"art": "village",
+"lat": 47.69103,
+"lon": 8.14447
+},
+{
+"name": "Immeneich",
+"art": "village",
+"lat": 47.69687,
+"lon": 8.12517
+},
+{
+"name": "Indlekofen",
+"art": "village",
+"lat": 47.65922,
+"lon": 8.2211
+},
+{
+"name": "Remetschwiel",
+"art": "village",
+"lat": 47.67719,
+"lon": 8.1507
+},
+{
+"name": "Bergalingen",
+"art": "village",
+"lat": 47.61352,
+"lon": 7.9585
+},
+{
+"name": "Gersbach",
+"art": "village",
+"lat": 47.69755,
+"lon": 7.93264
+},
+{
+"name": "Saint-Bernard",
+"art": "village",
+"lat": 47.66896,
+"lon": 7.20749
+},
+{
+"name": "Altenrond",
+"art": "village",
+"lat": 47.79699,
+"lon": 8.05533
+},
+{
+"name": "Soultz-Haut-Rhin",
+"art": "village",
+"lat": 47.88702,
+"lon": 7.2288
+},
+{
+"name": "Colmar",
+"art": "town",
+"lat": 48.07775,
+"lon": 7.35796
+},
+{
+"name": "Dörlinbach",
+"art": "village",
+"lat": 48.24597,
+"lon": 7.95427
+},
+{
+"name": "Hausen vor Wald",
+"art": "village",
+"lat": 47.89073,
+"lon": 8.49066
+},
+{
+"name": "Hondingen",
+"art": "village",
+"lat": 47.86504,
+"lon": 8.57003
+},
+{
+"name": "Gérardmer",
+"art": "town",
+"lat": 48.07058,
+"lon": 6.8777
+},
+{
+"name": "Weiler",
+"art": "village",
+"lat": 48.1716,
+"lon": 8.45953
+},
+{
+"name": "Hochmössingen",
+"art": "village",
+"lat": 48.31182,
+"lon": 8.53501
+},
+{
+"name": "Uttenhofen",
+"art": "village",
+"lat": 47.80784,
+"lon": 8.6332
+},
+{
+"name": "Riedheim",
+"art": "village",
+"lat": 47.76284,
+"lon": 8.74816
+},
+{
+"name": "Watterdingen",
+"art": "village",
+"lat": 47.83814,
+"lon": 8.70023
+},
+{
+"name": "Weiterdingen",
+"art": "village",
+"lat": 47.79756,
+"lon": 8.7681
+},
+{
+"name": "Leipferdingen",
+"art": "village",
+"lat": 47.86547,
+"lon": 8.66783
+},
+{
+"name": "Rotzingen",
+"art": "village",
+"lat": 47.6652,
+"lon": 8.07757
+},
+{
+"name": "Richwiller",
+"art": "village",
+"lat": 47.77988,
+"lon": 7.28115
+},
+{
+"name": "Bischoffingen",
+"art": "village",
+"lat": 48.10484,
+"lon": 7.62781
+},
+{
+"name": "Mühringen",
+"art": "village",
+"lat": 48.41924,
+"lon": 8.75627
+},
+{
+"name": "Ahldorf",
+"art": "village",
+"lat": 48.44485,
+"lon": 8.74197
+},
+{
+"name": "Aistaig",
+"art": "village",
+"lat": 48.31382,
+"lon": 8.57027
+},
+{
+"name": "Empfingen",
+"art": "village",
+"lat": 48.3918,
+"lon": 8.71045
+},
+{
+"name": "Ihlingen",
+"art": "village",
+"lat": 48.43242,
+"lon": 8.66084
+},
+{
+"name": "Isenburg",
+"art": "village",
+"lat": 48.42765,
+"lon": 8.67438
+},
+{
+"name": "Nordstetten",
+"art": "village",
+"lat": 48.43727,
+"lon": 8.70045
+},
+{
+"name": "Wiesenstetten",
+"art": "village",
+"lat": 48.39874,
+"lon": 8.74806
+},
+{
+"name": "Rexingen",
+"art": "village",
+"lat": 48.43934,
+"lon": 8.65014
+},
+{
+"name": "Seppenhofen",
+"art": "village",
+"lat": 47.87416,
+"lon": 8.34884
+},
+{
+"name": "Köndringen",
+"art": "village",
+"lat": 48.13915,
+"lon": 7.80542
+},
+{
+"name": "Blumegg",
+"art": "village",
+"lat": 47.80791,
+"lon": 8.49863
+},
+{
+"name": "Albert",
+"art": "village",
+"lat": 47.58623,
+"lon": 8.1093
+},
+{
+"name": "Reichenbach",
+"art": "village",
+"lat": 48.21751,
+"lon": 8.26273
+},
+{
+"name": "Schutterzell",
+"art": "village",
+"lat": 48.40151,
+"lon": 7.83751
+},
+{
+"name": "Bad Peterstal",
+"art": "village",
+"lat": 48.42876,
+"lon": 8.20379
+},
+{
+"name": "Dittishausen",
+"art": "village",
+"lat": 47.90167,
+"lon": 8.36375
+},
+{
+"name": "Zaessingue",
+"art": "village",
+"lat": 47.62363,
+"lon": 7.36678
+},
+{
+"name": "Hochsal",
+"art": "village",
+"lat": 47.58987,
+"lon": 8.08038
+},
+{
+"name": "Fesches-le-Châtel",
+"art": "village",
+"lat": 47.52398,
+"lon": 6.9067
+},
+{
+"name": "Hérimoncourt",
+"art": "village",
+"lat": 47.44193,
+"lon": 6.88199
+},
+{
+"name": "Étupes",
+"art": "village",
+"lat": 47.50783,
+"lon": 6.8618
+},
+{
+"name": "Mettenberg",
+"art": "village",
+"lat": 47.75131,
+"lon": 8.26804
+},
+{
+"name": "Hürrlingen",
+"art": "village",
+"lat": 47.72355,
+"lon": 8.28284
+},
+{
+"name": "Mandeure",
+"art": "village",
+"lat": 47.45392,
+"lon": 6.80571
+},
+{
+"name": "Feuerbach",
+"art": "village",
+"lat": 47.73735,
+"lon": 7.64213
+},
+{
+"name": "Horb am Neckar",
+"art": "town",
+"lat": 48.44479,
+"lon": 8.69148
+},
+{
+"name": "Wittlekofen",
+"art": "village",
+"lat": 47.78301,
+"lon": 8.34458
+},
+{
+"name": "Vescemont",
+"art": "village",
+"lat": 47.74415,
+"lon": 6.84463
+},
+{
+"name": "Nonnenweier",
+"art": "village",
+"lat": 48.34766,
+"lon": 7.76089
+},
+{
+"name": "Allmannsweier",
+"art": "village",
+"lat": 48.36717,
+"lon": 7.7835
+},
+{
+"name": "Holzschlag",
+"art": "village",
+"lat": 47.84962,
+"lon": 8.26445
+},
+{
+"name": "Gündelwangen",
+"art": "village",
+"lat": 47.84262,
+"lon": 8.28641
+},
+{
+"name": "Feldberg-Ort",
+"art": "village",
+"lat": 47.85773,
+"lon": 8.03795
+},
+{
+"name": "Mauchen",
+"art": "village",
+"lat": 47.73849,
+"lon": 8.39056
+},
+{
+"name": "Deilingen",
+"art": "village",
+"lat": 48.17578,
+"lon": 8.78435
+},
+{
+"name": "Lacollonge",
+"art": "village",
+"lat": 47.66483,
+"lon": 6.96124
+},
+{
+"name": "Leiselheim",
+"art": "village",
+"lat": 48.12603,
+"lon": 7.63593
+},
+{
+"name": "Grafenhausen",
+"art": "village",
+"lat": 48.28257,
+"lon": 7.7691
+},
+{
+"name": "Birndorf",
+"art": "village",
+"lat": 47.62404,
+"lon": 8.13316
+},
+{
+"name": "Häusern",
+"art": "village",
+"lat": 47.75404,
+"lon": 8.1673
+},
+{
+"name": "Dürbheim",
+"art": "village",
+"lat": 48.05605,
+"lon": 8.79198
+},
+{
+"name": "Riedichen",
+"art": "village",
+"lat": 47.70528,
+"lon": 7.8884
+},
+{
+"name": "Kirchen-Hausen",
+"art": "village",
+"lat": 47.91153,
+"lon": 8.67418
+},
+{
+"name": "Oberprechtal",
+"art": "village",
+"lat": 48.21429,
+"lon": 8.14193
+},
+{
+"name": "Titisee",
+"art": "village",
+"lat": 47.90115,
+"lon": 8.14997
+},
+{
+"name": "Weilheim",
+"art": "village",
+"lat": 48.02361,
+"lon": 8.77483
+},
+{
+"name": "Welschensteinach",
+"art": "village",
+"lat": 48.27443,
+"lon": 8.01774
+},
+{
+"name": "Lahr/Schwarzwald",
+"art": "town",
+"lat": 48.3389,
+"lon": 7.87108
+},
+{
+"name": "Mauenheim",
+"art": "village",
+"lat": 47.90127,
+"lon": 8.75349
+},
+{
+"name": "Hochdorf",
+"art": "village",
+"lat": 48.04866,
+"lon": 7.80264
+},
+{
+"name": "Randen",
+"art": "village",
+"lat": 47.8194,
+"lon": 8.57611
+},
+{
+"name": "Achkarren",
+"art": "village",
+"lat": 48.06766,
+"lon": 7.62586
+},
+{
+"name": "Suggental",
+"art": "village",
+"lat": 48.07118,
+"lon": 7.9282
+},
+{
+"name": "Unterglottertal",
+"art": "village",
+"lat": 48.05045,
+"lon": 7.93669
+},
+{
+"name": "Grenzach",
+"art": "village",
+"lat": 47.55294,
+"lon": 7.65875
+},
+{
+"name": "Laufenburg (Baden)",
+"art": "town",
+"lat": 47.5672,
+"lon": 8.05994
+},
+{
+"name": "Wyhlen",
+"art": "village",
+"lat": 47.5488,
+"lon": 7.69189
+},
+{
+"name": "Reckingen",
+"art": "village",
+"lat": 47.57472,
+"lon": 8.33154
+},
+{
+"name": "Neuhäuser",
+"art": "village",
+"lat": 47.97219,
+"lon": 7.92322
+},
+{
+"name": "Schliengen",
+"art": "village",
+"lat": 47.75568,
+"lon": 7.57709
+},
+{
+"name": "Zunsweier",
+"art": "village",
+"lat": 48.42431,
+"lon": 7.94887
+},
+{
+"name": "Siensbach",
+"art": "village",
+"lat": 48.10515,
+"lon": 7.99752
+},
+{
+"name": "Zell am Harmersbach",
+"art": "town",
+"lat": 48.34821,
+"lon": 8.06533
+},
+{
+"name": "Gosheim",
+"art": "village",
+"lat": 48.13631,
+"lon": 8.75273
+},
+{
+"name": "Schiltach",
+"art": "town",
+"lat": 48.29018,
+"lon": 8.34363
+},
+{
+"name": "Vienville",
+"art": "village",
+"lat": 48.16938,
+"lon": 6.84524
+},
+{
+"name": "Brémoncourt",
+"art": "village",
+"lat": 47.34702,
+"lon": 7.04786
+},
+{
+"name": "Blumberg",
+"art": "town",
+"lat": 47.84014,
+"lon": 8.53408
+},
+{
+"name": "Niederwasser",
+"art": "village",
+"lat": 48.19022,
+"lon": 8.22912
+},
+{
+"name": "Kürzell",
+"art": "village",
+"lat": 48.38539,
+"lon": 7.81591
+},
+{
+"name": "Niedergebisbach",
+"art": "village",
+"lat": 47.6498,
+"lon": 7.99491
+},
+{
+"name": "Wallbach",
+"art": "village",
+"lat": 47.56652,
+"lon": 7.9143
+},
+{
+"name": "Unterentersbach",
+"art": "village",
+"lat": 48.32901,
+"lon": 8.05307
+},
+{
+"name": "Zelsheim",
+"art": "village",
+"lat": 48.29796,
+"lon": 7.64272
+},
+{
+"name": "Remsbach",
+"art": "village",
+"lat": 48.20059,
+"lon": 8.35831
+},
+{
+"name": "Riedböhringen",
+"art": "village",
+"lat": 47.87029,
+"lon": 8.53755
+},
+{
+"name": "Achdorf",
+"art": "village",
+"lat": 47.83725,
+"lon": 8.50074
+},
+{
+"name": "Delkhofen",
+"art": "village",
+"lat": 48.16539,
+"lon": 8.78413
+},
+{
+"name": "Falkau",
+"art": "village",
+"lat": 47.87006,
+"lon": 8.12508
+},
+{
+"name": "Tennenbronn",
+"art": "village",
+"lat": 48.1905,
+"lon": 8.35144
+},
+{
+"name": "Tunsel",
+"art": "village",
+"lat": 47.90386,
+"lon": 7.66948
+},
+{
+"name": "Biezighofen",
+"art": "village",
+"lat": 47.94031,
+"lon": 7.81922
+},
+{
+"name": "Öhlinsweiler",
+"art": "village",
+"lat": 47.94098,
+"lon": 7.76058
+},
+{
+"name": "Haagen",
+"art": "village",
+"lat": 47.63695,
+"lon": 7.67847
+},
+{
+"name": "Benzhausen",
+"art": "village",
+"lat": 48.05777,
+"lon": 7.80992
+},
+{
+"name": "Zienken",
+"art": "village",
+"lat": 47.84183,
+"lon": 7.57763
+},
+{
+"name": "Kippenheimweiler",
+"art": "village",
+"lat": 48.3182,
+"lon": 7.80519
+},
+{
+"name": "Oberflacht",
+"art": "village",
+"lat": 48.01834,
+"lon": 8.71542
+},
+{
+"name": "Kappel",
+"art": "village",
+"lat": 48.29233,
+"lon": 7.74163
+},
+{
+"name": "Zarten",
+"art": "village",
+"lat": 47.97702,
+"lon": 7.94923
+},
+{
+"name": "Beuren am Ried",
+"art": "village",
+"lat": 47.79873,
+"lon": 8.69681
+},
+{
+"name": "Niederschopfheim",
+"art": "village",
+"lat": 48.41242,
+"lon": 7.89278
+},
+{
+"name": "Diersburg",
+"art": "village",
+"lat": 48.39917,
+"lon": 7.93658
+},
+{
+"name": "Hofweier",
+"art": "village",
+"lat": 48.42373,
+"lon": 7.90822
+},
+{
+"name": "Vanémont",
+"art": "village",
+"lat": 48.19944,
+"lon": 6.87889
+},
+{
+"name": "Wittelbach",
+"art": "village",
+"lat": 48.29279,
+"lon": 7.95004
+},
+{
+"name": "Schuttertal",
+"art": "village",
+"lat": 48.26974,
+"lon": 7.9551
+},
+{
+"name": "Wagensteig",
+"art": "village",
+"lat": 47.98431,
+"lon": 8.04588
+},
+{
+"name": "Falkensteig",
+"art": "village",
+"lat": 47.94527,
+"lon": 7.99883
+},
+{
+"name": "Langenwinkel",
+"art": "village",
+"lat": 48.33233,
+"lon": 7.82254
+},
+{
+"name": "Ewattingen",
+"art": "village",
+"lat": 47.83847,
+"lon": 8.44403
+},
+{
+"name": "Riedöschingen",
+"art": "village",
+"lat": 47.84372,
+"lon": 8.60768
+},
+{
+"name": "Hornberg",
+"art": "town",
+"lat": 48.21284,
+"lon": 8.23164
+},
+{
+"name": "Waldshut",
+"art": "town",
+"lat": 47.62267,
+"lon": 8.21249
+},
+{
+"name": "Bruggen",
+"art": "village",
+"lat": 47.95202,
+"lon": 8.43818
+},
+{
+"name": "Mistelbrunn",
+"art": "village",
+"lat": 47.95769,
+"lon": 8.36379
+},
+{
+"name": "Lottstetten",
+"art": "village",
+"lat": 47.62752,
+"lon": 8.57362
+},
+{
+"name": "Unterharmersbach",
+"art": "village",
+"lat": 48.35162,
+"lon": 8.08198
+},
+{
+"name": "Walke",
+"art": "village",
+"lat": 48.34498,
+"lon": 8.22591
+},
+{
+"name": "Hochemmingen",
+"art": "village",
+"lat": 48.0291,
+"lon": 8.56875
+},
+{
+"name": "Seitingen",
+"art": "village",
+"lat": 48.02007,
+"lon": 8.728
+},
+{
+"name": "Glottertal",
+"art": "village",
+"lat": 48.04853,
+"lon": 7.9544
+},
+{
+"name": "Bettmaringen",
+"art": "village",
+"lat": 47.75362,
+"lon": 8.36207
+},
+{
+"name": "Epfenhofen",
+"art": "village",
+"lat": 47.81779,
+"lon": 8.55524
+},
+{
+"name": "Sulzbach",
+"art": "village",
+"lat": 48.25087,
+"lon": 8.31917
+},
+{
+"name": "Spechbach",
+"art": "village",
+"lat": 47.67583,
+"lon": 7.22186
+},
+{
+"name": "Illtal",
+"art": "village",
+"lat": 47.56312,
+"lon": 7.30004
+},
+{
+"name": "Menzenschwand",
+"art": "village",
+"lat": 47.82186,
+"lon": 8.07104
+},
+{
+"name": "Siegelau",
+"art": "village",
+"lat": 48.14617,
+"lon": 7.97743
+},
+{
+"name": "Möhringen",
+"art": "village",
+"lat": 47.95919,
+"lon": 8.76519
+},
+{
+"name": "Altenbach",
+"art": "village",
+"lat": 47.87889,
+"lon": 7.09045
+},
+{
+"name": "Eichen",
+"art": "village",
+"lat": 47.64688,
+"lon": 7.84179
+},
+{
+"name": "Schnellingen",
+"art": "village",
+"lat": 48.28469,
+"lon": 8.08334
+},
+{
+"name": "Delle",
+"art": "village",
+"lat": 47.50653,
+"lon": 6.99985
+},
+{
+"name": "Fahrnau",
+"art": "village",
+"lat": 47.65854,
+"lon": 7.8357
+},
+{
+"name": "Sonnenrain",
+"art": "village",
+"lat": 48.41571,
+"lon": 8.51118
+},
+{
+"name": "Ihringen",
+"art": "village",
+"lat": 48.03649,
+"lon": 7.64409
+},
+{
+"name": "Kientzheim",
+"art": "village",
+"lat": 48.13234,
+"lon": 7.28841
+},
+{
+"name": "Waldkirch",
+"art": "town",
+"lat": 48.09582,
+"lon": 7.95849
+},
+{
+"name": "Gewerbegebiet Friesenheim",
+"art": "village",
+"lat": 48.38422,
+"lon": 7.868
+},
+{
+"name": "Achkarren Kreuzmatten",
+"art": "village",
+"lat": 48.06012,
+"lon": 7.60838
+},
+{
+"name": "Weisweil",
+"art": "village",
+"lat": 48.20195,
+"lon": 7.67255
+},
+{
+"name": "Scherzingen",
+"art": "village",
+"lat": 47.94647,
+"lon": 7.73396
+},
+{
+"name": "Beblenheim",
+"art": "village",
+"lat": 48.15853,
+"lon": 7.32007
+},
+{
+"name": "Gewerbegebiet Friesenheim",
+"art": "village",
+"lat": 48.38285,
+"lon": 7.86285
+},
+{
+"name": "Steinach im Kinzigtal",
+"art": "village",
+"lat": 48.30296,
+"lon": 8.05556
+},
+{
+"name": "Kirchzarten",
+"art": "village",
+"lat": 47.96262,
+"lon": 7.95378
+},
+{
+"name": "Kiechlinsbergen",
+"art": "village",
+"lat": 48.12306,
+"lon": 7.65627
+},
+{
+"name": "Holzschlag",
+"art": "village",
+"lat": 47.84861,
+"lon": 8.26739
+},
+{
+"name": "Burgdorf",
+"art": "town",
+"lat": 47.05713,
+"lon": 7.62375
+},
+{
+"name": "Bern",
+"art": "city",
+"lat": 46.94847,
+"lon": 7.45217
+},
+{
+"name": "Interlaken",
+"art": "town",
+"lat": 46.68552,
+"lon": 7.85851
+},
+{
+"name": "Spiez",
+"art": "town",
+"lat": 46.69195,
+"lon": 7.67747
+},
+{
+"name": "Schwyz",
+"art": "town",
+"lat": 47.02118,
+"lon": 8.65356
+},
+{
+"name": "Davos",
+"art": "town",
+"lat": 46.7962,
+"lon": 9.82369
+},
+{
+"name": "Dübendorf",
+"art": "town",
+"lat": 47.39699,
+"lon": 8.61857
+},
+{
+"name": "Basel",
+"art": "city",
+"lat": 47.55811,
+"lon": 7.58783
+},
+{
+"name": "Liestal",
+"art": "town",
+"lat": 47.48397,
+"lon": 7.73478
+},
+{
+"name": "Weinfelden",
+"art": "town",
+"lat": 47.56692,
+"lon": 9.10975
+},
+{
+"name": "Neuhausen am Rheinfall",
+"art": "town",
+"lat": 47.68116,
+"lon": 8.61973
+},
+{
+"name": "Schaffhausen",
+"art": "town",
+"lat": 47.69605,
+"lon": 8.63451
+},
+{
+"name": "Amriswil",
+"art": "town",
+"lat": 47.55002,
+"lon": 9.29812
+},
+{
+"name": "Pfäffikon SZ",
+"art": "town",
+"lat": 47.20031,
+"lon": 8.77808
+},
+{
+"name": "Aarau",
+"art": "town",
+"lat": 47.39271,
+"lon": 8.04444
+},
+{
+"name": "Adliswil",
+"art": "town",
+"lat": 47.31176,
+"lon": 8.52491
+},
+{
+"name": "Schlieren",
+"art": "town",
+"lat": 47.39651,
+"lon": 8.44449
+},
+{
+"name": "Thalwil",
+"art": "town",
+"lat": 47.29443,
+"lon": 8.56358
+},
+{
+"name": "Wädenswil",
+"art": "town",
+"lat": 47.2279,
+"lon": 8.67014
+},
+{
+"name": "Kreuzlingen",
+"art": "town",
+"lat": 47.64644,
+"lon": 9.17256
+},
+{
+"name": "Stäfa",
+"art": "town",
+"lat": 47.24133,
+"lon": 8.73487
+},
+{
+"name": "Männedorf",
+"art": "town",
+"lat": 47.25317,
+"lon": 8.69182
+},
+{
+"name": "Meilen",
+"art": "town",
+"lat": 47.27043,
+"lon": 8.64122
+},
+{
+"name": "Küsnacht ZH",
+"art": "town",
+"lat": 47.31763,
+"lon": 8.58309
+},
+{
+"name": "Muri bei Bern",
+"art": "town",
+"lat": 46.92905,
+"lon": 7.48709
+},
+{
+"name": "Glarus",
+"art": "town",
+"lat": 47.04221,
+"lon": 9.0674
+},
+{
+"name": "Ittigen",
+"art": "town",
+"lat": 46.97907,
+"lon": 7.48152
+},
+{
+"name": "Münsingen",
+"art": "town",
+"lat": 46.87398,
+"lon": 7.56319
+},
+{
+"name": "Ostermundigen",
+"art": "town",
+"lat": 46.95828,
+"lon": 7.49112
+},
+{
+"name": "Zollikofen",
+"art": "town",
+"lat": 46.99595,
+"lon": 7.45764
+},
+{
+"name": "Lyss",
+"art": "town",
+"lat": 47.07214,
+"lon": 7.30526
+},
+{
+"name": "Worb",
+"art": "town",
+"lat": 46.93086,
+"lon": 7.56455
+},
+{
+"name": "Versoix",
+"art": "town",
+"lat": 46.27731,
+"lon": 6.16896
+},
+{
+"name": "Ilanz",
+"art": "town",
+"lat": 46.77303,
+"lon": 9.20335
+},
+{
+"name": "Genève",
+"art": "city",
+"lat": 46.20176,
+"lon": 6.1466
+},
+{
+"name": "Lausanne",
+"art": "city",
+"lat": 46.52183,
+"lon": 6.6327
+},
+{
+"name": "Payerne",
+"art": "town",
+"lat": 46.8208,
+"lon": 6.93913
+},
+{
+"name": "Moutier",
+"art": "town",
+"lat": 47.27961,
+"lon": 7.37042
+},
+{
+"name": "Meyrin",
+"art": "town",
+"lat": 46.22832,
+"lon": 6.0712
+},
+{
+"name": "Lancy",
+"art": "town",
+"lat": 46.18425,
+"lon": 6.12008
+},
+{
+"name": "Thônex",
+"art": "town",
+"lat": 46.18843,
+"lon": 6.19839
+},
+{
+"name": "Vernier",
+"art": "town",
+"lat": 46.21318,
+"lon": 6.08158
+},
+{
+"name": "Le Grand-Saconnex",
+"art": "town",
+"lat": 46.23633,
+"lon": 6.12653
+},
+{
+"name": "Bernex",
+"art": "town",
+"lat": 46.17466,
+"lon": 6.07218
+},
+{
+"name": "Onex",
+"art": "town",
+"lat": 46.18378,
+"lon": 6.10075
+},
+{
+"name": "Brig",
+"art": "town",
+"lat": 46.31635,
+"lon": 7.98795
+},
+{
+"name": "Plan-les-Ouates",
+"art": "town",
+"lat": 46.16831,
+"lon": 6.11789
+},
+{
+"name": "Visp",
+"art": "town",
+"lat": 46.29131,
+"lon": 7.88119
+},
+{
+"name": "Sierre",
+"art": "town",
+"lat": 46.29225,
+"lon": 7.53232
+},
+{
+"name": "Uzwil",
+"art": "town",
+"lat": 47.43705,
+"lon": 9.13332
+},
+{
+"name": "Zug",
+"art": "town",
+"lat": 47.16799,
+"lon": 8.51737
+},
+{
+"name": "Wittenbach",
+"art": "town",
+"lat": 47.46241,
+"lon": 9.38203
+},
+{
+"name": "Rorschach",
+"art": "town",
+"lat": 47.47797,
+"lon": 9.4914
+},
+{
+"name": "Baden",
+"art": "town",
+"lat": 47.47368,
+"lon": 8.30868
+},
+{
+"name": "Wettingen",
+"art": "town",
+"lat": 47.46584,
+"lon": 8.32661
+},
+{
+"name": "Zermatt",
+"art": "town",
+"lat": 46.02121,
+"lon": 7.74925
+},
+{
+"name": "Romanshorn",
+"art": "town",
+"lat": 47.56545,
+"lon": 9.3776
+},
+{
+"name": "Volketswil",
+"art": "town",
+"lat": 47.38986,
+"lon": 8.6905
+},
+{
+"name": "Spreitenbach",
+"art": "town",
+"lat": 47.41824,
+"lon": 8.36403
+},
+{
+"name": "Urdorf",
+"art": "town",
+"lat": 47.38471,
+"lon": 8.4259
+},
+{
+"name": "Pratteln",
+"art": "town",
+"lat": 47.5192,
+"lon": 7.69447
+},
+{
+"name": "Martigny",
+"art": "town",
+"lat": 46.10312,
+"lon": 7.07274
+},
+{
+"name": "Thun",
+"art": "town",
+"lat": 46.75828,
+"lon": 7.62809
+},
+{
+"name": "Stans",
+"art": "town",
+"lat": 46.95706,
+"lon": 8.3661
+},
+{
+"name": "Steffisburg",
+"art": "town",
+"lat": 46.77747,
+"lon": 7.63542
+},
+{
+"name": "Sion",
+"art": "town",
+"lat": 46.23117,
+"lon": 7.35888
+},
+{
+"name": "Monthey",
+"art": "town",
+"lat": 46.25284,
+"lon": 6.94783
+},
+{
+"name": "Aigle",
+"art": "town",
+"lat": 46.3179,
+"lon": 6.96889
+},
+{
+"name": "Montreux",
+"art": "town",
+"lat": 46.43108,
+"lon": 6.91299
+},
+{
+"name": "Langenthal",
+"art": "town",
+"lat": 47.2116,
+"lon": 7.78879
+},
+{
+"name": "St. Moritz",
+"art": "town",
+"lat": 46.4979,
+"lon": 9.83924
+},
+{
+"name": "Pully",
+"art": "town",
+"lat": 46.5098,
+"lon": 6.66175
+},
+{
+"name": "Lutry",
+"art": "town",
+"lat": 46.50328,
+"lon": 6.68679
+},
+{
+"name": "Reinach BL",
+"art": "town",
+"lat": 47.49354,
+"lon": 7.59109
+},
+{
+"name": "Zürich",
+"art": "city",
+"lat": 47.37445,
+"lon": 8.54104
+},
+{
+"name": "Rotkreuz",
+"art": "town",
+"lat": 47.14081,
+"lon": 8.43131
+},
+{
+"name": "Brugg",
+"art": "town",
+"lat": 47.48246,
+"lon": 8.20857
+},
+{
+"name": "Bassersdorf",
+"art": "town",
+"lat": 47.44357,
+"lon": 8.62991
+},
+{
+"name": "Horw",
+"art": "town",
+"lat": 47.0185,
+"lon": 8.31078
+},
+{
+"name": "Nyon",
+"art": "town",
+"lat": 46.38206,
+"lon": 6.24028
+},
+{
+"name": "La Chaux-de-Fonds",
+"art": "town",
+"lat": 47.10313,
+"lon": 6.83258
+},
+{
+"name": "Sursee",
+"art": "town",
+"lat": 47.17253,
+"lon": 8.10678
+},
+{
+"name": "Küssnacht am Rigi",
+"art": "town",
+"lat": 47.08385,
+"lon": 8.43863
+},
+{
+"name": "Muttenz",
+"art": "town",
+"lat": 47.52511,
+"lon": 7.64774
+},
+{
+"name": "Altstätten SG",
+"art": "town",
+"lat": 47.37822,
+"lon": 9.5414
+},
+{
+"name": "Carouge",
+"art": "town",
+"lat": 46.18467,
+"lon": 6.13968
+},
+{
+"name": "Steinhausen",
+"art": "town",
+"lat": 47.19751,
+"lon": 8.48601
+},
+{
+"name": "Möhlin",
+"art": "town",
+"lat": 47.56099,
+"lon": 7.84313
+},
+{
+"name": "Renens VD",
+"art": "town",
+"lat": 46.53491,
+"lon": 6.59284
+},
+{
+"name": "Kloten",
+"art": "town",
+"lat": 47.45251,
+"lon": 8.58615
+},
+{
+"name": "Binningen",
+"art": "town",
+"lat": 47.53656,
+"lon": 7.57008
+},
+{
+"name": "Suhr",
+"art": "town",
+"lat": 47.37317,
+"lon": 8.07953
+},
+{
+"name": "Oftringen",
+"art": "town",
+"lat": 47.31266,
+"lon": 7.92099
+},
+{
+"name": "Prilly",
+"art": "town",
+"lat": 46.53457,
+"lon": 6.60558
+},
+{
+"name": "Rapperswil",
+"art": "town",
+"lat": 47.22665,
+"lon": 8.8164
+},
+{
+"name": "St. Gallen",
+"art": "city",
+"lat": 47.42562,
+"lon": 9.37624
+},
+{
+"name": "Effretikon",
+"art": "town",
+"lat": 47.42831,
+"lon": 8.68697
+},
+{
+"name": "Rheinfelden",
+"art": "town",
+"lat": 47.55439,
+"lon": 7.79229
+},
+{
+"name": "Einsiedeln",
+"art": "town",
+"lat": 47.12861,
+"lon": 8.75003
+},
+{
+"name": "Wetzikon ZH",
+"art": "town",
+"lat": 47.32269,
+"lon": 8.79809
+},
+{
+"name": "Zofingen",
+"art": "town",
+"lat": 47.28849,
+"lon": 7.94583
+},
+{
+"name": "Buchs SG",
+"art": "town",
+"lat": 47.16276,
+"lon": 9.47641
+},
+{
+"name": "Rüti ZH",
+"art": "town",
+"lat": 47.25793,
+"lon": 8.8527
+},
+{
+"name": "Le Locle",
+"art": "town",
+"lat": 47.05559,
+"lon": 6.74545
+},
+{
+"name": "Bussigny",
+"art": "town",
+"lat": 46.55125,
+"lon": 6.55375
+},
+{
+"name": "Aesch BL",
+"art": "town",
+"lat": 47.46824,
+"lon": 7.59804
+},
+{
+"name": "Altdorf UR",
+"art": "town",
+"lat": 46.88207,
+"lon": 8.64139
+},
+{
+"name": "La Tour-de-Peilz",
+"art": "town",
+"lat": 46.45375,
+"lon": 6.85691
+},
+{
+"name": "Birsfelden",
+"art": "town",
+"lat": 47.55422,
+"lon": 7.63047
+},
+{
+"name": "Biel/Bienne",
+"art": "city",
+"lat": 47.14021,
+"lon": 7.2439
+},
+{
+"name": "Yverdon-les-Bains",
+"art": "town",
+"lat": 46.77857,
+"lon": 6.64092
+},
+{
+"name": "Wohlen",
+"art": "town",
+"lat": 47.35049,
+"lon": 8.27869
+},
+{
+"name": "Zollikon",
+"art": "town",
+"lat": 47.33795,
+"lon": 8.57557
+},
+{
+"name": "Appenzell",
+"art": "town",
+"lat": 47.32995,
+"lon": 9.40993
+},
+{
+"name": "Belp",
+"art": "town",
+"lat": 46.88978,
+"lon": 7.49839
+},
+{
+"name": "Kriens",
+"art": "town",
+"lat": 47.03415,
+"lon": 8.2808
+},
+{
+"name": "Münchenstein",
+"art": "town",
+"lat": 47.51879,
+"lon": 7.61745
+},
+{
+"name": "Cham",
+"art": "town",
+"lat": 47.18238,
+"lon": 8.4611
+},
+{
+"name": "Wil SG",
+"art": "town",
+"lat": 47.46527,
+"lon": 9.04155
+},
+{
+"name": "Sarnen",
+"art": "town",
+"lat": 46.89567,
+"lon": 8.24615
+},
+{
+"name": "Therwil",
+"art": "town",
+"lat": 47.4993,
+"lon": 7.55747
+},
+{
+"name": "Opfikon",
+"art": "town",
+"lat": 47.43227,
+"lon": 8.578
+},
+{
+"name": "Allschwil",
+"art": "town",
+"lat": 47.55108,
+"lon": 7.53656
+},
+{
+"name": "Oberwil BL",
+"art": "town",
+"lat": 47.51369,
+"lon": 7.55279
+},
+{
+"name": "Wald ZH",
+"art": "town",
+"lat": 47.27409,
+"lon": 8.91324
+},
+{
+"name": "Bremgarten AG",
+"art": "town",
+"lat": 47.35146,
+"lon": 8.34239
+},
+{
+"name": "Ecublens VD",
+"art": "town",
+"lat": 46.5258,
+"lon": 6.56211
+},
+{
+"name": "Chêne-Bougeries",
+"art": "town",
+"lat": 46.19636,
+"lon": 6.18541
+},
+{
+"name": "Goldau",
+"art": "town",
+"lat": 47.05122,
+"lon": 8.55078
+},
+{
+"name": "Regensdorf",
+"art": "town",
+"lat": 47.43176,
+"lon": 8.46804
+},
+{
+"name": "Mendrisio",
+"art": "town",
+"lat": 45.87097,
+"lon": 8.98753
+},
+{
+"name": "Morges",
+"art": "town",
+"lat": 46.50933,
+"lon": 6.49832
+},
+{
+"name": "Richterswil",
+"art": "town",
+"lat": 47.20911,
+"lon": 8.70171
+},
+{
+"name": "Dietikon",
+"art": "town",
+"lat": 47.40507,
+"lon": 8.40308
+},
+{
+"name": "Crissier",
+"art": "town",
+"lat": 46.55387,
+"lon": 6.57725
+},
+{
+"name": "Illnau",
+"art": "town",
+"lat": 47.40884,
+"lon": 8.72554
+},
+{
+"name": "Luzern",
+"art": "city",
+"lat": 47.05214,
+"lon": 8.30581
+},
+{
+"name": "Glattbrugg",
+"art": "town",
+"lat": 47.43263,
+"lon": 8.56479
+},
+{
+"name": "Jona",
+"art": "town",
+"lat": 47.22997,
+"lon": 8.83766
+},
+{
+"name": "Herisau",
+"art": "town",
+"lat": 47.38555,
+"lon": 9.27876
+},
+{
+"name": "Bellinzona",
+"art": "town",
+"lat": 46.19205,
+"lon": 9.02059
+},
+{
+"name": "Lugano",
+"art": "city",
+"lat": 46.0038,
+"lon": 8.95123
+},
+{
+"name": "Affoltern am Albis",
+"art": "town",
+"lat": 47.27825,
+"lon": 8.45215
+},
+{
+"name": "Horgen",
+"art": "town",
+"lat": 47.26069,
+"lon": 8.59768
+},
+{
+"name": "Uster",
+"art": "town",
+"lat": 47.35121,
+"lon": 8.71792
+},
+{
+"name": "Winterthur",
+"art": "city",
+"lat": 47.49917,
+"lon": 8.72915
+},
+{
+"name": "Bülach",
+"art": "town",
+"lat": 47.51723,
+"lon": 8.54071
+},
+{
+"name": "Delémont",
+"art": "town",
+"lat": 47.36159,
+"lon": 7.35445
+},
+{
+"name": "Porrentruy",
+"art": "town",
+"lat": 47.41713,
+"lon": 7.07613
+},
+{
+"name": "Solothurn",
+"art": "town",
+"lat": 47.20814,
+"lon": 7.5384
+},
+{
+"name": "Grenchen",
+"art": "town",
+"lat": 47.19115,
+"lon": 7.39672
+},
+{
+"name": "Olten",
+"art": "town",
+"lat": 47.34966,
+"lon": 7.90379
+},
+{
+"name": "Villars-sur-Glâne",
+"art": "town",
+"lat": 46.79132,
+"lon": 7.11619
+},
+{
+"name": "Murten",
+"art": "town",
+"lat": 46.92886,
+"lon": 7.11639
+},
+{
+"name": "Bulle",
+"art": "town",
+"lat": 46.6191,
+"lon": 7.05812
+},
+{
+"name": "Arbon",
+"art": "town",
+"lat": 47.51493,
+"lon": 9.4304
+},
+{
+"name": "Thusis",
+"art": "town",
+"lat": 46.69724,
+"lon": 9.43908
+},
+{
+"name": "Ebikon",
+"art": "town",
+"lat": 47.08121,
+"lon": 8.33852
+},
+{
+"name": "Arth",
+"art": "town",
+"lat": 47.06446,
+"lon": 8.52387
+},
+{
+"name": "Köniz",
+"art": "town",
+"lat": 46.92224,
+"lon": 7.41306
+},
+{
+"name": "Chur",
+"art": "town",
+"lat": 46.85475,
+"lon": 9.52649
+},
+{
+"name": "Frauenfeld",
+"art": "town",
+"lat": 47.55619,
+"lon": 8.89633
+},
+{
+"name": "Wallisellen",
+"art": "town",
+"lat": 47.41662,
+"lon": 8.592
+},
+{
+"name": "Riehen",
+"art": "town",
+"lat": 47.58169,
+"lon": 7.64797
+},
+{
+"name": "Fribourg",
+"art": "town",
+"lat": 46.80557,
+"lon": 7.16127
+},
+{
+"name": "Laufenburg",
+"art": "town",
+"lat": 47.56046,
+"lon": 8.06017
+},
+{
+"name": "Locarno",
+"art": "town",
+"lat": 46.16957,
+"lon": 8.79549
+},
+{
+"name": "Gland",
+"art": "town",
+"lat": 46.42394,
+"lon": 6.26551
+},
+{
+"name": "Lenzburg",
+"art": "town",
+"lat": 47.38731,
+"lon": 8.18219
+},
+{
+"name": "Emmen",
+"art": "town",
+"lat": 47.07524,
+"lon": 8.28395
+},
+{
+"name": "Gossau SG",
+"art": "town",
+"lat": 47.41559,
+"lon": 9.24936
+},
+{
+"name": "Gossau ZH",
+"art": "town",
+"lat": 47.30598,
+"lon": 8.76021
+},
+{
+"name": "Neuchâtel",
+"art": "town",
+"lat": 46.98958,
+"lon": 6.92926
+},
+{
+"name": "Chiasso",
+"art": "town",
+"lat": 45.83552,
+"lon": 9.02902
+},
+{
+"name": "Vevey",
+"art": "town",
+"lat": 46.4603,
+"lon": 6.84187
+},
+{
+"name": "Baar",
+"art": "town",
+"lat": 47.1952,
+"lon": 8.5254
+},
+{
+"name": "Köniz",
+"art": "town",
+"lat": 46.91248,
+"lon": 7.40029
+},
+{
+"name": "Zürich",
+"art": "city",
+"lat": 47.37744,
+"lon": 8.53674
+}
+]
+}

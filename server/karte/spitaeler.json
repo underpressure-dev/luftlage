@@ -26,6 +26,12 @@
 "lon": 8.76818
 },
 {
+"name": "Centre Hospitalier de Sélestat - GHSO",
+"art": "spital",
+"lat": 48.26176,
+"lon": 7.43225
+},
+{
 "name": "Centre hospitalier régional universitaire Jean Minjoz",
 "art": "spital",
 "lat": 47.22555,
@@ -200,6 +206,12 @@
 "lon": 6.85404
 },
 {
+"name": "Ortenau Klinikum Lahr-Ettenheim",
+"art": "spital",
+"lat": 48.34408,
+"lon": 7.88709
+},
+{
 "name": "Kliniken Oberallgäu",
 "art": "spital",
 "lat": 47.56158,
@@ -278,6 +290,12 @@
 "lon": 9.62104
 },
 {
+"name": "HELIOS Klinik Rottweil",
+"art": "spital",
+"lat": 48.16532,
+"lon": 8.61095
+},
+{
 "name": "Spital Burgdorf",
 "art": "spital",
 "lat": 47.04774,
@@ -332,6 +350,12 @@
 "lon": 8.63724
 },
 {
+"name": "Kreiskrankenhaus Ehingen",
+"art": "spital",
+"lat": 48.27908,
+"lon": 9.71916
+},
+{
 "name": "Lindenhofspital",
 "art": "spital",
 "lat": 46.95805,
@@ -354,6 +378,12 @@
 "art": "spital",
 "lat": 48.07383,
 "lon": 7.33811
+},
+{
+"name": "Vinzenz von Paul Hospital",
+"art": "spital",
+"lat": 48.1495,
+"lon": 8.63568
 },
 {
 "name": "Oberschwabenklinik Wangen",
@@ -432,6 +462,12 @@
 "art": "spital",
 "lat": 47.04574,
 "lon": 9.06543
+},
+{
+"name": "Centre Hospitalier de Saint-Dié-des-Vosges",
+"art": "spital",
+"lat": 48.28913,
+"lon": 6.96712
 },
 {
 "name": "GNZ Wattwil",
@@ -518,6 +554,12 @@
 "lon": 9.82126
 },
 {
+"name": "Centre Hospitalier de l'Ouest Vosgien - Site de Vittel",
+"art": "spital",
+"lat": 48.20687,
+"lon": 5.94814
+},
+{
 "name": "Schweizer Paraplegiker-Zentrum (SPZ)",
 "art": "spital",
 "lat": 47.14195,
@@ -584,6 +626,12 @@
 "lon": 9.74006
 },
 {
+"name": "Centre Hospitalier Émile Durkheim",
+"art": "spital",
+"lat": 48.18108,
+"lon": 6.45447
+},
+{
 "name": "Kantonsspital Aarau",
 "art": "spital",
 "lat": 47.38827,
@@ -600,6 +648,12 @@
 "art": "spital",
 "lat": 47.38765,
 "lon": 9.28314
+},
+{
+"name": "MEDICLIN Herzzentrum Lahr",
+"art": "spital",
+"lat": 48.33996,
+"lon": 7.88966
 },
 {
 "name": "Zuger Kantonsspital",
@@ -672,6 +726,12 @@
 "art": "spital",
 "lat": 46.60066,
 "lon": 6.22074
+},
+{
+"name": "Sana Klinikum Landkreis Biberach",
+"art": "spital",
+"lat": 48.11312,
+"lon": 9.77935
 },
 {
 "name": "Spital Schwyz",
@@ -932,6 +992,12 @@
 "lon": 6.64189
 },
 {
+"name": "Stiftungsklinik Weißenhorn",
+"art": "spital",
+"lat": 48.31212,
+"lon": 10.15677
+},
+{
 "name": "Ospidal d'Engiadina Bassa",
 "art": "spital",
 "lat": 46.80009,
@@ -942,12 +1008,6 @@
 "art": "spital",
 "lat": 46.48355,
 "lon": 9.83516
-},
-{
-"name": "Schwarzwald-Baar Klinikum",
-"art": "spital",
-"lat": 48.0663,
-"lon": 8.50103
 },
 {
 "name": "Kreiskrankenhaus Lörrach",
@@ -1022,6 +1082,12 @@
 "lon": 8.71501
 },
 {
+"name": "Christophorus 8",
+"art": "rega",
+"lat": 47.20899,
+"lon": 9.65982
+},
+{
 "name": "Helipad REGA",
 "art": "rega",
 "lat": 47.45814,
@@ -1032,6 +1098,18 @@
 "art": "rega",
 "lat": 47.40556,
 "lon": 9.29033
+},
+{
+"name": "Luftrettung",
+"art": "rega",
+"lat": 48.0207,
+"lon": 7.83633
+},
+{
+"name": "Villingen-Schwenningen Zentralklinikum",
+"art": "rega",
+"lat": 48.0663,
+"lon": 8.50103
 },
 {
 "name": "Rega-Basis",
@@ -1098,12 +1176,6 @@
 "art": "basis",
 "lat": 47.16996,
 "lon": 8.7148
-},
-{
-"name": "Christophorus 8",
-"art": "basis",
-"lat": 47.20899,
-"lon": 9.65982
 },
 {
 "name": "Hélistation des Bois",
@@ -2002,6 +2074,12 @@
 {
 "name": "",
 "art": "landeplatz",
+"lat": 48.16211,
+"lon": 9.47956
+},
+{
+"name": "",
+"art": "landeplatz",
 "lat": 46.97611,
 "lon": 7.45393
 },
@@ -2068,6 +2146,12 @@
 {
 "name": "",
 "art": "landeplatz",
+"lat": 48.1322,
+"lon": 9.07715
+},
+{
+"name": "",
+"art": "landeplatz",
 "lat": 45.95416,
 "lon": 9.74272
 },
@@ -2094,6 +2178,18 @@
 "art": "landeplatz",
 "lat": 47.12819,
 "lon": 9.09507
+},
+{
+"name": "",
+"art": "landeplatz",
+"lat": 48.28704,
+"lon": 8.86339
+},
+{
+"name": "Benzstraße",
+"art": "landeplatz",
+"lat": 48.33048,
+"lon": 10.05477
 },
 {
 "name": "",
@@ -2236,6 +2332,12 @@
 {
 "name": "",
 "art": "landeplatz",
+"lat": 48.11263,
+"lon": 7.10005
+},
+{
+"name": "",
+"art": "landeplatz",
 "lat": 45.81703,
 "lon": 9.91012
 },
@@ -2364,6 +2466,12 @@
 "art": "landeplatz",
 "lat": 46.07764,
 "lon": 6.72033
+},
+{
+"name": "",
+"art": "landeplatz",
+"lat": 48.16373,
+"lon": 8.97566
 },
 {
 "name": "",
@@ -2680,6 +2788,12 @@
 {
 "name": "",
 "art": "landeplatz",
+"lat": 48.22183,
+"lon": 9.91152
+},
+{
+"name": "",
+"art": "landeplatz",
 "lat": 46.05993,
 "lon": 7.5464
 },
@@ -2866,6 +2980,12 @@
 {
 "name": "",
 "art": "landeplatz",
+"lat": 48.1274,
+"lon": 8.04674
+},
+{
+"name": "",
+"art": "landeplatz",
 "lat": 46.16452,
 "lon": 9.89734
 },
@@ -3024,6 +3144,12 @@
 "art": "landeplatz",
 "lat": 45.8373,
 "lon": 10.23519
+},
+{
+"name": "Polizei",
+"art": "landeplatz",
+"lat": 48.17351,
+"lon": 8.57487
 },
 {
 "name": "",
@@ -3222,6 +3348,12 @@
 "art": "landeplatz",
 "lat": 47.45072,
 "lon": 8.54799
+},
+{
+"name": "",
+"art": "landeplatz",
+"lat": 48.32719,
+"lon": 5.93764
 },
 {
 "name": "",
@@ -3748,12 +3880,6 @@
 {
 "name": "",
 "art": "landeplatz",
-"lat": 48.0207,
-"lon": 7.83633
-},
-{
-"name": "",
-"art": "landeplatz",
 "lat": 46.48662,
 "lon": 7.24577
 },
@@ -3946,6 +4072,18 @@
 {
 "name": "",
 "art": "landeplatz",
+"lat": 48.28803,
+"lon": 9.10657
+},
+{
+"name": "",
+"art": "landeplatz",
+"lat": 48.32884,
+"lon": 7.83101
+},
+{
+"name": "",
+"art": "landeplatz",
 "lat": 46.93724,
 "lon": 8.28413
 },
@@ -4014,6 +4152,12 @@
 "art": "landeplatz",
 "lat": 46.05087,
 "lon": 6.94846
+},
+{
+"name": "",
+"art": "landeplatz",
+"lat": 48.11008,
+"lon": 10.52364
 },
 {
 "name": "",
@@ -4414,6 +4558,12 @@
 {
 "name": "",
 "art": "landeplatz",
+"lat": 48.23384,
+"lon": 9.88813
+},
+{
+"name": "",
+"art": "landeplatz",
 "lat": 47.73362,
 "lon": 8.00324
 },
@@ -4466,6 +4616,12 @@
 "lon": 7.56544
 },
 {
+"name": "",
+"art": "landeplatz",
+"lat": 48.39097,
+"lon": 8.07295
+},
+{
 "name": "Gendarmerie",
 "art": "landeplatz",
 "lat": 46.44316,
@@ -4512,6 +4668,12 @@
 "art": "landeplatz",
 "lat": 45.86385,
 "lon": 9.16047
+},
+{
+"name": "",
+"art": "landeplatz",
+"lat": 48.28844,
+"lon": 9.39445
 },
 {
 "name": "",
@@ -4628,6 +4790,12 @@
 "lon": 8.18312
 },
 {
+"name": "",
+"art": "landeplatz",
+"lat": 48.26228,
+"lon": 7.71419
+},
+{
 "name": "Steinhausen",
 "art": "landeplatz",
 "lat": 47.19221,
@@ -4710,6 +4878,12 @@
 "art": "landeplatz",
 "lat": 45.76283,
 "lon": 10.59258
+},
+{
+"name": "",
+"art": "landeplatz",
+"lat": 48.36084,
+"lon": 7.10279
 },
 {
 "name": "",
@@ -4842,6 +5016,12 @@
 "art": "landeplatz",
 "lat": 46.24941,
 "lon": 10.31277
+},
+{
+"name": "",
+"art": "landeplatz",
+"lat": 48.18513,
+"lon": 6.38735
 },
 {
 "name": "",

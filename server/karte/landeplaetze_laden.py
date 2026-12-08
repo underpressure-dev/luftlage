@@ -9,7 +9,7 @@ Quelle: OpenStreetMap-Mitwirkende, ODbL. Aufruf: python karte/landeplaetze_laden
 import json, math, os, re, time, urllib.parse, urllib.request
 
 HIER = os.path.dirname(os.path.abspath(__file__))
-BOX = "45.75,5.90,48.10,10.60"
+BOX = "45.75,5.90,48.40,10.60"
 Q = f"""[out:json][timeout:180];
 (nwr["aeroway"~"^(helipad|heliport)$"]({BOX}););
 out center tags;
@@ -62,8 +62,8 @@ for la, lo, t in plaetze:
     text = " ".join(t.get(k, "") for k in ("name", "operator", "description", "ref"))
     nah = min(spitaeler, key=lambda s: km(la, lo, s[0], s[1]), default=None)
     nah_km = km(la, lo, nah[0], nah[1]) if nah else 99
-    if re.search(r"rega", text, re.I):
-        art, name = "rega", t.get("name") or "Rega-Basis"
+    if re.search(r"\brega\b|christoph|luftrettung|\bdrf\b|\badac\b", text, re.I):
+        art, name = "rega", t.get("name") or ("Rega-Basis" if re.search(r"rega", text, re.I) else "Luftrettung")
     elif SPITAL.search(text) or nah_km <= 0.35 or t.get("emergency") == "yes" and nah_km <= 0.8:
         art = "spital"
         name = nah[2] if nah and nah_km <= 0.8 else (t.get("name") or "Spital")
