@@ -1,0 +1,559 @@
+{
+"gipfel": [
+{
+"name": "Pilatus",
+"lat": 46.97393,
+"lon": 8.24124,
+"quelle": "Tomlishorn",
+"hoehe": 2128
+},
+{
+"name": "Rigi",
+"lat": 47.05678,
+"lon": 8.48529,
+"quelle": "Rigi Kulm",
+"hoehe": 1797
+},
+{
+"name": "Titlis",
+"lat": 46.77203,
+"lon": 8.43781,
+"quelle": "Titlis",
+"hoehe": 3238
+},
+{
+"name": "Stanserhorn",
+"lat": 46.92973,
+"lon": 8.3403,
+"quelle": "Stanserhorn",
+"hoehe": 1898
+},
+{
+"name": "Napf",
+"lat": 47.00362,
+"lon": 7.94005,
+"quelle": "Napf",
+"hoehe": 1407
+},
+{
+"name": "Uri Rotstock",
+"lat": 46.86176,
+"lon": 8.53521,
+"quelle": "Uri Rotstock",
+"hoehe": 2928
+},
+{
+"name": "Brienzer Rothorn",
+"lat": 46.78711,
+"lon": 8.04691,
+"quelle": "Brienzer Rothorn",
+"hoehe": 2348
+},
+{
+"name": "Glärnisch",
+"lat": 47.00779,
+"lon": 9.01688,
+"quelle": "Vrenelisgärtli",
+"hoehe": 2905
+},
+{
+"name": "Jungfrau",
+"lat": 46.53678,
+"lon": 7.96257,
+"quelle": "Jungfrau",
+"hoehe": 4158
+},
+{
+"name": "Eiger",
+"lat": 46.57761,
+"lon": 8.00529,
+"quelle": "Eiger",
+"hoehe": 3965
+},
+{
+"name": "Mönch",
+"lat": 46.55851,
+"lon": 7.99727,
+"quelle": "Mönch",
+"hoehe": 4106
+},
+{
+"name": "Finsteraarhorn",
+"lat": 46.53735,
+"lon": 8.12609,
+"quelle": "Finsteraarhorn",
+"hoehe": 4274
+},
+{
+"name": "Schreckhorn",
+"lat": 46.58989,
+"lon": 8.11814,
+"quelle": "Schreckhorn",
+"hoehe": 4078
+},
+{
+"name": "Wetterhorn",
+"lat": 46.4862,
+"lon": 7.8501,
+"quelle": "Wetterhorn",
+"hoehe": 3233
+},
+{
+"name": "Sustenhorn",
+"lat": 46.69893,
+"lon": 8.45511,
+"quelle": "Sustenhorn",
+"hoehe": 3501
+},
+{
+"name": "Dammastock",
+"lat": 46.64345,
+"lon": 8.42109,
+"quelle": "Dammastock",
+"hoehe": 3630
+},
+{
+"name": "Oberalpstock",
+"lat": 46.74271,
+"lon": 8.76946,
+"quelle": "Oberalpstock|Piz Tgietschen",
+"hoehe": 3328
+},
+{
+"name": "Clariden",
+"lat": 46.84204,
+"lon": 8.87123,
+"quelle": "Clariden",
+"hoehe": 3267
+},
+{
+"name": "Säntis",
+"lat": 47.24942,
+"lon": 9.34324,
+"quelle": "Säntis",
+"hoehe": 2502
+},
+{
+"name": "Windgällen",
+"lat": 46.80726,
+"lon": 8.73209,
+"quelle": "Gross Windgällen",
+"hoehe": 3187
+},
+{
+"name": "Bristen",
+"lat": 46.7369,
+"lon": 8.68135,
+"quelle": "Bristen",
+"hoehe": 3074
+},
+{
+"name": "Fronalpstock",
+"lat": 47.06869,
+"lon": 9.10879,
+"quelle": "Fronalpstock",
+"hoehe": 2124
+},
+{
+"name": "Hochstollen",
+"lat": 46.77339,
+"lon": 8.23852,
+"quelle": "Hochstollen",
+"hoehe": 2481
+},
+{
+"name": "Blüemlisalp",
+"lat": 46.48878,
+"lon": 7.77178,
+"quelle": "Blüemlisalphorn",
+"hoehe": 3660
+},
+{
+"name": "Niesen",
+"lat": 46.77681,
+"lon": 7.96954,
+"quelle": "Niesen",
+"hoehe": 1748
+},
+{
+"name": "Stockhorn",
+"lat": 46.69399,
+"lon": 7.53729,
+"quelle": "Stockhorn",
+"hoehe": 2189
+},
+{
+"name": "Chasseral",
+"lat": 47.13307,
+"lon": 7.05938,
+"quelle": "Chasseral",
+"hoehe": 1606
+},
+{
+"name": "Weissenstein",
+"lat": 47.24217,
+"lon": 7.45094,
+"quelle": "Hasenmatt",
+"hoehe": 1445
+},
+{
+"name": "Spannort",
+"lat": 46.78677,
+"lon": 8.5246,
+"quelle": "Gross Spannort",
+"hoehe": 3196
+},
+{
+"name": "Chaiserstock",
+"lat": 46.92836,
+"lon": 8.72856,
+"quelle": "Chaiserstock",
+"hoehe": 2514
+},
+{
+"name": "Rossberg",
+"lat": 47.08449,
+"lon": 8.57761,
+"quelle": "Wildspitz",
+"hoehe": 1579
+},
+{
+"name": "Schwalmis",
+"lat": 46.91854,
+"lon": 8.49352,
+"quelle": "Schwalmis",
+"hoehe": 2245
+},
+{
+"name": "Huetstock",
+"lat": 46.81154,
+"lon": 8.33184,
+"quelle": "Huetstock|Wild Geissberg",
+"hoehe": 2676
+}
+],
+"orte": [
+{
+"name": "Luzern",
+"stufe": 1,
+"lat": 47.05112,
+"lon": 8.30503,
+"quelle": "Luzern"
+},
+{
+"name": "Zürich",
+"stufe": 1,
+"lat": 47.38395,
+"lon": 8.53015,
+"quelle": "Zürich"
+},
+{
+"name": "Bern",
+"stufe": 1,
+"lat": 46.949,
+"lon": 7.43713,
+"quelle": "Bern"
+},
+{
+"name": "Zug",
+"stufe": 2,
+"lat": 47.1728,
+"lon": 8.51307,
+"quelle": "Zug"
+},
+{
+"name": "Sursee",
+"stufe": 2,
+"lat": 47.17356,
+"lon": 8.106,
+"quelle": "Sursee"
+},
+{
+"name": "Sarnen",
+"stufe": 2,
+"lat": 46.89491,
+"lon": 8.2474,
+"quelle": "Sarnen"
+},
+{
+"name": "Stans",
+"stufe": 2,
+"lat": 46.96247,
+"lon": 8.3627,
+"quelle": "Stans"
+},
+{
+"name": "Schwyz",
+"stufe": 2,
+"lat": 47.02306,
+"lon": 8.65376,
+"quelle": "Schwyz"
+},
+{
+"name": "Altdorf",
+"stufe": 2,
+"lat": 46.87833,
+"lon": 8.63864,
+"quelle": "Altdorf UR"
+},
+{
+"name": "Engelberg",
+"stufe": 3,
+"lat": 46.82146,
+"lon": 8.40501,
+"quelle": "Engelberg"
+},
+{
+"name": "Willisau",
+"stufe": 3,
+"lat": 47.12021,
+"lon": 7.99335,
+"quelle": "Willisau"
+},
+{
+"name": "Aarau",
+"stufe": 2,
+"lat": 47.39134,
+"lon": 8.04997,
+"quelle": "Aarau"
+},
+{
+"name": "Meiringen",
+"stufe": 3,
+"lat": 46.72866,
+"lon": 8.18308,
+"quelle": "Meiringen"
+},
+{
+"name": "Olten",
+"stufe": 2,
+"lat": 47.35066,
+"lon": 7.90651,
+"quelle": "Olten"
+},
+{
+"name": "Baden",
+"stufe": 3,
+"lat": 47.47592,
+"lon": 8.30322,
+"quelle": "Baden"
+},
+{
+"name": "Langnau",
+"stufe": 3,
+"lat": 46.94104,
+"lon": 7.78409,
+"quelle": "Langnau im Emmental"
+},
+{
+"name": "Interlaken",
+"stufe": 2,
+"lat": 46.68687,
+"lon": 7.86445,
+"quelle": "Interlaken"
+},
+{
+"name": "Wohlen",
+"stufe": 3,
+"lat": 47.3507,
+"lon": 8.27581,
+"quelle": "Wohlen AG"
+},
+{
+"name": "Thun",
+"stufe": 2,
+"lat": 46.75104,
+"lon": 7.61763,
+"quelle": "Thun"
+},
+{
+"name": "Solothurn",
+"stufe": 2,
+"lat": 47.20898,
+"lon": 7.53287,
+"quelle": "Solothurn"
+},
+{
+"name": "Brugg",
+"stufe": 3,
+"lat": 47.48461,
+"lon": 8.20822,
+"quelle": "Brugg AG"
+},
+{
+"name": "Lenzburg",
+"stufe": 3,
+"lat": 47.38802,
+"lon": 8.17545,
+"quelle": "Lenzburg"
+},
+{
+"name": "Einsiedeln",
+"stufe": 3,
+"lat": 47.1309,
+"lon": 8.74772,
+"quelle": "Einsiedeln"
+},
+{
+"name": "Glarus",
+"stufe": 2,
+"lat": 47.04238,
+"lon": 9.0645,
+"quelle": "Glarus"
+},
+{
+"name": "Brienz",
+"stufe": 3,
+"lat": 46.75351,
+"lon": 8.04764,
+"quelle": "Brienz BE"
+},
+{
+"name": "Andermatt",
+"stufe": 3,
+"lat": 46.63593,
+"lon": 8.59359,
+"quelle": "Andermatt"
+},
+{
+"name": "Burgdorf",
+"stufe": 3,
+"lat": 47.05891,
+"lon": 7.61832,
+"quelle": "Burgdorf"
+},
+{
+"name": "Langenthal",
+"stufe": 3,
+"lat": 47.2146,
+"lon": 7.78412,
+"quelle": "Langenthal"
+},
+{
+"name": "Zofingen",
+"stufe": 3,
+"lat": 47.28739,
+"lon": 7.9455,
+"quelle": "Zofingen"
+},
+{
+"name": "Rapperswil",
+"stufe": 3,
+"lat": 47.22806,
+"lon": 8.82408,
+"quelle": "Rapperswil SG"
+},
+{
+"name": "Winterthur",
+"stufe": 2,
+"lat": 47.50016,
+"lon": 8.73265,
+"quelle": "Winterthur"
+},
+{
+"name": "Frutigen",
+"stufe": 3,
+"lat": 46.58685,
+"lon": 7.65026,
+"quelle": "Frutigen"
+},
+{
+"name": "Wolhusen",
+"stufe": 3,
+"lat": 47.05912,
+"lon": 8.07242,
+"quelle": "Wolhusen"
+},
+{
+"name": "Beromünster",
+"stufe": 3,
+"lat": 47.20499,
+"lon": 8.19417,
+"quelle": "Beromünster"
+},
+{
+"name": "Hochdorf",
+"stufe": 3,
+"lat": 47.16632,
+"lon": 8.2899,
+"quelle": "Hochdorf"
+},
+{
+"name": "Küssnacht",
+"stufe": 3,
+"lat": 47.08267,
+"lon": 8.44001,
+"quelle": "Küssnacht am Rigi"
+},
+{
+"name": "Brunnen",
+"stufe": 3,
+"lat": 47.00028,
+"lon": 8.60966,
+"quelle": "Brunnen"
+},
+{
+"name": "Flüelen",
+"stufe": 3,
+"lat": 46.90437,
+"lon": 8.62609,
+"quelle": "Flüelen"
+},
+{
+"name": "Wädenswil",
+"stufe": 3,
+"lat": 47.22788,
+"lon": 8.66628,
+"quelle": "Wädenswil"
+},
+{
+"name": "Liestal",
+"stufe": 3,
+"lat": 47.48476,
+"lon": 7.73318,
+"quelle": "Liestal"
+},
+{
+"name": "Grindelwald",
+"stufe": 3,
+"lat": 46.62476,
+"lon": 8.02884,
+"quelle": "Grindelwald"
+},
+{
+"name": "Emmen",
+"stufe": 3,
+"lat": 47.08747,
+"lon": 8.30656,
+"quelle": "Emmen"
+},
+{
+"name": "Alpnach",
+"stufe": 3,
+"lat": 46.94081,
+"lon": 8.26907,
+"quelle": "Alpnach Dorf"
+},
+{
+"name": "Buochs",
+"stufe": 3,
+"lat": 46.97446,
+"lon": 8.4206,
+"quelle": "Buochs"
+},
+{
+"name": "Meggen",
+"stufe": 3,
+"lat": 47.04809,
+"lon": 8.37507,
+"quelle": "Meggen"
+},
+{
+"name": "Horw",
+"stufe": 3,
+"lat": 47.01777,
+"lon": 8.31129,
+"quelle": "Horw"
+}
+]
+}

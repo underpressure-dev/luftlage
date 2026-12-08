@@ -1,0 +1,16 @@
+[Unit]
+Description=Luftlage: Bildserver für die E-Paper-Anzeigen
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+User=__NUTZER__
+WorkingDirectory=/opt/luftlage/server
+Environment=ADSB_LOCAL_URL=file:///run/luftlage/aircraft.json
+Environment=PYTHONUNBUFFERED=1
+ExecStart=/usr/bin/python3 app.py
+Restart=always
+RestartSec=5
+
+[Install]
+WantedBy=multi-user.target

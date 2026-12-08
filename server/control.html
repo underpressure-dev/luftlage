@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="de-CH">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>E-Paper-Anzeigen</title>
+<style>
+  :root { color-scheme: light dark; --fg:#1d1d1b; --bg:#f4f3ef; --line:#c9c7c0; --card:#fff; --acc:#2f4a5a; }
+  @media (prefers-color-scheme: dark) { :root { --fg:#e6e4de; --bg:#161616; --line:#3a3a38; --card:#1f1f1e; --acc:#8fb0c2; } }
+  * { box-sizing: border-box; }
+  body { margin:0; font:16px/1.45 system-ui, "Segoe UI", sans-serif; color:var(--fg); background:var(--bg); }
+  main { max-width: 1100px; margin: 0 auto; padding: 24px 16px 48px; }
+  h1 { font-size: 1.4rem; margin: 0 0 4px; }
+  p.lead { margin: 0 0 20px; opacity: .8; }
+  .grid { display:grid; grid-template-columns: minmax(0,1fr) 340px; gap: 24px; align-items:start; }
+  @media (max-width: 860px) { .grid { grid-template-columns: 1fr; } }
+  .frame { background:#2b2b2a; padding: 18px; border-radius: 6px; }
+  .frame img { display:block; width:100%; height:auto; background:#fff; image-rendering: pixelated; }
+  .meta { font-size:.85rem; opacity:.75; margin-top:8px; }
+  form { background:var(--card); border:1px solid var(--line); border-radius:6px; padding:16px; }
+  fieldset { border:0; padding:0; margin:0 0 16px; }
+  legend { font-weight:600; margin-bottom:6px; }
+  label { display:block; margin: 4px 0; }
+  input[type=number], select { width:100%; padding:6px 8px; font:inherit; color:inherit; background:transparent; border:1px solid var(--line); border-radius:4px; }
+  .row { display:flex; gap:8px; flex-wrap:wrap; }
+  button { font:inherit; padding:8px 14px; border-radius:4px; border:1px solid var(--acc); background:var(--acc); color:var(--bg); cursor:pointer; }
+  button.alt { background:transparent; color:var(--fg); border-color:var(--line); }
+  :focus-visible { outline: 3px solid var(--acc); outline-offset: 2px; }
+  #state { min-height:1.4em; font-size:.9rem; }
+</style>
+</head>
+<body>
+<main>
+  <h1>E-Paper-Anzeigen</h1>
+  <p class="lead">Steuerung im Heimnetz. Änderungen gelten beim nächsten Abruf des Geräts.</p>
+  <div class="grid">
+    <section aria-label="Vorschau">
+      <div class="frame"><img id="preview" alt="Vorschau des aktuellen Bildes" width="800" height="480"></div>
+      <div class="meta" id="pmeta"></div>
+      <div class="row" style="margin-top:10px">
+        <button class="alt" type="button" data-show="">Aktuell</button>
+        <button class="alt" type="button" data-show="adsb">ADS-B</button>
+        <button class="alt" type="button" data-show="weather">Wetter</button>
+        <button class="alt" type="button" data-show="tag">Tagesblatt</button>
+        <button class="alt" type="button" data-show="woche">Woche</button>
+        <button class="alt" type="button" data-show="alarm">Meldung</button>
+        <button class="alt" type="button" data-show="test">Testbild</button>
+      </div>
+    </section>
+    <form id="f">
+      <fieldset>
+        <legend>Gerät</legend>
+        <select id="dev" aria-label="Gerät"></select>
+        <label>Titel oben links, mehrere mit ; trennen (wechselt täglich)
+          <input type="text" id="titel" maxlength="300" placeholder="leer: LUFTLAGE und Ort"></label>
+      </fieldset>
+      <fieldset>
+        <legend>Seiten in der Rotation</legend>
+        <label><input type="checkbox" name="page" value="adsb"> ADS-B</label>
+        <label><input type="checkbox" name="page" value="weather"> Wetter</label>
+        <label><input type="checkbox" name="page" value="tag"> Tagesblatt</label>
+        <label><input type="checkbox" name="page" value="test"> Testbild</label>
+      </fieldset>
+      <fieldset>
+        <legend>Feste Seite</legend>
+        <select id="pinned" aria-label="Feste Seite">
+          <option value="">keine, Rotation</option>
+          <option value="adsb">ADS-B</option>
+          <option value="weather">Wetter</option>
+          <option value="tag">Tagesblatt</option>
+          <option value="test">Testbild</option>
+        </select>
+      </fieldset>
+      <fieldset>
+        <legend>ADS-B</legend>
+        <label>Quelle
+          <select id="src"><option value="mix">Antenne + Netz</option><option value="local">nur eigene Antenne</option><option value="adsblol">nur Netz (adsb.lol, adsb.fi, ADSBx)</option></select>
+        </label>
+        <label><input type="checkbox" id="milprio"> Militär hat Vorrang</label>
+        <label>Kartenradius in km <input type="number" id="mapr" min="5" max="200"></label>
+      </fieldset>
+      <fieldset id="sdrbox" hidden>
+        <legend>Antenne</legend>
+        <p id="sdrtxt"></p>
+        <div class="row"><button class="alt" type="button" id="sdrbtn"></button></div>
+      </fieldset>
+      <fieldset>
+        <legend>Intervalle in Sekunden</legend>
+        <label>Am Netzteil <input type="number" id="iusb" min="20" max="3600"></label>
+        <label>Am Akku <input type="number" id="ibat" min="300" max="86400"></label>
+        <label>Seitenwechsel <input type="number" id="rot" min="20" max="3600"></label>
+      </fieldset>
+      <div class="row"><button type="submit">Speichern</button></div>
+      <p id="state" role="status" aria-live="polite"></p>
+    </form>
+  </div>
+</main>
+<script>
+let cfg, show = "";
+const $ = id => document.getElementById(id);
+const eff = d => ({ ...cfg.defaults, ...cfg.devices[d] });
+
+async function load() {
+  cfg = await (await fetch("/api/config")).json();
+  $("dev").innerHTML = Object.entries(cfg.devices).map(([k, v]) => `<option value="${k}">${v.name || k}</option>`).join("");
+  fill(); refresh();
+}
+function fill() {
+  const c = eff($("dev").value);
+  document.querySelectorAll("input[name=page]").forEach(b => b.checked = c.pages.includes(b.value));
+  $("pinned").value = c.pinned_page || "";
+  $("titel").value = Array.isArray(c.titel) ? c.titel.join("; ") : (c.titel || "");
+  $("src").value = c.adsb_source; $("milprio").checked = !!c.adsb_military_priority;
+  $("mapr").value = c.map_radius_km; $("iusb").value = c.interval_usb_s;
+  $("ibat").value = c.interval_battery_s; $("rot").value = c.rotate_s;
+}
+function refresh() {
+  const t = Date.now(), dev = $("dev").value;
+  const url = `/d/${dev}.png?t=${t}` + (show ? `&page=${show}` : "");
+  $("preview").src = url;
+  $("pmeta").textContent = `Gerät ${dev}, Stand ${new Date().toLocaleTimeString("de-CH")}`;
+}
+$("dev").onchange = () => { fill(); refresh(); };
+document.querySelectorAll("[data-show]").forEach(b => b.onclick = () => { show = b.dataset.show; refresh(); });
+$("f").onsubmit = async e => {
+  e.preventDefault();
+  const d = cfg.devices[$("dev").value];
+  d.pages = [...document.querySelectorAll("input[name=page]:checked")].map(b => b.value);
+  if (!d.pages.length) { $("state").textContent = "Mindestens eine Seite wählen."; return; }
+  d.pinned_page = $("pinned").value; d.adsb_source = $("src").value;
+  const tl = $("titel").value.split(";").map(x => x.trim()).filter(x => x);
+  if (tl.length) d.titel = tl; else delete d.titel;
+  d.adsb_military_priority = $("milprio").checked;
+  d.map_radius_km = +$("mapr").value; d.interval_usb_s = +$("iusb").value;
+  d.interval_battery_s = +$("ibat").value; d.rotate_s = +$("rot").value;
+  const r = await fetch("/api/config", { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify(cfg) });
+  $("state").textContent = r.ok ? "Gespeichert." : "Speichern fehlgeschlagen.";
+  refresh();
+};
+async function sdr(neu) {
+  const r = neu === undefined ? await fetch("/api/sdr")
+    : await fetch("/api/sdr", { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify({ frei: neu }) });
+  const z = await r.json();
+  $("sdrbox").hidden = !z.verfuegbar;
+  if (!z.verfuegbar) return;
+  $("sdrtxt").textContent = z.frei
+    ? `Freigegeben: in SDR++ als «RTL-TCP» mit ${location.hostname}:${z.port} verbinden. Die Displays laufen solange über das Netz.`
+    : "Der Stick empfängt ADS-B für die Displays.";
+  $("sdrbtn").textContent = z.frei ? "Empfang wieder starten" : "SDR für andere Nutzung freigeben";
+  $("sdrbtn").onclick = () => sdr(!z.frei);
+}
+setInterval(refresh, 30000);
+load();
+sdr();
+</script>
+</body>
+</html>

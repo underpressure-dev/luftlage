@@ -1,0 +1,13 @@
+[Unit]
+Description=Luftlage: Cloudflare Tunnel für Geräte ausser Haus
+After=network-online.target luftlage-server.service
+Wants=network-online.target
+
+[Service]
+User=__NUTZER__
+ExecStart=/usr/bin/cloudflared tunnel --no-autoupdate --config /opt/luftlage/server/tunnel/config.yml run
+Restart=always
+RestartSec=10
+
+[Install]
+WantedBy=multi-user.target

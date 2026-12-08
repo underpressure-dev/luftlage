@@ -1,0 +1,4877 @@
+{
+"quelle": "OpenStreetMap-Mitwirkende, ODbL",
+"plaetze": [
+{
+"name": "Hôpital du Chablais de Monthey",
+"art": "spital",
+"lat": 46.25171,
+"lon": 6.94081
+},
+{
+"name": "Bürgerspital Solothurn",
+"art": "spital",
+"lat": 47.20056,
+"lon": 7.53863
+},
+{
+"name": "Stadtspital Triemli",
+"art": "spital",
+"lat": 47.36655,
+"lon": 8.49746
+},
+{
+"name": "Hegau-Jugendwerk Gailingen",
+"art": "spital",
+"lat": 47.69144,
+"lon": 8.76818
+},
+{
+"name": "Centre hospitalier régional universitaire Jean Minjoz",
+"art": "spital",
+"lat": 47.22555,
+"lon": 5.96449
+},
+{
+"name": "Spital Lachen",
+"art": "spital",
+"lat": 47.18867,
+"lon": 8.85873
+},
+{
+"name": "Kantonsspital Aarau",
+"art": "spital",
+"lat": 47.38989,
+"lon": 8.05764
+},
+{
+"name": "Réseau hospitalier neuchâtelois - Pourtalès",
+"art": "spital",
+"lat": 46.99657,
+"lon": 6.94224
+},
+{
+"name": "Hôpital neuchâtelois Val-de-Ruz",
+"art": "spital",
+"lat": 47.03265,
+"lon": 6.90629
+},
+{
+"name": "Réseau hospitalier neuchâtelois - La Chaux-de-Fonds",
+"art": "spital",
+"lat": 47.1132,
+"lon": 6.83157
+},
+{
+"name": "Hôpital neuchâtelois Val-de-Travers",
+"art": "spital",
+"lat": 46.92565,
+"lon": 6.62984
+},
+{
+"name": "Centre hospitalier Annecy-Genevois",
+"art": "spital",
+"lat": 45.93282,
+"lon": 6.11864
+},
+{
+"name": "Ospedale Causa Maria Pia Luvini Cittiglio",
+"art": "spital",
+"lat": 45.89509,
+"lon": 8.66588
+},
+{
+"name": "Casa della Sanità",
+"art": "spital",
+"lat": 46.51762,
+"lon": 10.12533
+},
+{
+"name": "Ospedale di Circolo - Fondazione Macchi",
+"art": "spital",
+"lat": 45.80812,
+"lon": 8.84055
+},
+{
+"name": "Kantonsspital Glarus",
+"art": "spital",
+"lat": 47.04464,
+"lon": 9.06513
+},
+{
+"name": "Klinikum Kempten-Oberallgäu",
+"art": "spital",
+"lat": 47.73188,
+"lon": 10.30258
+},
+{
+"name": "Kreiskrankenhaus Sigmaringen",
+"art": "spital",
+"lat": 48.09761,
+"lon": 9.22692
+},
+{
+"name": "Clinique de Genolier",
+"art": "spital",
+"lat": 46.44564,
+"lon": 6.21851
+},
+{
+"name": "Centre hospitalier de Vesoul",
+"art": "spital",
+"lat": 47.63721,
+"lon": 6.13746
+},
+{
+"name": "Centre hospitalier universitaire vaudois",
+"art": "spital",
+"lat": 46.52456,
+"lon": 6.64096
+},
+{
+"name": "Universitätsspital Zürich",
+"art": "spital",
+"lat": 47.37697,
+"lon": 8.55111
+},
+{
+"name": "Spital Grabs",
+"art": "spital",
+"lat": 47.17421,
+"lon": 9.4488
+},
+{
+"name": "Liechtensteinisches Landesspital",
+"art": "spital",
+"lat": 47.13478,
+"lon": 9.52281
+},
+{
+"name": "Hôpital du Pays d'Enhaut",
+"art": "spital",
+"lat": 46.47806,
+"lon": 7.14027
+},
+{
+"name": "Helios Klinik Titisee-Neustadt",
+"art": "spital",
+"lat": 47.92634,
+"lon": 8.18773
+},
+{
+"name": "AMEOS Spital Einsiedeln",
+"art": "spital",
+"lat": 47.13095,
+"lon": 8.74037
+},
+{
+"name": "Klinikum Friedrichshafen",
+"art": "spital",
+"lat": 47.67284,
+"lon": 9.42857
+},
+{
+"name": "Hôpital de Nyon",
+"art": "spital",
+"lat": 46.38362,
+"lon": 6.22719
+},
+{
+"name": "Landeskrankenhaus Bregenz",
+"art": "spital",
+"lat": 47.49664,
+"lon": 9.74509
+},
+{
+"name": "Centro Dialisi Piario",
+"art": "spital",
+"lat": 45.88981,
+"lon": 9.91986
+},
+{
+"name": "Universitätsherzzentrum Bad Krozingen",
+"art": "spital",
+"lat": 47.90783,
+"lon": 7.69996
+},
+{
+"name": "Hôpital Riviera-Chablais, Site de la Providence",
+"art": "spital",
+"lat": 46.46065,
+"lon": 6.85404
+},
+{
+"name": "Kliniken Oberallgäu",
+"art": "spital",
+"lat": 47.56158,
+"lon": 10.22813
+},
+{
+"name": "Spital Wil",
+"art": "spital",
+"lat": 47.46567,
+"lon": 9.05676
+},
+{
+"name": "Spital Muri",
+"art": "spital",
+"lat": 47.27822,
+"lon": 8.33078
+},
+{
+"name": "Spital Männedorf",
+"art": "spital",
+"lat": 47.25104,
+"lon": 8.69561
+},
+{
+"name": "Stadtspital Triemli",
+"art": "spital",
+"lat": 47.36599,
+"lon": 8.49919
+},
+{
+"name": "Hôpital de Sierre",
+"art": "spital",
+"lat": 46.29165,
+"lon": 7.52091
+},
+{
+"name": "Hôpital de Sion",
+"art": "spital",
+"lat": 46.23442,
+"lon": 7.38719
+},
+{
+"name": "Bezirkskrankenhaus Memmingen",
+"art": "spital",
+"lat": 47.98266,
+"lon": 10.16873
+},
+{
+"name": "Pronto Soccorso Ospedale Moriggia Pelascini",
+"art": "spital",
+"lat": 46.14063,
+"lon": 9.30168
+},
+{
+"name": "Centre hospitalier Chamonix Mont Blanc",
+"art": "spital",
+"lat": 45.91423,
+"lon": 6.86294
+},
+{
+"name": "REHAB Basel",
+"art": "spital",
+"lat": 47.57346,
+"lon": 7.55948
+},
+{
+"name": "Ospedale Civile di Sondrio",
+"art": "spital",
+"lat": 46.17159,
+"lon": 9.87985
+},
+{
+"name": "St. Elisabethen-Klinikum",
+"art": "spital",
+"lat": 47.78798,
+"lon": 9.62104
+},
+{
+"name": "Spital Burgdorf",
+"art": "spital",
+"lat": 47.04774,
+"lon": 7.62006
+},
+{
+"name": "Kliniken Sonthofen",
+"art": "spital",
+"lat": 47.5082,
+"lon": 10.2774
+},
+{
+"name": "Soccorso degli Alpini",
+"art": "spital",
+"lat": 45.91789,
+"lon": 9.32395
+},
+{
+"name": "ASST Lariana",
+"art": "spital",
+"lat": 46.01888,
+"lon": 9.22814
+},
+{
+"name": "Inselspital",
+"art": "spital",
+"lat": 46.9483,
+"lon": 7.42448
+},
+{
+"name": "Ospedale Alessandro Manzoni",
+"art": "spital",
+"lat": 45.85296,
+"lon": 9.41475
+},
+{
+"name": "Spital Thusis",
+"art": "spital",
+"lat": 46.69699,
+"lon": 9.43649
+},
+{
+"name": "Centre hospitalier Annecy Genevois",
+"art": "spital",
+"lat": 46.14757,
+"lon": 6.07893
+},
+{
+"name": "Kantonsspital Uri",
+"art": "spital",
+"lat": 46.88185,
+"lon": 8.63724
+},
+{
+"name": "Lindenhofspital",
+"art": "spital",
+"lat": 46.95805,
+"lon": 7.42906
+},
+{
+"name": "Kliniken Schmieder Gailingen",
+"art": "spital",
+"lat": 47.70177,
+"lon": 8.75444
+},
+{
+"name": "Klinik Oberstdorf",
+"art": "spital",
+"lat": 47.41029,
+"lon": 10.28177
+},
+{
+"name": "Hôpital Pasteur",
+"art": "spital",
+"lat": 48.07383,
+"lon": 7.33811
+},
+{
+"name": "Oberschwabenklinik Wangen",
+"art": "spital",
+"lat": 47.69569,
+"lon": 9.84635
+},
+{
+"name": "Ospedale Sant'Anna di Como",
+"art": "spital",
+"lat": 45.79248,
+"lon": 9.0461
+},
+{
+"name": "Schwarzwald-Baar-Kliniken Donaueschingen",
+"art": "spital",
+"lat": 47.9561,
+"lon": 8.48052
+},
+{
+"name": "Centre Hospitalier Émile Muller",
+"art": "spital",
+"lat": 47.72533,
+"lon": 7.34499
+},
+{
+"name": "Hôpital de Saint-Loup",
+"art": "spital",
+"lat": 46.66692,
+"lon": 6.50285
+},
+{
+"name": "Centre hospitalier Alpes Léman",
+"art": "spital",
+"lat": 46.14098,
+"lon": 6.32028
+},
+{
+"name": "Universitätsspital Basel",
+"art": "spital",
+"lat": 47.56099,
+"lon": 7.5844
+},
+{
+"name": "Stadtspital Waid",
+"art": "spital",
+"lat": 47.39809,
+"lon": 8.52142
+},
+{
+"name": "Hirslanden Herzzentrum",
+"art": "spital",
+"lat": 47.35141,
+"lon": 8.57598
+},
+{
+"name": "Hôpitaux du Léman",
+"art": "spital",
+"lat": 46.35844,
+"lon": 6.47977
+},
+{
+"name": "Frauenklinik Fontana",
+"art": "spital",
+"lat": 46.86077,
+"lon": 9.54172
+},
+{
+"name": "Centre hospitalier Alpes Léman",
+"art": "spital",
+"lat": 46.14189,
+"lon": 6.31865
+},
+{
+"name": "Kantonsspital Glarus",
+"art": "spital",
+"lat": 47.04574,
+"lon": 9.06543
+},
+{
+"name": "GNZ Wattwil",
+"art": "spital",
+"lat": 47.29784,
+"lon": 9.08393
+},
+{
+"name": "Istituto Auxologico Piancavallo",
+"art": "spital",
+"lat": 46.00961,
+"lon": 8.62884
+},
+{
+"name": "Kantonsspital Graubünden",
+"art": "spital",
+"lat": 46.86304,
+"lon": 9.54014
+},
+{
+"name": "Regionalspital Interlaken",
+"art": "spital",
+"lat": 46.68085,
+"lon": 7.84418
+},
+{
+"name": "Herz-Neuro-Zentrum Bodensee",
+"art": "spital",
+"lat": 47.63031,
+"lon": 9.23817
+},
+{
+"name": "Kantonsspital Obwalden",
+"art": "spital",
+"lat": 46.89016,
+"lon": 8.24636
+},
+{
+"name": "Landeskrankenhaus Feldkirch",
+"art": "spital",
+"lat": 47.23131,
+"lon": 9.57838
+},
+{
+"name": "Spital Zweisimmen",
+"art": "spital",
+"lat": 46.55826,
+"lon": 7.3736
+},
+{
+"name": "Kreuzspital Chur",
+"art": "spital",
+"lat": 46.86039,
+"lon": 9.536
+},
+{
+"name": "Reha Heiligenschwendi",
+"art": "spital",
+"lat": 46.74967,
+"lon": 7.69531
+},
+{
+"name": "Hôpital du Jura - Delémont",
+"art": "spital",
+"lat": 47.36895,
+"lon": 7.34015
+},
+{
+"name": "Maison de la Santé de la Gravenne",
+"art": "spital",
+"lat": 46.07837,
+"lon": 7.14578
+},
+{
+"name": "See-Spital Horgen",
+"art": "spital",
+"lat": 47.26295,
+"lon": 8.59027
+},
+{
+"name": "Landeskrankenhaus Bludenz",
+"art": "spital",
+"lat": 47.15948,
+"lon": 9.82126
+},
+{
+"name": "Schweizer Paraplegiker-Zentrum (SPZ)",
+"art": "spital",
+"lat": 47.14195,
+"lon": 8.1303
+},
+{
+"name": "Spital Laufenburg",
+"art": "spital",
+"lat": 47.56203,
+"lon": 8.06317
+},
+{
+"name": "AndreasKlinik Cham Zug",
+"art": "spital",
+"lat": 47.1821,
+"lon": 8.45428
+},
+{
+"name": "Hôpital intercantonal de la Broye",
+"art": "spital",
+"lat": 46.8185,
+"lon": 6.9468
+},
+{
+"name": "Spital Oberengadin / Ospidel Engiadin'Ota",
+"art": "spital",
+"lat": 46.54003,
+"lon": 9.87835
+},
+{
+"name": "Kantonsspital Graubünden, Standort Walenstadt",
+"art": "spital",
+"lat": 47.12088,
+"lon": 9.31006
+},
+{
+"name": "Hôpital Nord Franche-Comté",
+"art": "spital",
+"lat": 47.576,
+"lon": 6.87309
+},
+{
+"name": "Hôpital de Morges",
+"art": "spital",
+"lat": 46.52181,
+"lon": 6.49948
+},
+{
+"name": "Kantonsspital Baden",
+"art": "spital",
+"lat": 47.45569,
+"lon": 8.27853
+},
+{
+"name": "Centre hospitalier de Pontarlier",
+"art": "spital",
+"lat": 46.90065,
+"lon": 6.35966
+},
+{
+"name": "Krankenhaus Dornbirn",
+"art": "spital",
+"lat": 47.40632,
+"lon": 9.74006
+},
+{
+"name": "Kantonsspital Aarau",
+"art": "spital",
+"lat": 47.38827,
+"lon": 8.0589
+},
+{
+"name": "Centre de Réadaptation Cardiologique et Pneumologique de Franche-Comté",
+"art": "spital",
+"lat": 46.88196,
+"lon": 5.9074
+},
+{
+"name": "Spital Herisau",
+"art": "spital",
+"lat": 47.38765,
+"lon": 9.28314
+},
+{
+"name": "Zuger Kantonsspital",
+"art": "spital",
+"lat": 47.19404,
+"lon": 8.51825
+},
+{
+"name": "Spital Uster",
+"art": "spital",
+"lat": 47.35352,
+"lon": 8.72423
+},
+{
+"name": "Centre hospitalier Bienne / Spitalzentrum Biel",
+"art": "spital",
+"lat": 47.14597,
+"lon": 7.24486
+},
+{
+"name": "Spital Nidwalden",
+"art": "spital",
+"lat": 46.96027,
+"lon": 8.35718
+},
+{
+"name": "Helios Rosmann Klinik Breisach",
+"art": "spital",
+"lat": 48.03105,
+"lon": 7.58709
+},
+{
+"name": "Kreisspital Surses",
+"art": "spital",
+"lat": 46.59502,
+"lon": 9.60022
+},
+{
+"name": "HRC Hôpital Riviera-Chablais",
+"art": "spital",
+"lat": 46.38034,
+"lon": 6.92134
+},
+{
+"name": "Asklepios Klinik Lindau",
+"art": "spital",
+"lat": 47.56679,
+"lon": 9.68285
+},
+{
+"name": "CLINICA DI RIABILITAZIONE EOC - FAIDO",
+"art": "spital",
+"lat": 46.47771,
+"lon": 8.805
+},
+{
+"name": "Spital Schiers",
+"art": "spital",
+"lat": 46.97087,
+"lon": 9.68589
+},
+{
+"name": "Studio dentistico Mesenzana",
+"art": "spital",
+"lat": 45.95719,
+"lon": 8.7632
+},
+{
+"name": "Hôpital de la Vallée de Joux",
+"art": "spital",
+"lat": 46.60066,
+"lon": 6.22074
+},
+{
+"name": "Spital Schwyz",
+"art": "spital",
+"lat": 47.01541,
+"lon": 8.65959
+},
+{
+"name": "Luzerner Kantonsspital",
+"art": "spital",
+"lat": 47.05913,
+"lon": 8.29707
+},
+{
+"name": "Luzerner Kantonsspital Wolhusen",
+"art": "spital",
+"lat": 47.06599,
+"lon": 8.07476
+},
+{
+"name": "Urgences / Notfall",
+"art": "spital",
+"lat": 46.80196,
+"lon": 7.13848
+},
+{
+"name": "HFR Spital Tafers",
+"art": "spital",
+"lat": 46.81012,
+"lon": 7.21227
+},
+{
+"name": "Kantonsspital Frauenfeld",
+"art": "spital",
+"lat": 47.54957,
+"lon": 8.91063
+},
+{
+"name": "Clinique Genevoise",
+"art": "spital",
+"lat": 46.31737,
+"lon": 7.49806
+},
+{
+"name": "SRO Spital Oberaargau Langenthal",
+"art": "spital",
+"lat": 47.21676,
+"lon": 7.79351
+},
+{
+"name": "Klinikum Hochrhein",
+"art": "spital",
+"lat": 47.62231,
+"lon": 8.2095
+},
+{
+"name": "Medizinisches Ambulatorium",
+"art": "spital",
+"lat": 47.4421,
+"lon": 9.53178
+},
+{
+"name": "Spital regiunal Surselva",
+"art": "spital",
+"lat": 46.77689,
+"lon": 9.20489
+},
+{
+"name": "Ospedale Regionale di Bellinzona e Valli",
+"art": "spital",
+"lat": 46.18465,
+"lon": 9.0259
+},
+{
+"name": "Kantonsspital Winterthur",
+"art": "spital",
+"lat": 47.50751,
+"lon": 8.72781
+},
+{
+"name": "Kantonsspital Schaffhausen",
+"art": "spital",
+"lat": 47.71183,
+"lon": 8.63543
+},
+{
+"name": "Hôpital d'Yverdon-les-Bains",
+"art": "spital",
+"lat": 46.77152,
+"lon": 6.64722
+},
+{
+"name": "Bürgerspital Solothurn",
+"art": "spital",
+"lat": 47.19796,
+"lon": 7.54107
+},
+{
+"name": "Spital Limmattal",
+"art": "spital",
+"lat": 47.39358,
+"lon": 8.43174
+},
+{
+"name": "Spital Langnau",
+"art": "spital",
+"lat": 46.94346,
+"lon": 7.78714
+},
+{
+"name": "Ospedale Civico",
+"art": "spital",
+"lat": 46.01771,
+"lon": 8.95329
+},
+{
+"name": "Spital Davos",
+"art": "spital",
+"lat": 46.78764,
+"lon": 9.81416
+},
+{
+"name": "Klinik Stephanshorn",
+"art": "spital",
+"lat": 47.4469,
+"lon": 9.41227
+},
+{
+"name": "Hôpitaux universitaires de Genève",
+"art": "spital",
+"lat": 46.19296,
+"lon": 6.14846
+},
+{
+"name": "Kantonsspital Graubünden",
+"art": "spital",
+"lat": 46.8642,
+"lon": 9.53894
+},
+{
+"name": "CLINICA DI RIABILITAZIONE EOC - NOVAGGIO",
+"art": "spital",
+"lat": 46.00931,
+"lon": 8.8514
+},
+{
+"name": "Spital Linth",
+"art": "spital",
+"lat": 47.22363,
+"lon": 8.99495
+},
+{
+"name": "Spital Visp",
+"art": "spital",
+"lat": 46.28774,
+"lon": 7.88387
+},
+{
+"name": "St. Vinzenz Klinik",
+"art": "spital",
+"lat": 47.58377,
+"lon": 10.55723
+},
+{
+"name": "Kreisklinik Tuttlingen",
+"art": "spital",
+"lat": 47.98515,
+"lon": 8.83142
+},
+{
+"name": "Hegau-Bodensee-Klinikum Singen",
+"art": "spital",
+"lat": 47.75955,
+"lon": 8.82108
+},
+{
+"name": "Kliniken Schmieder Allensbach",
+"art": "spital",
+"lat": 47.7146,
+"lon": 9.08469
+},
+{
+"name": "Helios Spital Überlingen",
+"art": "spital",
+"lat": 47.77398,
+"lon": 9.15062
+},
+{
+"name": "Zentrale Notaufnahme des Klinikum Konstanz",
+"art": "spital",
+"lat": 47.67201,
+"lon": 9.1887
+},
+{
+"name": "Ostschweizer Kinderspital",
+"art": "spital",
+"lat": 47.43078,
+"lon": 9.38688
+},
+{
+"name": "Universitätsklinikum Freiburg",
+"art": "spital",
+"lat": 48.00679,
+"lon": 7.84026
+},
+{
+"name": "Hôpital Riaz",
+"art": "spital",
+"lat": 46.64214,
+"lon": 7.05968
+},
+{
+"name": "Luzerner Kantonsspital Sursee",
+"art": "spital",
+"lat": 47.16841,
+"lon": 8.11758
+},
+{
+"name": "Hirslanden Klinik Aarau",
+"art": "spital",
+"lat": 47.39066,
+"lon": 8.04208
+},
+{
+"name": "Kantonsspital Olten",
+"art": "spital",
+"lat": 47.35651,
+"lon": 7.90497
+},
+{
+"name": "Kantonsspital Liestal",
+"art": "spital",
+"lat": 47.48839,
+"lon": 7.73175
+},
+{
+"name": "Krankenhaus St. Vinzenz Zams",
+"art": "spital",
+"lat": 47.1613,
+"lon": 10.59389
+},
+{
+"name": "Ospedale di Vallecamonica",
+"art": "spital",
+"lat": 45.92742,
+"lon": 10.24888
+},
+{
+"name": "Center da sandà Val Müstair",
+"art": "spital",
+"lat": 46.60641,
+"lon": 10.43229
+},
+{
+"name": "Antenne de périnatalité",
+"art": "spital",
+"lat": 45.93555,
+"lon": 6.64189
+},
+{
+"name": "Ospidal d'Engiadina Bassa",
+"art": "spital",
+"lat": 46.80009,
+"lon": 10.30465
+},
+{
+"name": "Klinik Gut",
+"art": "spital",
+"lat": 46.48355,
+"lon": 9.83516
+},
+{
+"name": "Schwarzwald-Baar Klinikum",
+"art": "spital",
+"lat": 48.0663,
+"lon": 8.50103
+},
+{
+"name": "Kreiskrankenhaus Lörrach",
+"art": "spital",
+"lat": 47.61467,
+"lon": 7.65879
+},
+{
+"name": "HELIOS Klinik Müllheim",
+"art": "spital",
+"lat": 47.81088,
+"lon": 7.6346
+},
+{
+"name": "Universitäts-Kinderspital Zürich",
+"art": "spital",
+"lat": 47.35177,
+"lon": 8.5714
+},
+{
+"name": "Kantonsspital Baden",
+"art": "spital",
+"lat": 47.45524,
+"lon": 8.2763
+},
+{
+"name": "Spital Frutigen",
+"art": "spital",
+"lat": 46.58426,
+"lon": 7.6423
+},
+{
+"name": "Hôpital du Jura",
+"art": "spital",
+"lat": 47.4191,
+"lon": 7.05692
+},
+{
+"name": "Reha-Klinikum",
+"art": "spital",
+"lat": 47.56023,
+"lon": 7.93918
+},
+{
+"name": "Geriatrische Klinik St. Gallen",
+"art": "spital",
+"lat": 47.42952,
+"lon": 9.38712
+},
+{
+"name": "Centre Medico Psychologique Infanto-juvénile",
+"art": "spital",
+"lat": 46.35979,
+"lon": 6.48097
+},
+{
+"name": "Ospedale Regionale La Carità",
+"art": "spital",
+"lat": 46.16862,
+"lon": 8.79038
+},
+{
+"name": "Rega-Basis Erstfeld",
+"art": "rega",
+"lat": 46.8342,
+"lon": 8.63862
+},
+{
+"name": "Eliporto REGA",
+"art": "rega",
+"lat": 46.14944,
+"lon": 8.71501
+},
+{
+"name": "Helipad REGA",
+"art": "rega",
+"lat": 47.45814,
+"lon": 8.57186
+},
+{
+"name": "REGA",
+"art": "rega",
+"lat": 47.40556,
+"lon": 9.29033
+},
+{
+"name": "Rega-Basis",
+"art": "rega",
+"lat": 46.53044,
+"lon": 9.87824
+},
+{
+"name": "Flaine-Ete Heliport",
+"art": "basis",
+"lat": 46.00558,
+"lon": 6.69862
+},
+{
+"name": "Flaine-Hiver Heliport",
+"art": "basis",
+"lat": 46.00389,
+"lon": 6.69028
+},
+{
+"name": "Heliport Balzers",
+"art": "basis",
+"lat": 47.06805,
+"lon": 9.48095
+},
+{
+"name": "Base Elisoccorso 118 Como",
+"art": "basis",
+"lat": 45.77206,
+"lon": 9.04333
+},
+{
+"name": "Heliport Raron",
+"art": "basis",
+"lat": 46.30162,
+"lon": 7.83287
+},
+{
+"name": "Eliossola",
+"art": "basis",
+"lat": 46.12221,
+"lon": 8.29874
+},
+{
+"name": "Lodrino Heliport",
+"art": "basis",
+"lat": 46.29407,
+"lon": 8.99398
+},
+{
+"name": "Eliporto \"Rotor Italia\"",
+"art": "basis",
+"lat": 46.13485,
+"lon": 8.31082
+},
+{
+"name": "Gsteigwiler Heliport",
+"art": "basis",
+"lat": 46.64791,
+"lon": 7.87859
+},
+{
+"name": "Schindellegi Heliport",
+"art": "basis",
+"lat": 47.16996,
+"lon": 8.7148
+},
+{
+"name": "Christophorus 8",
+"art": "basis",
+"lat": 47.20899,
+"lon": 9.65982
+},
+{
+"name": "Hélistation des Bois",
+"art": "basis",
+"lat": 45.93901,
+"lon": 6.89595
+},
+{
+"name": "Heliport Gampel",
+"art": "basis",
+"lat": 46.31012,
+"lon": 7.72479
+},
+{
+"name": "Feldkirch - SchenkAir Heliport",
+"art": "basis",
+"lat": 47.27535,
+"lon": 9.59136
+},
+{
+"name": "Elifly International",
+"art": "basis",
+"lat": 45.90587,
+"lon": 10.22453
+},
+{
+"name": "Elimast Temù - Voli turistici e Lavori Aerei in Elicottero",
+"art": "basis",
+"lat": 46.25105,
+"lon": 10.48757
+},
+{
+"name": "Leysin Heliport",
+"art": "basis",
+"lat": 46.34144,
+"lon": 7.02416
+},
+{
+"name": "San Vittore Heliport",
+"art": "basis",
+"lat": 46.2322,
+"lon": 9.08951
+},
+{
+"name": "Heliport Lauterbrunnen",
+"art": "basis",
+"lat": 46.58546,
+"lon": 7.91347
+},
+{
+"name": "Heliport Collombey",
+"art": "basis",
+"lat": 46.26847,
+"lon": 6.95943
+},
+{
+"name": "Pfaffnau Heliport",
+"art": "basis",
+"lat": 47.23514,
+"lon": 7.91001
+},
+{
+"name": "Holziken Heliport",
+"art": "basis",
+"lat": 47.31402,
+"lon": 8.02627
+},
+{
+"name": "Heliport Walgau-Kaserne (MIL)",
+"art": "basis",
+"lat": 47.19595,
+"lon": 9.71102
+},
+{
+"name": "St Moritz-Bad Heliport",
+"art": "basis",
+"lat": 46.47886,
+"lon": 9.82423
+},
+{
+"name": "Croix De Lognan Heliport",
+"art": "basis",
+"lat": 45.96774,
+"lon": 6.94023
+},
+{
+"name": "Hôtel Royal Heliport",
+"art": "basis",
+"lat": 46.39661,
+"lon": 6.59551
+},
+{
+"name": "Servizi aerei con elicottero - base di Piedimulera",
+"art": "basis",
+"lat": 46.0224,
+"lon": 8.27274
+},
+{
+"name": "HeliVog",
+"art": "basis",
+"lat": 46.02372,
+"lon": 8.276
+},
+{
+"name": "Bundesbasis Helipad",
+"art": "basis",
+"lat": 46.91043,
+"lon": 7.5036
+},
+{
+"name": "Eliporto Generale di divisione Tranquillo Carissimo",
+"art": "basis",
+"lat": 45.99022,
+"lon": 9.33629
+},
+{
+"name": "Bormio Heliport",
+"art": "basis",
+"lat": 46.45435,
+"lon": 10.36533
+},
+{
+"name": "",
+"art": "landeplatz",
+"lat": 47.98635,
+"lon": 10.23668
+},
+{
+"name": "",
+"art": "landeplatz",
+"lat": 45.87111,
+"lon": 7.87275
+},
+{
+"name": "",
+"art": "landeplatz",
+"lat": 46.32678,
+"lon": 8.59441
+},
+{
+"name": "",
+"art": "landeplatz",
+"lat": 47.14155,
+"lon": 10.31649
+},
+{
+"name": "Refuge du Requin",
+"art": "landeplatz",
+"lat": 45.8848,
+"lon": 6.93003
+},
+{
+"name": "",
+"art": "landeplatz",
+"lat": 45.79933,
+"lon": 6.92272
+},
+{
+"name": "",
+"art": "landeplatz",
+"lat": 45.84927,
+"lon": 9.80276
+},
+{
+"name": "",
+"art": "landeplatz",
+"lat": 46.37155,
+"lon": 8.55414
+},
+{
+"name": "",
+"art": "landeplatz",
+"lat": 46.37828,
+"lon": 8.54476
+},
+{
+"name": "",
+"art": "landeplatz",
+"lat": 47.7368,
+"lon": 10.32613
+},
+{
+"name": "",
+"art": "landeplatz",
+"lat": 47.51923,
+"lon": 10.2909
+},
+{
+"name": "",
+"art": "landeplatz",
+"lat": 46.00474,
+"lon": 8.4798
+},
+{
+"name": "",
+"art": "landeplatz",
+"lat": 47.13379,
+"lon": 10.09393
+},
+{
+"name": "",
+"art": "landeplatz",
+"lat": 47.45209,
+"lon": 7.01148
+},
+{
+"name": "",
+"art": "landeplatz",
+"lat": 46.08844,
+"lon": 7.80675
+},
+{
+"name": "Chamonix-Mont-Blanc Hélicopter",
+"art": "landeplatz",
+"lat": 45.97859,
+"lon": 6.93716
+},
+{
+"name": "",
+"art": "landeplatz",
+"lat": 45.77779,
+"lon": 7.79577
+},
+{
+"name": "",
+"art": "landeplatz",
+"lat": 45.92676,
+"lon": 7.62454
+},
+{
+"name": "",
+"art": "landeplatz",
+"lat": 45.98617,
+"lon": 9.45667
+},
+{
+"name": "",
+"art": "landeplatz",
+"lat": 45.76921,
+"lon": 9.59837
+},
+{
+"name": "",
+"art": "landeplatz",
+"lat": 47.85409,
+"lon": 7.94745
+},
+{
+"name": "",
+"art": "landeplatz",
+"lat": 46.06887,
+"lon": 8.64677
+},
+{
+"name": "",
+"art": "landeplatz",
+"lat": 45.8294,
+"lon": 9.21042
+},
+{
+"name": "Kreas",
+"art": "landeplatz",
+"lat": 45.87454,
+"lon": 7.9361
+},
+{
+"name": "",
+"art": "landeplatz",
+"lat": 45.86687,
+"lon": 8.56611
+},
+{
+"name": "Uschione",
+"art": "landeplatz",
+"lat": 46.31557,
+"lon": 9.41643
+},
+{
+"name": "",
+"art": "landeplatz",
+"lat": 45.85066,
+"lon": 9.46108
+},
+{
+"name": "",
+"art": "landeplatz",
+"lat": 46.57776,
+"lon": 9.12217
+},
+{
+"name": "",
+"art": "landeplatz",
+"lat": 45.94214,
+"lon": 10.07702
+},
+{
+"name": "",
+"art": "landeplatz",
+"lat": 45.93031,
+"lon": 10.05838
+},
+{
+"name": "",
+"art": "landeplatz",
+"lat": 45.94853,
+"lon": 10.03774
+},
+{
+"name": "",
+"art": "landeplatz",
+"lat": 46.05331,
+"lon": 8.26399
+},
+{
+"name": "",
+"art": "landeplatz",
+"lat": 45.98676,
+"lon": 7.04389
+},
+{
+"name": "",
+"art": "landeplatz",
+"lat": 46.22,
+"lon": 8.74542
+},
+{
+"name": "Maggia sud",
+"art": "landeplatz",
+"lat": 46.24159,
+"lon": 8.71342
+},
+{
+"name": "Maggia nord",
+"art": "landeplatz",
+"lat": 46.2518,
+"lon": 8.69998
+},
+{
+"name": "",
+"art": "landeplatz",
+"lat": 46.50953,
+"lon": 6.32028
+},
+{
+"name": "Wold",
+"art": "landeplatz",
+"lat": 45.86441,
+"lon": 7.9367
+},
+{
+"name": "Piazzö́öl da Solìin",
+"art": "landeplatz",
+"lat": 46.06056,
+"lon": 9.42518
+},
+{
+"name": "",
+"art": "landeplatz",
+"lat": 46.06453,
+"lon": 9.44644
+},
+{
+"name": "",
+"art": "landeplatz",
+"lat": 46.05501,
+"lon": 9.48906
+},
+{
+"name": "",
+"art": "landeplatz",
+"lat": 46.05586,
+"lon": 9.47959
+},
+{
+"name": "",
+"art": "landeplatz",
+"lat": 46.05467,
+"lon": 9.46668
+},
+{
+"name": "Piazze d'Belàan",
+"art": "landeplatz",
+"lat": 46.0415,
+"lon": 9.46404
+},
+{
+"name": "",
+"art": "landeplatz",
+"lat": 46.04404,
+"lon": 9.46105
+},
+{
+"name": "",
+"art": "landeplatz",
+"lat": 46.03506,
+"lon": 9.46326
+},
+{
+"name": "",
+"art": "landeplatz",
+"lat": 46.05977,
+"lon": 7.35362
+},
+{
+"name": "",
+"art": "landeplatz",
+"lat": 46.06206,
+"lon": 7.35682
+},
+{
+"name": "",
+"art": "landeplatz",
+"lat": 46.25409,
+"lon": 6.84277
+},
+{
+"name": "",
+"art": "landeplatz",
+"lat": 46.38411,
+"lon": 9.01592
+},
+{
+"name": "",
+"art": "landeplatz",
+"lat": 45.95363,
+"lon": 9.38828
+},
+{
+"name": "",
+"art": "landeplatz",
+"lat": 46.20204,
+"lon": 9.98379
+},
+{
+"name": "Cresmino",
+"art": "landeplatz",
+"lat": 46.18271,
+"lon": 8.70885
+},
+{
+"name": "",
+"art": "landeplatz",
+"lat": 46.02231,
+"lon": 9.56306
+},
+{
+"name": "",
+"art": "landeplatz",
+"lat": 45.81348,
+"lon": 9.53165
+},
+{
+"name": "",
+"art": "landeplatz",
+"lat": 46.08761,
+"lon": 10.22392
+},
+{
+"name": "",
+"art": "landeplatz",
+"lat": 46.05797,
+"lon": 8.30798
+},
+{
+"name": "",
+"art": "landeplatz",
+"lat": 46.26273,
+"lon": 8.84745
+},
+{
+"name": "",
+"art": "landeplatz",
+"lat": 45.75991,
+"lon": 8.30802
+},
+{
+"name": "",
+"art": "landeplatz",
+"lat": 46.19644,
+"lon": 10.4133
+},
+{
+"name": "",
+"art": "landeplatz",
+"lat": 46.16187,
+"lon": 8.88206
+},
+{
+"name": "",
+"art": "landeplatz",
+"lat": 46.4145,
+"lon": 8.84655
+},
+{
+"name": "",
+"art": "landeplatz",
+"lat": 47.63841,
+"lon": 6.19645
+},
+{
+"name": "Cróoš dól Barbe Tonìin",
+"art": "landeplatz",
+"lat": 46.04208,
+"lon": 9.4442
+},
+{
+"name": "Riveo",
+"art": "landeplatz",
+"lat": 46.29532,
+"lon": 8.62866
+},
+{
+"name": "Cevio",
+"art": "landeplatz",
+"lat": 46.30928,
+"lon": 8.60102
+},
+{
+"name": "Lodano",
+"art": "landeplatz",
+"lat": 46.26149,
+"lon": 8.68294
+},
+{
+"name": "Linescio",
+"art": "landeplatz",
+"lat": 46.31139,
+"lon": 8.58849
+},
+{
+"name": "Coglio",
+"art": "landeplatz",
+"lat": 46.26673,
+"lon": 8.68462
+},
+{
+"name": "Giumaglio",
+"art": "landeplatz",
+"lat": 46.27436,
+"lon": 8.67695
+},
+{
+"name": "Someo",
+"art": "landeplatz",
+"lat": 46.28259,
+"lon": 8.66224
+},
+{
+"name": "",
+"art": "landeplatz",
+"lat": 45.91008,
+"lon": 8.22164
+},
+{
+"name": "Eliporto Val Resa",
+"art": "landeplatz",
+"lat": 46.19556,
+"lon": 8.81623
+},
+{
+"name": "",
+"art": "landeplatz",
+"lat": 46.25359,
+"lon": 10.56939
+},
+{
+"name": "",
+"art": "landeplatz",
+"lat": 46.30698,
+"lon": 9.43664
+},
+{
+"name": "",
+"art": "landeplatz",
+"lat": 46.02443,
+"lon": 9.52263
+},
+{
+"name": "Moghegno",
+"art": "landeplatz",
+"lat": 46.24592,
+"lon": 8.69686
+},
+{
+"name": "Aurigeno",
+"art": "landeplatz",
+"lat": 46.22992,
+"lon": 8.72036
+},
+{
+"name": "Gebirgslandeplatz HEL Madrisahorn",
+"art": "landeplatz",
+"lat": 46.9319,
+"lon": 9.86572
+},
+{
+"name": "Gebirgslandeplatz HEL Alp Trida",
+"art": "landeplatz",
+"lat": 46.97876,
+"lon": 10.37136
+},
+{
+"name": "",
+"art": "landeplatz",
+"lat": 46.02275,
+"lon": 7.00526
+},
+{
+"name": "",
+"art": "landeplatz",
+"lat": 46.27453,
+"lon": 9.02792
+},
+{
+"name": "",
+"art": "landeplatz",
+"lat": 46.14454,
+"lon": 7.85003
+},
+{
+"name": "",
+"art": "landeplatz",
+"lat": 46.21585,
+"lon": 8.66414
+},
+{
+"name": "Limmerenfirn",
+"art": "landeplatz",
+"lat": 46.81062,
+"lon": 8.96774
+},
+{
+"name": "Glärnischfirn",
+"art": "landeplatz",
+"lat": 47.00407,
+"lon": 8.99169
+},
+{
+"name": "Vorabgletscher",
+"art": "landeplatz",
+"lat": 46.87845,
+"lon": 9.15201
+},
+{
+"name": "Crap Sogn Gion",
+"art": "landeplatz",
+"lat": 46.83595,
+"lon": 9.21517
+},
+{
+"name": "Michob",
+"art": "landeplatz",
+"lat": 45.84139,
+"lon": 7.94435
+},
+{
+"name": "Foppaccia",
+"art": "landeplatz",
+"lat": 46.18839,
+"lon": 9.47186
+},
+{
+"name": "",
+"art": "landeplatz",
+"lat": 46.2573,
+"lon": 8.78749
+},
+{
+"name": "",
+"art": "landeplatz",
+"lat": 47.41115,
+"lon": 8.38723
+},
+{
+"name": "Hörnlihütte",
+"art": "landeplatz",
+"lat": 45.98225,
+"lon": 7.67716
+},
+{
+"name": "",
+"art": "landeplatz",
+"lat": 45.76,
+"lon": 10.20127
+},
+{
+"name": "",
+"art": "landeplatz",
+"lat": 46.41758,
+"lon": 9.82064
+},
+{
+"name": "",
+"art": "landeplatz",
+"lat": 47.24627,
+"lon": 8.18979
+},
+{
+"name": "",
+"art": "landeplatz",
+"lat": 46.93513,
+"lon": 8.69306
+},
+{
+"name": "",
+"art": "landeplatz",
+"lat": 46.04072,
+"lon": 9.46706
+},
+{
+"name": "",
+"art": "landeplatz",
+"lat": 45.86953,
+"lon": 10.5476
+},
+{
+"name": "",
+"art": "landeplatz",
+"lat": 45.8922,
+"lon": 9.76844
+},
+{
+"name": "",
+"art": "landeplatz",
+"lat": 46.40762,
+"lon": 9.02011
+},
+{
+"name": "",
+"art": "landeplatz",
+"lat": 47.2816,
+"lon": 7.64403
+},
+{
+"name": "",
+"art": "landeplatz",
+"lat": 46.08472,
+"lon": 8.55483
+},
+{
+"name": "",
+"art": "landeplatz",
+"lat": 45.87698,
+"lon": 8.92469
+},
+{
+"name": "",
+"art": "landeplatz",
+"lat": 46.19463,
+"lon": 6.03166
+},
+{
+"name": "",
+"art": "landeplatz",
+"lat": 46.70759,
+"lon": 6.91369
+},
+{
+"name": "Verkehrsstützpukt Urdorf",
+"art": "landeplatz",
+"lat": 47.37295,
+"lon": 8.42075
+},
+{
+"name": "Stans",
+"art": "landeplatz",
+"lat": 46.96566,
+"lon": 8.38726
+},
+{
+"name": "",
+"art": "landeplatz",
+"lat": 46.48147,
+"lon": 6.82867
+},
+{
+"name": "",
+"art": "landeplatz",
+"lat": 46.1727,
+"lon": 7.57199
+},
+{
+"name": "",
+"art": "landeplatz",
+"lat": 46.98434,
+"lon": 9.34766
+},
+{
+"name": "",
+"art": "landeplatz",
+"lat": 45.9277,
+"lon": 6.10369
+},
+{
+"name": "",
+"art": "landeplatz",
+"lat": 45.93036,
+"lon": 6.10463
+},
+{
+"name": "",
+"art": "landeplatz",
+"lat": 45.93135,
+"lon": 6.1058
+},
+{
+"name": "",
+"art": "landeplatz",
+"lat": 46.33625,
+"lon": 8.84513
+},
+{
+"name": "",
+"art": "landeplatz",
+"lat": 46.3105,
+"lon": 6.07753
+},
+{
+"name": "FRACISCIO",
+"art": "landeplatz",
+"lat": 46.40468,
+"lon": 9.36933
+},
+{
+"name": "",
+"art": "landeplatz",
+"lat": 45.88728,
+"lon": 8.1618
+},
+{
+"name": "",
+"art": "landeplatz",
+"lat": 46.4763,
+"lon": 9.28425
+},
+{
+"name": "Livigno HEMS",
+"art": "landeplatz",
+"lat": 46.49036,
+"lon": 10.11571
+},
+{
+"name": "",
+"art": "landeplatz",
+"lat": 45.95725,
+"lon": 7.81457
+},
+{
+"name": "",
+"art": "landeplatz",
+"lat": 45.79323,
+"lon": 8.21722
+},
+{
+"name": "",
+"art": "landeplatz",
+"lat": 46.23493,
+"lon": 6.04584
+},
+{
+"name": "Lions 1",
+"art": "landeplatz",
+"lat": 47.44432,
+"lon": 8.23366
+},
+{
+"name": "",
+"art": "landeplatz",
+"lat": 47.61194,
+"lon": 9.8824
+},
+{
+"name": "",
+"art": "landeplatz",
+"lat": 46.95905,
+"lon": 6.86672
+},
+{
+"name": "Storo",
+"art": "landeplatz",
+"lat": 45.84816,
+"lon": 10.57193
+},
+{
+"name": "ELISN ARNICA",
+"art": "landeplatz",
+"lat": 46.09252,
+"lon": 10.32453
+},
+{
+"name": "",
+"art": "landeplatz",
+"lat": 47.35275,
+"lon": 6.33926
+},
+{
+"name": "",
+"art": "landeplatz",
+"lat": 46.97611,
+"lon": 7.45393
+},
+{
+"name": "",
+"art": "landeplatz",
+"lat": 46.36756,
+"lon": 8.56349
+},
+{
+"name": "",
+"art": "landeplatz",
+"lat": 47.75138,
+"lon": 8.95917
+},
+{
+"name": "",
+"art": "landeplatz",
+"lat": 47.25251,
+"lon": 5.9803
+},
+{
+"name": "",
+"art": "landeplatz",
+"lat": 47.18993,
+"lon": 8.20557
+},
+{
+"name": "4",
+"art": "landeplatz",
+"lat": 46.54638,
+"lon": 6.61841
+},
+{
+"name": "",
+"art": "landeplatz",
+"lat": 45.94503,
+"lon": 9.12917
+},
+{
+"name": "Sueglio",
+"art": "landeplatz",
+"lat": 46.08343,
+"lon": 9.33213
+},
+{
+"name": "",
+"art": "landeplatz",
+"lat": 46.13899,
+"lon": 6.12533
+},
+{
+"name": "Héliport C.H Remiremont",
+"art": "landeplatz",
+"lat": 48.00994,
+"lon": 6.58608
+},
+{
+"name": "",
+"art": "landeplatz",
+"lat": 45.79833,
+"lon": 9.4941
+},
+{
+"name": "",
+"art": "landeplatz",
+"lat": 45.95416,
+"lon": 9.74272
+},
+{
+"name": "",
+"art": "landeplatz",
+"lat": 45.81711,
+"lon": 6.95127
+},
+{
+"name": "",
+"art": "landeplatz",
+"lat": 47.81666,
+"lon": 7.62115
+},
+{
+"name": "",
+"art": "landeplatz",
+"lat": 45.76567,
+"lon": 10.11703
+},
+{
+"name": "",
+"art": "landeplatz",
+"lat": 47.12819,
+"lon": 9.09507
+},
+{
+"name": "",
+"art": "landeplatz",
+"lat": 46.97101,
+"lon": 7.2737
+},
+{
+"name": "PIANI D'ERNA",
+"art": "landeplatz",
+"lat": 45.86556,
+"lon": 9.44813
+},
+{
+"name": "",
+"art": "landeplatz",
+"lat": 45.82065,
+"lon": 9.8592
+},
+{
+"name": "",
+"art": "landeplatz",
+"lat": 46.90857,
+"lon": 6.32743
+},
+{
+"name": "",
+"art": "landeplatz",
+"lat": 45.854,
+"lon": 9.53061
+},
+{
+"name": "CNSAS Nominativo: Bione- Lecco",
+"art": "landeplatz",
+"lat": 45.83791,
+"lon": 9.40415
+},
+{
+"name": "Pista Atterragio elicotteri Soccorso Alpino - Protezione Civile Valmasino",
+"art": "landeplatz",
+"lat": 46.22216,
+"lon": 9.63627
+},
+{
+"name": "",
+"art": "landeplatz",
+"lat": 45.98661,
+"lon": 8.74815
+},
+{
+"name": "",
+"art": "landeplatz",
+"lat": 47.48697,
+"lon": 9.55075
+},
+{
+"name": "",
+"art": "landeplatz",
+"lat": 47.67454,
+"lon": 9.51029
+},
+{
+"name": "",
+"art": "landeplatz",
+"lat": 47.67556,
+"lon": 9.51228
+},
+{
+"name": "",
+"art": "landeplatz",
+"lat": 45.99224,
+"lon": 9.08879
+},
+{
+"name": "",
+"art": "landeplatz",
+"lat": 45.91946,
+"lon": 9.39644
+},
+{
+"name": "Elisuperficie Franco Garda",
+"art": "landeplatz",
+"lat": 45.81455,
+"lon": 6.95586
+},
+{
+"name": "Civenna",
+"art": "landeplatz",
+"lat": 45.93869,
+"lon": 9.27348
+},
+{
+"name": "",
+"art": "landeplatz",
+"lat": 45.75419,
+"lon": 7.63996
+},
+{
+"name": "",
+"art": "landeplatz",
+"lat": 45.98809,
+"lon": 9.09471
+},
+{
+"name": "",
+"art": "landeplatz",
+"lat": 45.79176,
+"lon": 9.75456
+},
+{
+"name": "Polizeistützpunkt Betzholz",
+"art": "landeplatz",
+"lat": 47.28999,
+"lon": 8.81922
+},
+{
+"name": "",
+"art": "landeplatz",
+"lat": 45.8147,
+"lon": 9.60859
+},
+{
+"name": "",
+"art": "landeplatz",
+"lat": 46.76176,
+"lon": 10.09272
+},
+{
+"name": "",
+"art": "landeplatz",
+"lat": 47.02986,
+"lon": 8.68913
+},
+{
+"name": "FATO 25 / 07",
+"art": "landeplatz",
+"lat": 46.22186,
+"lon": 7.34521
+},
+{
+"name": "",
+"art": "landeplatz",
+"lat": 45.81703,
+"lon": 9.91012
+},
+{
+"name": "Baraggiolo",
+"art": "landeplatz",
+"lat": 45.78787,
+"lon": 8.26978
+},
+{
+"name": "Place Moulin CVA",
+"art": "landeplatz",
+"lat": 45.89927,
+"lon": 7.49059
+},
+{
+"name": "",
+"art": "landeplatz",
+"lat": 46.09945,
+"lon": 7.21703
+},
+{
+"name": "",
+"art": "landeplatz",
+"lat": 46.09508,
+"lon": 9.60787
+},
+{
+"name": "MORTERONE",
+"art": "landeplatz",
+"lat": 45.873,
+"lon": 9.48164
+},
+{
+"name": "",
+"art": "landeplatz",
+"lat": 46.10986,
+"lon": 9.56443
+},
+{
+"name": "",
+"art": "landeplatz",
+"lat": 45.95062,
+"lon": 10.06281
+},
+{
+"name": "",
+"art": "landeplatz",
+"lat": 45.79029,
+"lon": 10.27231
+},
+{
+"name": "",
+"art": "landeplatz",
+"lat": 46.81883,
+"lon": 6.4947
+},
+{
+"name": "",
+"art": "landeplatz",
+"lat": 46.11024,
+"lon": 10.47188
+},
+{
+"name": "",
+"art": "landeplatz",
+"lat": 45.79989,
+"lon": 6.88356
+},
+{
+"name": "",
+"art": "landeplatz",
+"lat": 46.02365,
+"lon": 9.8763
+},
+{
+"name": "",
+"art": "landeplatz",
+"lat": 45.99982,
+"lon": 10.32744
+},
+{
+"name": "",
+"art": "landeplatz",
+"lat": 46.13185,
+"lon": 10.45397
+},
+{
+"name": "RIF. CURO'",
+"art": "landeplatz",
+"lat": 46.06214,
+"lon": 10.04868
+},
+{
+"name": "",
+"art": "landeplatz",
+"lat": 45.75194,
+"lon": 10.2806
+},
+{
+"name": "",
+"art": "landeplatz",
+"lat": 45.99816,
+"lon": 8.16909
+},
+{
+"name": "",
+"art": "landeplatz",
+"lat": 45.90194,
+"lon": 6.86083
+},
+{
+"name": "",
+"art": "landeplatz",
+"lat": 45.90783,
+"lon": 8.38672
+},
+{
+"name": "",
+"art": "landeplatz",
+"lat": 46.33411,
+"lon": 6.16111
+},
+{
+"name": "",
+"art": "landeplatz",
+"lat": 46.07764,
+"lon": 6.72033
+},
+{
+"name": "",
+"art": "landeplatz",
+"lat": 47.9236,
+"lon": 9.7604
+},
+{
+"name": "",
+"art": "landeplatz",
+"lat": 47.3961,
+"lon": 8.63762
+},
+{
+"name": "RIF. LAENG",
+"art": "landeplatz",
+"lat": 45.98102,
+"lon": 10.19403
+},
+{
+"name": "",
+"art": "landeplatz",
+"lat": 47.1982,
+"lon": 9.71079
+},
+{
+"name": "Sondalo",
+"art": "landeplatz",
+"lat": 46.33351,
+"lon": 10.33146
+},
+{
+"name": "",
+"art": "landeplatz",
+"lat": 46.17951,
+"lon": 10.49313
+},
+{
+"name": "",
+"art": "landeplatz",
+"lat": 46.30273,
+"lon": 10.56939
+},
+{
+"name": "",
+"art": "landeplatz",
+"lat": 46.09979,
+"lon": 9.35055
+},
+{
+"name": "Idalpe",
+"art": "landeplatz",
+"lat": 46.98042,
+"lon": 10.31591
+},
+{
+"name": "",
+"art": "landeplatz",
+"lat": 46.10218,
+"lon": 8.76142
+},
+{
+"name": "",
+"art": "landeplatz",
+"lat": 46.95535,
+"lon": 6.12717
+},
+{
+"name": "",
+"art": "landeplatz",
+"lat": 46.08383,
+"lon": 9.14958
+},
+{
+"name": "",
+"art": "landeplatz",
+"lat": 45.97062,
+"lon": 9.02732
+},
+{
+"name": "BELLAGIO",
+"art": "landeplatz",
+"lat": 45.9706,
+"lon": 9.24946
+},
+{
+"name": "Elitellina",
+"art": "landeplatz",
+"lat": 46.14947,
+"lon": 9.63429
+},
+{
+"name": "",
+"art": "landeplatz",
+"lat": 45.7602,
+"lon": 8.95534
+},
+{
+"name": "Elitellina",
+"art": "landeplatz",
+"lat": 46.27325,
+"lon": 9.37985
+},
+{
+"name": "MADESIMO",
+"art": "landeplatz",
+"lat": 46.44324,
+"lon": 9.36384
+},
+{
+"name": "Mese Valchiavenna",
+"art": "landeplatz",
+"lat": 46.31271,
+"lon": 9.38765
+},
+{
+"name": "",
+"art": "landeplatz",
+"lat": 46.15412,
+"lon": 9.79146
+},
+{
+"name": "",
+"art": "landeplatz",
+"lat": 46.04047,
+"lon": 9.29906
+},
+{
+"name": "",
+"art": "landeplatz",
+"lat": 46.52351,
+"lon": 10.59007
+},
+{
+"name": "",
+"art": "landeplatz",
+"lat": 46.84155,
+"lon": 6.9179
+},
+{
+"name": "Elisuperficie Truzzo",
+"art": "landeplatz",
+"lat": 46.35883,
+"lon": 9.31987
+},
+{
+"name": "",
+"art": "landeplatz",
+"lat": 46.13753,
+"lon": 9.40572
+},
+{
+"name": "Tremenico",
+"art": "landeplatz",
+"lat": 46.07636,
+"lon": 9.36053
+},
+{
+"name": "Eliporto di Pian del Tivano",
+"art": "landeplatz",
+"lat": 45.89682,
+"lon": 9.20801
+},
+{
+"name": "",
+"art": "landeplatz",
+"lat": 47.20487,
+"lon": 6.07565
+},
+{
+"name": "",
+"art": "landeplatz",
+"lat": 47.20517,
+"lon": 6.07843
+},
+{
+"name": "",
+"art": "landeplatz",
+"lat": 45.94926,
+"lon": 10.19801
+},
+{
+"name": "",
+"art": "landeplatz",
+"lat": 45.9266,
+"lon": 10.15927
+},
+{
+"name": "",
+"art": "landeplatz",
+"lat": 46.76515,
+"lon": 6.61691
+},
+{
+"name": "",
+"art": "landeplatz",
+"lat": 46.16641,
+"lon": 6.70939
+},
+{
+"name": "",
+"art": "landeplatz",
+"lat": 46.10098,
+"lon": 9.54881
+},
+{
+"name": "",
+"art": "landeplatz",
+"lat": 45.93514,
+"lon": 8.23801
+},
+{
+"name": "",
+"art": "landeplatz",
+"lat": 45.84708,
+"lon": 7.03407
+},
+{
+"name": "",
+"art": "landeplatz",
+"lat": 47.27695,
+"lon": 8.94367
+},
+{
+"name": "",
+"art": "landeplatz",
+"lat": 46.76165,
+"lon": 6.64736
+},
+{
+"name": "",
+"art": "landeplatz",
+"lat": 45.80998,
+"lon": 6.97875
+},
+{
+"name": "H4",
+"art": "landeplatz",
+"lat": 46.00447,
+"lon": 8.90915
+},
+{
+"name": "",
+"art": "landeplatz",
+"lat": 46.77882,
+"lon": 6.73625
+},
+{
+"name": "",
+"art": "landeplatz",
+"lat": 46.22258,
+"lon": 7.33932
+},
+{
+"name": "Monte Ceneri",
+"art": "landeplatz",
+"lat": 46.13769,
+"lon": 8.91522
+},
+{
+"name": "",
+"art": "landeplatz",
+"lat": 46.05935,
+"lon": 9.40056
+},
+{
+"name": "",
+"art": "landeplatz",
+"lat": 47.47411,
+"lon": 9.49909
+},
+{
+"name": "",
+"art": "landeplatz",
+"lat": 47.18198,
+"lon": 7.41326
+},
+{
+"name": "",
+"art": "landeplatz",
+"lat": 46.07315,
+"lon": 6.92693
+},
+{
+"name": "",
+"art": "landeplatz",
+"lat": 46.02095,
+"lon": 7.79874
+},
+{
+"name": "Helilandeplatz Interventionszentrum Lötschberg-Basistunnel",
+"art": "landeplatz",
+"lat": 46.58676,
+"lon": 7.65187
+},
+{
+"name": "",
+"art": "landeplatz",
+"lat": 45.9132,
+"lon": 9.49474
+},
+{
+"name": "",
+"art": "landeplatz",
+"lat": 46.90617,
+"lon": 7.498
+},
+{
+"name": "",
+"art": "landeplatz",
+"lat": 45.82491,
+"lon": 9.80666
+},
+{
+"name": "",
+"art": "landeplatz",
+"lat": 46.05993,
+"lon": 7.5464
+},
+{
+"name": "",
+"art": "landeplatz",
+"lat": 47.76892,
+"lon": 9.89211
+},
+{
+"name": "",
+"art": "landeplatz",
+"lat": 45.83981,
+"lon": 7.7303
+},
+{
+"name": "",
+"art": "landeplatz",
+"lat": 47.5704,
+"lon": 8.89089
+},
+{
+"name": "",
+"art": "landeplatz",
+"lat": 45.9653,
+"lon": 10.20552
+},
+{
+"name": "",
+"art": "landeplatz",
+"lat": 45.944,
+"lon": 10.20395
+},
+{
+"name": "",
+"art": "landeplatz",
+"lat": 46.03272,
+"lon": 10.36415
+},
+{
+"name": "",
+"art": "landeplatz",
+"lat": 45.99896,
+"lon": 9.79305
+},
+{
+"name": "",
+"art": "landeplatz",
+"lat": 45.99331,
+"lon": 9.80261
+},
+{
+"name": "",
+"art": "landeplatz",
+"lat": 45.84552,
+"lon": 10.13856
+},
+{
+"name": "ELIMAST",
+"art": "landeplatz",
+"lat": 45.87706,
+"lon": 10.17321
+},
+{
+"name": "",
+"art": "landeplatz",
+"lat": 46.89382,
+"lon": 7.05001
+},
+{
+"name": "",
+"art": "landeplatz",
+"lat": 47.44953,
+"lon": 8.54742
+},
+{
+"name": "",
+"art": "landeplatz",
+"lat": 46.17493,
+"lon": 9.50669
+},
+{
+"name": "",
+"art": "landeplatz",
+"lat": 46.18219,
+"lon": 8.11578
+},
+{
+"name": "",
+"art": "landeplatz",
+"lat": 47.42499,
+"lon": 7.50449
+},
+{
+"name": "",
+"art": "landeplatz",
+"lat": 46.224,
+"lon": 8.61707
+},
+{
+"name": "",
+"art": "landeplatz",
+"lat": 46.07914,
+"lon": 10.38595
+},
+{
+"name": "",
+"art": "landeplatz",
+"lat": 45.96162,
+"lon": 9.92773
+},
+{
+"name": "Monteviasco",
+"art": "landeplatz",
+"lat": 46.0715,
+"lon": 8.82787
+},
+{
+"name": "San Giuseppe",
+"art": "landeplatz",
+"lat": 46.30625,
+"lon": 9.82908
+},
+{
+"name": "",
+"art": "landeplatz",
+"lat": 46.02105,
+"lon": 9.77972
+},
+{
+"name": "",
+"art": "landeplatz",
+"lat": 46.51277,
+"lon": 7.80993
+},
+{
+"name": "",
+"art": "landeplatz",
+"lat": 45.89356,
+"lon": 6.7154
+},
+{
+"name": "Elisuperficie Costa Volpino",
+"art": "landeplatz",
+"lat": 45.8314,
+"lon": 10.1043
+},
+{
+"name": "Elisuperficie Rif. Caduti dell'Adamello",
+"art": "landeplatz",
+"lat": 46.16736,
+"lon": 10.56628
+},
+{
+"name": "LAGO D'ARNO CEVO",
+"art": "landeplatz",
+"lat": 46.04771,
+"lon": 10.4303
+},
+{
+"name": "",
+"art": "landeplatz",
+"lat": 47.04254,
+"lon": 7.03462
+},
+{
+"name": "",
+"art": "landeplatz",
+"lat": 46.45206,
+"lon": 8.93914
+},
+{
+"name": "",
+"art": "landeplatz",
+"lat": 45.91458,
+"lon": 10.3238
+},
+{
+"name": "1",
+"art": "landeplatz",
+"lat": 46.54453,
+"lon": 6.61742
+},
+{
+"name": "",
+"art": "landeplatz",
+"lat": 46.16452,
+"lon": 9.89734
+},
+{
+"name": "",
+"art": "landeplatz",
+"lat": 46.71087,
+"lon": 8.20142
+},
+{
+"name": "",
+"art": "landeplatz",
+"lat": 46.67016,
+"lon": 7.87618
+},
+{
+"name": "",
+"art": "landeplatz",
+"lat": 47.40898,
+"lon": 9.47309
+},
+{
+"name": "",
+"art": "landeplatz",
+"lat": 46.14116,
+"lon": 10.43116
+},
+{
+"name": "",
+"art": "landeplatz",
+"lat": 46.70208,
+"lon": 8.41457
+},
+{
+"name": "",
+"art": "landeplatz",
+"lat": 45.94639,
+"lon": 9.67512
+},
+{
+"name": "Landeplatz Alpine Rettung Grindelwald",
+"art": "landeplatz",
+"lat": 46.62387,
+"lon": 8.0465
+},
+{
+"name": "",
+"art": "landeplatz",
+"lat": 47.50515,
+"lon": 6.81563
+},
+{
+"name": "",
+"art": "landeplatz",
+"lat": 45.82571,
+"lon": 7.33136
+},
+{
+"name": "",
+"art": "landeplatz",
+"lat": 45.86841,
+"lon": 7.41179
+},
+{
+"name": "",
+"art": "landeplatz",
+"lat": 46.00213,
+"lon": 9.88799
+},
+{
+"name": "",
+"art": "landeplatz",
+"lat": 46.85428,
+"lon": 10.0421
+},
+{
+"name": "",
+"art": "landeplatz",
+"lat": 46.88387,
+"lon": 8.62339
+},
+{
+"name": "",
+"art": "landeplatz",
+"lat": 46.31346,
+"lon": 7.48557
+},
+{
+"name": "",
+"art": "landeplatz",
+"lat": 46.04042,
+"lon": 9.56983
+},
+{
+"name": "Lozio",
+"art": "landeplatz",
+"lat": 45.98856,
+"lon": 10.22552
+},
+{
+"name": "Grosio",
+"art": "landeplatz",
+"lat": 46.30707,
+"lon": 10.28274
+},
+{
+"name": "",
+"art": "landeplatz",
+"lat": 47.25919,
+"lon": 10.1798
+},
+{
+"name": "",
+"art": "landeplatz",
+"lat": 46.19512,
+"lon": 6.26322
+},
+{
+"name": "",
+"art": "landeplatz",
+"lat": 45.94437,
+"lon": 8.7118
+},
+{
+"name": "",
+"art": "landeplatz",
+"lat": 46.097,
+"lon": 10.3882
+},
+{
+"name": "KKH Rheinfelden (Baden)",
+"art": "landeplatz",
+"lat": 47.579,
+"lon": 7.78503
+},
+{
+"name": "",
+"art": "landeplatz",
+"lat": 45.89481,
+"lon": 10.34737
+},
+{
+"name": "",
+"art": "landeplatz",
+"lat": 47.55261,
+"lon": 8.22686
+},
+{
+"name": "",
+"art": "landeplatz",
+"lat": 45.80672,
+"lon": 10.55242
+},
+{
+"name": "",
+"art": "landeplatz",
+"lat": 45.8373,
+"lon": 10.23519
+},
+{
+"name": "",
+"art": "landeplatz",
+"lat": 45.81807,
+"lon": 10.27047
+},
+{
+"name": "",
+"art": "landeplatz",
+"lat": 45.89545,
+"lon": 9.53739
+},
+{
+"name": "",
+"art": "landeplatz",
+"lat": 47.67167,
+"lon": 9.59829
+},
+{
+"name": "",
+"art": "landeplatz",
+"lat": 47.11107,
+"lon": 8.37106
+},
+{
+"name": "",
+"art": "landeplatz",
+"lat": 46.11114,
+"lon": 9.4158
+},
+{
+"name": "",
+"art": "landeplatz",
+"lat": 45.83578,
+"lon": 9.45577
+},
+{
+"name": "",
+"art": "landeplatz",
+"lat": 46.43982,
+"lon": 6.90826
+},
+{
+"name": "",
+"art": "landeplatz",
+"lat": 45.89005,
+"lon": 8.1567
+},
+{
+"name": "",
+"art": "landeplatz",
+"lat": 47.33453,
+"lon": 9.41592
+},
+{
+"name": "",
+"art": "landeplatz",
+"lat": 45.87934,
+"lon": 9.70954
+},
+{
+"name": "MORBEGNO",
+"art": "landeplatz",
+"lat": 46.13687,
+"lon": 9.58404
+},
+{
+"name": "Tirano",
+"art": "landeplatz",
+"lat": 46.21885,
+"lon": 10.1822
+},
+{
+"name": "",
+"art": "landeplatz",
+"lat": 47.18287,
+"lon": 7.4163
+},
+{
+"name": "",
+"art": "landeplatz",
+"lat": 48.05902,
+"lon": 8.20002
+},
+{
+"name": "",
+"art": "landeplatz",
+"lat": 46.04977,
+"lon": 8.24809
+},
+{
+"name": "",
+"art": "landeplatz",
+"lat": 45.84587,
+"lon": 10.26262
+},
+{
+"name": "",
+"art": "landeplatz",
+"lat": 45.8851,
+"lon": 10.26022
+},
+{
+"name": "",
+"art": "landeplatz",
+"lat": 45.90739,
+"lon": 8.32767
+},
+{
+"name": "Piazzola Rogno",
+"art": "landeplatz",
+"lat": 45.86574,
+"lon": 10.1147
+},
+{
+"name": "Isone",
+"art": "landeplatz",
+"lat": 46.13186,
+"lon": 8.99146
+},
+{
+"name": "",
+"art": "landeplatz",
+"lat": 45.94506,
+"lon": 10.24382
+},
+{
+"name": "",
+"art": "landeplatz",
+"lat": 47.29009,
+"lon": 10.43629
+},
+{
+"name": "",
+"art": "landeplatz",
+"lat": 45.99798,
+"lon": 8.4834
+},
+{
+"name": "",
+"art": "landeplatz",
+"lat": 46.55511,
+"lon": 7.37958
+},
+{
+"name": "",
+"art": "landeplatz",
+"lat": 48.09087,
+"lon": 6.94416
+},
+{
+"name": "",
+"art": "landeplatz",
+"lat": 45.88375,
+"lon": 8.00238
+},
+{
+"name": "",
+"art": "landeplatz",
+"lat": 46.01683,
+"lon": 6.62359
+},
+{
+"name": "",
+"art": "landeplatz",
+"lat": 46.01939,
+"lon": 9.30074
+},
+{
+"name": "",
+"art": "landeplatz",
+"lat": 46.0631,
+"lon": 6.58698
+},
+{
+"name": "",
+"art": "landeplatz",
+"lat": 46.71001,
+"lon": 7.77356
+},
+{
+"name": "",
+"art": "landeplatz",
+"lat": 46.52127,
+"lon": 9.16966
+},
+{
+"name": "",
+"art": "landeplatz",
+"lat": 45.89598,
+"lon": 7.61952
+},
+{
+"name": "",
+"art": "landeplatz",
+"lat": 47.45072,
+"lon": 8.54799
+},
+{
+"name": "",
+"art": "landeplatz",
+"lat": 47.5217,
+"lon": 8.71624
+},
+{
+"name": "Hubschrauberlandeplatz",
+"art": "landeplatz",
+"lat": 47.43018,
+"lon": 9.88966
+},
+{
+"name": "Valsassina",
+"art": "landeplatz",
+"lat": 45.94189,
+"lon": 9.4527
+},
+{
+"name": "Ponte Nossa",
+"art": "landeplatz",
+"lat": 45.85954,
+"lon": 9.87989
+},
+{
+"name": "",
+"art": "landeplatz",
+"lat": 47.20033,
+"lon": 9.78023
+},
+{
+"name": "",
+"art": "landeplatz",
+"lat": 47.07382,
+"lon": 9.91331
+},
+{
+"name": "",
+"art": "landeplatz",
+"lat": 47.1842,
+"lon": 10.15718
+},
+{
+"name": "",
+"art": "landeplatz",
+"lat": 47.13049,
+"lon": 10.11827
+},
+{
+"name": "",
+"art": "landeplatz",
+"lat": 47.1057,
+"lon": 6.81894
+},
+{
+"name": "Elitellina Scilano",
+"art": "landeplatz",
+"lat": 46.32571,
+"lon": 9.44289
+},
+{
+"name": "Ossimo superiore",
+"art": "landeplatz",
+"lat": 45.97441,
+"lon": 10.24895
+},
+{
+"name": "",
+"art": "landeplatz",
+"lat": 45.87211,
+"lon": 8.97578
+},
+{
+"name": "",
+"art": "landeplatz",
+"lat": 46.22586,
+"lon": 10.36546
+},
+{
+"name": "",
+"art": "landeplatz",
+"lat": 46.69096,
+"lon": 7.6433
+},
+{
+"name": "",
+"art": "landeplatz",
+"lat": 46.69915,
+"lon": 7.63944
+},
+{
+"name": "",
+"art": "landeplatz",
+"lat": 46.23366,
+"lon": 6.09683
+},
+{
+"name": "",
+"art": "landeplatz",
+"lat": 46.00971,
+"lon": 8.32556
+},
+{
+"name": "",
+"art": "landeplatz",
+"lat": 47.39734,
+"lon": 6.49141
+},
+{
+"name": "",
+"art": "landeplatz",
+"lat": 47.24648,
+"lon": 6.23136
+},
+{
+"name": "",
+"art": "landeplatz",
+"lat": 46.76067,
+"lon": 9.0932
+},
+{
+"name": "",
+"art": "landeplatz",
+"lat": 46.01035,
+"lon": 8.58519
+},
+{
+"name": "",
+"art": "landeplatz",
+"lat": 46.27532,
+"lon": 9.4145
+},
+{
+"name": "",
+"art": "landeplatz",
+"lat": 46.29162,
+"lon": 9.44102
+},
+{
+"name": "",
+"art": "landeplatz",
+"lat": 45.88297,
+"lon": 8.1635
+},
+{
+"name": "",
+"art": "landeplatz",
+"lat": 45.90696,
+"lon": 8.05217
+},
+{
+"name": "",
+"art": "landeplatz",
+"lat": 47.0412,
+"lon": 9.43675
+},
+{
+"name": "",
+"art": "landeplatz",
+"lat": 47.47873,
+"lon": 9.58102
+},
+{
+"name": "",
+"art": "landeplatz",
+"lat": 47.45304,
+"lon": 9.15308
+},
+{
+"name": "",
+"art": "landeplatz",
+"lat": 45.87475,
+"lon": 9.86836
+},
+{
+"name": "",
+"art": "landeplatz",
+"lat": 45.88564,
+"lon": 9.79665
+},
+{
+"name": "",
+"art": "landeplatz",
+"lat": 46.0561,
+"lon": 8.0975
+},
+{
+"name": "RIF. MARIA E FRANCO",
+"art": "landeplatz",
+"lat": 46.0243,
+"lon": 10.46518
+},
+{
+"name": "Helipad Kantonspolizei Zürich Bülach",
+"art": "landeplatz",
+"lat": 47.51266,
+"lon": 8.52137
+},
+{
+"name": "",
+"art": "landeplatz",
+"lat": 47.07811,
+"lon": 9.06663
+},
+{
+"name": "",
+"art": "landeplatz",
+"lat": 47.07923,
+"lon": 9.06599
+},
+{
+"name": "",
+"art": "landeplatz",
+"lat": 47.11592,
+"lon": 7.83872
+},
+{
+"name": "",
+"art": "landeplatz",
+"lat": 45.8137,
+"lon": 6.24657
+},
+{
+"name": "",
+"art": "landeplatz",
+"lat": 46.12656,
+"lon": 8.19525
+},
+{
+"name": "7",
+"art": "landeplatz",
+"lat": 46.54759,
+"lon": 6.61773
+},
+{
+"name": "",
+"art": "landeplatz",
+"lat": 46.33153,
+"lon": 6.89069
+},
+{
+"name": "Elisuperficie Blello",
+"art": "landeplatz",
+"lat": 45.83552,
+"lon": 9.57045
+},
+{
+"name": "",
+"art": "landeplatz",
+"lat": 45.84435,
+"lon": 8.67078
+},
+{
+"name": "Landespolizeidirektion",
+"art": "landeplatz",
+"lat": 47.50137,
+"lon": 9.73885
+},
+{
+"name": "",
+"art": "landeplatz",
+"lat": 46.75841,
+"lon": 7.61157
+},
+{
+"name": "",
+"art": "landeplatz",
+"lat": 46.7548,
+"lon": 7.07197
+},
+{
+"name": "",
+"art": "landeplatz",
+"lat": 46.32256,
+"lon": 7.99946
+},
+{
+"name": "",
+"art": "landeplatz",
+"lat": 47.38224,
+"lon": 9.69866
+},
+{
+"name": "Pontlatz Kaserne",
+"art": "landeplatz",
+"lat": 47.14409,
+"lon": 10.57461
+},
+{
+"name": "Landeplatz Ost",
+"art": "landeplatz",
+"lat": 47.13481,
+"lon": 10.2784
+},
+{
+"name": "",
+"art": "landeplatz",
+"lat": 47.48711,
+"lon": 9.56236
+},
+{
+"name": "",
+"art": "landeplatz",
+"lat": 45.98981,
+"lon": 7.47551
+},
+{
+"name": "",
+"art": "landeplatz",
+"lat": 46.25922,
+"lon": 10.46891
+},
+{
+"name": "",
+"art": "landeplatz",
+"lat": 46.08376,
+"lon": 7.40346
+},
+{
+"name": "",
+"art": "landeplatz",
+"lat": 46.07885,
+"lon": 8.92467
+},
+{
+"name": "",
+"art": "landeplatz",
+"lat": 46.23738,
+"lon": 9.47256
+},
+{
+"name": "Elisoccorso Lenna",
+"art": "landeplatz",
+"lat": 45.94261,
+"lon": 9.6859
+},
+{
+"name": "",
+"art": "landeplatz",
+"lat": 46.33676,
+"lon": 9.54315
+},
+{
+"name": "Dasile",
+"art": "landeplatz",
+"lat": 46.33808,
+"lon": 9.4363
+},
+{
+"name": "",
+"art": "landeplatz",
+"lat": 46.2145,
+"lon": 9.45288
+},
+{
+"name": "",
+"art": "landeplatz",
+"lat": 46.06729,
+"lon": 6.74373
+},
+{
+"name": "Piani di Bobbio",
+"art": "landeplatz",
+"lat": 45.96085,
+"lon": 9.49507
+},
+{
+"name": "",
+"art": "landeplatz",
+"lat": 47.49255,
+"lon": 6.81586
+},
+{
+"name": "Parking Heli 8",
+"art": "landeplatz",
+"lat": 46.22196,
+"lon": 7.34678
+},
+{
+"name": "Heli Parking 81",
+"art": "landeplatz",
+"lat": 46.22155,
+"lon": 7.3329
+},
+{
+"name": "Heli Parking 21",
+"art": "landeplatz",
+"lat": 46.22216,
+"lon": 7.33591
+},
+{
+"name": "Parking Heli 71",
+"art": "landeplatz",
+"lat": 46.21811,
+"lon": 7.32691
+},
+{
+"name": "",
+"art": "landeplatz",
+"lat": 46.23738,
+"lon": 6.10077
+},
+{
+"name": "",
+"art": "landeplatz",
+"lat": 46.23831,
+"lon": 6.10322
+},
+{
+"name": "",
+"art": "landeplatz",
+"lat": 46.89679,
+"lon": 8.25334
+},
+{
+"name": "",
+"art": "landeplatz",
+"lat": 46.10744,
+"lon": 8.00818
+},
+{
+"name": "",
+"art": "landeplatz",
+"lat": 47.77664,
+"lon": 8.91377
+},
+{
+"name": "",
+"art": "landeplatz",
+"lat": 45.81214,
+"lon": 6.9595
+},
+{
+"name": "",
+"art": "landeplatz",
+"lat": 46.63143,
+"lon": 8.34281
+},
+{
+"name": "",
+"art": "landeplatz",
+"lat": 45.93257,
+"lon": 6.91623
+},
+{
+"name": "",
+"art": "landeplatz",
+"lat": 46.19593,
+"lon": 8.66697
+},
+{
+"name": "",
+"art": "landeplatz",
+"lat": 47.27156,
+"lon": 9.60792
+},
+{
+"name": "",
+"art": "landeplatz",
+"lat": 46.37686,
+"lon": 7.62691
+},
+{
+"name": "",
+"art": "landeplatz",
+"lat": 47.57644,
+"lon": 6.89961
+},
+{
+"name": "",
+"art": "landeplatz",
+"lat": 47.3852,
+"lon": 10.28204
+},
+{
+"name": "Hubschrauberlandeplatz PJZ",
+"art": "landeplatz",
+"lat": 47.38167,
+"lon": 8.51979
+},
+{
+"name": "",
+"art": "landeplatz",
+"lat": 46.09016,
+"lon": 8.60248
+},
+{
+"name": "Küssnacht",
+"art": "landeplatz",
+"lat": 47.09019,
+"lon": 8.4147
+},
+{
+"name": "",
+"art": "landeplatz",
+"lat": 46.59538,
+"lon": 7.09284
+},
+{
+"name": "",
+"art": "landeplatz",
+"lat": 46.63871,
+"lon": 8.59533
+},
+{
+"name": "",
+"art": "landeplatz",
+"lat": 46.91277,
+"lon": 9.55072
+},
+{
+"name": "Arosa Helipad",
+"art": "landeplatz",
+"lat": 46.77488,
+"lon": 9.68367
+},
+{
+"name": "",
+"art": "landeplatz",
+"lat": 47.69138,
+"lon": 10.34015
+},
+{
+"name": "",
+"art": "landeplatz",
+"lat": 48.0207,
+"lon": 7.83633
+},
+{
+"name": "",
+"art": "landeplatz",
+"lat": 46.48662,
+"lon": 7.24577
+},
+{
+"name": "",
+"art": "landeplatz",
+"lat": 46.48755,
+"lon": 7.25312
+},
+{
+"name": "",
+"art": "landeplatz",
+"lat": 46.31335,
+"lon": 7.72715
+},
+{
+"name": "",
+"art": "landeplatz",
+"lat": 46.05309,
+"lon": 9.43202
+},
+{
+"name": "",
+"art": "landeplatz",
+"lat": 46.20774,
+"lon": 6.10439
+},
+{
+"name": "",
+"art": "landeplatz",
+"lat": 46.40953,
+"lon": 8.92508
+},
+{
+"name": "",
+"art": "landeplatz",
+"lat": 46.96888,
+"lon": 9.48234
+},
+{
+"name": "",
+"art": "landeplatz",
+"lat": 46.43535,
+"lon": 9.03616
+},
+{
+"name": "",
+"art": "landeplatz",
+"lat": 46.30514,
+"lon": 7.48234
+},
+{
+"name": "",
+"art": "landeplatz",
+"lat": 46.1631,
+"lon": 8.8815
+},
+{
+"name": "",
+"art": "landeplatz",
+"lat": 47.11963,
+"lon": 10.24054
+},
+{
+"name": "",
+"art": "landeplatz",
+"lat": 45.85198,
+"lon": 10.21525
+},
+{
+"name": "",
+"art": "landeplatz",
+"lat": 46.03108,
+"lon": 8.6899
+},
+{
+"name": "",
+"art": "landeplatz",
+"lat": 46.58565,
+"lon": 8.30138
+},
+{
+"name": "",
+"art": "landeplatz",
+"lat": 46.83707,
+"lon": 9.79472
+},
+{
+"name": "",
+"art": "landeplatz",
+"lat": 47.51042,
+"lon": 9.26279
+},
+{
+"name": "",
+"art": "landeplatz",
+"lat": 46.61831,
+"lon": 9.99814
+},
+{
+"name": "",
+"art": "landeplatz",
+"lat": 47.06557,
+"lon": 9.69391
+},
+{
+"name": "",
+"art": "landeplatz",
+"lat": 47.35787,
+"lon": 10.17552
+},
+{
+"name": "",
+"art": "landeplatz",
+"lat": 46.08497,
+"lon": 8.11548
+},
+{
+"name": "",
+"art": "landeplatz",
+"lat": 46.85091,
+"lon": 6.9245
+},
+{
+"name": "",
+"art": "landeplatz",
+"lat": 46.85005,
+"lon": 6.92309
+},
+{
+"name": "",
+"art": "landeplatz",
+"lat": 46.84945,
+"lon": 6.92123
+},
+{
+"name": "",
+"art": "landeplatz",
+"lat": 46.84659,
+"lon": 6.9263
+},
+{
+"name": "",
+"art": "landeplatz",
+"lat": 46.84633,
+"lon": 6.92449
+},
+{
+"name": "",
+"art": "landeplatz",
+"lat": 47.05985,
+"lon": 9.97392
+},
+{
+"name": "",
+"art": "landeplatz",
+"lat": 46.40303,
+"lon": 8.53093
+},
+{
+"name": "",
+"art": "landeplatz",
+"lat": 46.01901,
+"lon": 8.67964
+},
+{
+"name": "",
+"art": "landeplatz",
+"lat": 47.50946,
+"lon": 9.26194
+},
+{
+"name": "",
+"art": "landeplatz",
+"lat": 48.07686,
+"lon": 8.72146
+},
+{
+"name": "",
+"art": "landeplatz",
+"lat": 47.41075,
+"lon": 9.31682
+},
+{
+"name": "",
+"art": "landeplatz",
+"lat": 47.6695,
+"lon": 9.39135
+},
+{
+"name": "",
+"art": "landeplatz",
+"lat": 46.93724,
+"lon": 8.28413
+},
+{
+"name": "",
+"art": "landeplatz",
+"lat": 46.94424,
+"lon": 8.28994
+},
+{
+"name": "",
+"art": "landeplatz",
+"lat": 46.94926,
+"lon": 8.28722
+},
+{
+"name": "",
+"art": "landeplatz",
+"lat": 46.94747,
+"lon": 8.28836
+},
+{
+"name": "",
+"art": "landeplatz",
+"lat": 46.9464,
+"lon": 8.28799
+},
+{
+"name": "",
+"art": "landeplatz",
+"lat": 46.94533,
+"lon": 8.28766
+},
+{
+"name": "",
+"art": "landeplatz",
+"lat": 46.94426,
+"lon": 8.28734
+},
+{
+"name": "",
+"art": "landeplatz",
+"lat": 47.09694,
+"lon": 8.30811
+},
+{
+"name": "",
+"art": "landeplatz",
+"lat": 47.09772,
+"lon": 8.3093
+},
+{
+"name": "",
+"art": "landeplatz",
+"lat": 47.52976,
+"lon": 7.66822
+},
+{
+"name": "Helipad Chablais Heli Club",
+"art": "landeplatz",
+"lat": 46.25843,
+"lon": 6.98526
+},
+{
+"name": "",
+"art": "landeplatz",
+"lat": 46.05087,
+"lon": 6.94846
+},
+{
+"name": "",
+"art": "landeplatz",
+"lat": 48.0384,
+"lon": 10.5006
+},
+{
+"name": "",
+"art": "landeplatz",
+"lat": 46.53202,
+"lon": 9.88056
+},
+{
+"name": "",
+"art": "landeplatz",
+"lat": 46.85202,
+"lon": 9.50274
+},
+{
+"name": "",
+"art": "landeplatz",
+"lat": 46.62375,
+"lon": 8.84133
+},
+{
+"name": "Clariden-Hüfifirn",
+"art": "landeplatz",
+"lat": 46.82012,
+"lon": 8.88165
+},
+{
+"name": "",
+"art": "landeplatz",
+"lat": 46.21691,
+"lon": 8.66704
+},
+{
+"name": "",
+"art": "landeplatz",
+"lat": 46.07682,
+"lon": 9.43013
+},
+{
+"name": "VVF",
+"art": "landeplatz",
+"lat": 45.78483,
+"lon": 8.27333
+},
+{
+"name": "",
+"art": "landeplatz",
+"lat": 47.16641,
+"lon": 10.49355
+},
+{
+"name": "",
+"art": "landeplatz",
+"lat": 45.77839,
+"lon": 10.02184
+},
+{
+"name": "",
+"art": "landeplatz",
+"lat": 45.83237,
+"lon": 10.04201
+},
+{
+"name": "",
+"art": "landeplatz",
+"lat": 45.91041,
+"lon": 7.30494
+},
+{
+"name": "",
+"art": "landeplatz",
+"lat": 46.03433,
+"lon": 7.41151
+},
+{
+"name": "",
+"art": "landeplatz",
+"lat": 46.03035,
+"lon": 7.50346
+},
+{
+"name": "",
+"art": "landeplatz",
+"lat": 46.0294,
+"lon": 7.75332
+},
+{
+"name": "",
+"art": "landeplatz",
+"lat": 45.83257,
+"lon": 8.12759
+},
+{
+"name": "",
+"art": "landeplatz",
+"lat": 45.90734,
+"lon": 8.18356
+},
+{
+"name": "",
+"art": "landeplatz",
+"lat": 45.93146,
+"lon": 8.57398
+},
+{
+"name": "Piazzola atterraggio Capanna Volta",
+"art": "landeplatz",
+"lat": 46.22444,
+"lon": 9.54041
+},
+{
+"name": "",
+"art": "landeplatz",
+"lat": 46.28061,
+"lon": 9.58447
+},
+{
+"name": "",
+"art": "landeplatz",
+"lat": 46.31327,
+"lon": 9.44869
+},
+{
+"name": "",
+"art": "landeplatz",
+"lat": 47.39263,
+"lon": 10.38681
+},
+{
+"name": "",
+"art": "landeplatz",
+"lat": 47.22725,
+"lon": 6.00109
+},
+{
+"name": "Lozio San Nazzaro",
+"art": "landeplatz",
+"lat": 45.98347,
+"lon": 10.2603
+},
+{
+"name": "",
+"art": "landeplatz",
+"lat": 45.97884,
+"lon": 10.34108
+},
+{
+"name": "RIF. COLOMBE'",
+"art": "landeplatz",
+"lat": 46.04501,
+"lon": 10.38366
+},
+{
+"name": "",
+"art": "landeplatz",
+"lat": 46.08461,
+"lon": 10.49705
+},
+{
+"name": "LONG",
+"art": "landeplatz",
+"lat": 45.79293,
+"lon": 8.54096
+},
+{
+"name": "",
+"art": "landeplatz",
+"lat": 46.07134,
+"lon": 8.26856
+},
+{
+"name": "",
+"art": "landeplatz",
+"lat": 45.99996,
+"lon": 8.36523
+},
+{
+"name": "",
+"art": "landeplatz",
+"lat": 46.21001,
+"lon": 8.7434
+},
+{
+"name": "",
+"art": "landeplatz",
+"lat": 45.81839,
+"lon": 10.56368
+},
+{
+"name": "",
+"art": "landeplatz",
+"lat": 46.71731,
+"lon": 10.53725
+},
+{
+"name": "Elisuperficie Edolo",
+"art": "landeplatz",
+"lat": 46.17383,
+"lon": 10.33479
+},
+{
+"name": "",
+"art": "landeplatz",
+"lat": 46.05481,
+"lon": 10.11357
+},
+{
+"name": "",
+"art": "landeplatz",
+"lat": 46.01972,
+"lon": 10.07742
+},
+{
+"name": "Piazzola Bepo",
+"art": "landeplatz",
+"lat": 45.91346,
+"lon": 9.98192
+},
+{
+"name": "Piazzola Soccorso Alpino",
+"art": "landeplatz",
+"lat": 46.03325,
+"lon": 10.00083
+},
+{
+"name": "",
+"art": "landeplatz",
+"lat": 45.77304,
+"lon": 9.59313
+},
+{
+"name": "",
+"art": "landeplatz",
+"lat": 45.83101,
+"lon": 9.51934
+},
+{
+"name": "",
+"art": "landeplatz",
+"lat": 45.83735,
+"lon": 9.53552
+},
+{
+"name": "Eurotech srl",
+"art": "landeplatz",
+"lat": 46.15869,
+"lon": 9.81077
+},
+{
+"name": "",
+"art": "landeplatz",
+"lat": 46.34649,
+"lon": 9.35303
+},
+{
+"name": "",
+"art": "landeplatz",
+"lat": 46.28772,
+"lon": 9.36937
+},
+{
+"name": "Eliporto",
+"art": "landeplatz",
+"lat": 45.84627,
+"lon": 9.07903
+},
+{
+"name": "Eliporto",
+"art": "landeplatz",
+"lat": 45.85671,
+"lon": 9.13268
+},
+{
+"name": "ERBA",
+"art": "landeplatz",
+"lat": 45.80295,
+"lon": 9.24706
+},
+{
+"name": "",
+"art": "landeplatz",
+"lat": 45.88809,
+"lon": 9.31215
+},
+{
+"name": "",
+"art": "landeplatz",
+"lat": 45.76307,
+"lon": 9.44509
+},
+{
+"name": "",
+"art": "landeplatz",
+"lat": 46.12648,
+"lon": 8.23703
+},
+{
+"name": "",
+"art": "landeplatz",
+"lat": 46.07148,
+"lon": 6.51757
+},
+{
+"name": "",
+"art": "landeplatz",
+"lat": 46.20672,
+"lon": 9.00219
+},
+{
+"name": "",
+"art": "landeplatz",
+"lat": 46.21064,
+"lon": 9.00572
+},
+{
+"name": "",
+"art": "landeplatz",
+"lat": 46.18805,
+"lon": 8.97276
+},
+{
+"name": "",
+"art": "landeplatz",
+"lat": 46.16328,
+"lon": 8.88315
+},
+{
+"name": "",
+"art": "landeplatz",
+"lat": 45.92665,
+"lon": 6.10285
+},
+{
+"name": "",
+"art": "landeplatz",
+"lat": 47.00059,
+"lon": 9.07919
+},
+{
+"name": "",
+"art": "landeplatz",
+"lat": 46.9794,
+"lon": 9.06795
+},
+{
+"name": "",
+"art": "landeplatz",
+"lat": 47.20432,
+"lon": 8.86546
+},
+{
+"name": "",
+"art": "landeplatz",
+"lat": 47.34347,
+"lon": 8.5171
+},
+{
+"name": "",
+"art": "landeplatz",
+"lat": 46.94638,
+"lon": 8.28591
+},
+{
+"name": "",
+"art": "landeplatz",
+"lat": 47.92786,
+"lon": 8.46328
+},
+{
+"name": "Helilandeplatz Villa Honegg",
+"art": "landeplatz",
+"lat": 46.99552,
+"lon": 8.4038
+},
+{
+"name": "Rosebeiz / Schwesteregg",
+"art": "landeplatz",
+"lat": 46.99604,
+"lon": 7.99198
+},
+{
+"name": "",
+"art": "landeplatz",
+"lat": 45.82057,
+"lon": 6.65037
+},
+{
+"name": "",
+"art": "landeplatz",
+"lat": 46.66867,
+"lon": 8.59188
+},
+{
+"name": "",
+"art": "landeplatz",
+"lat": 47.73362,
+"lon": 8.00324
+},
+{
+"name": "Werkhof",
+"art": "landeplatz",
+"lat": 46.52678,
+"lon": 8.6005
+},
+{
+"name": "",
+"art": "landeplatz",
+"lat": 46.52903,
+"lon": 8.58979
+},
+{
+"name": "G31",
+"art": "landeplatz",
+"lat": 47.60261,
+"lon": 7.52411
+},
+{
+"name": "",
+"art": "landeplatz",
+"lat": 46.88946,
+"lon": 9.12492
+},
+{
+"name": "",
+"art": "landeplatz",
+"lat": 46.60952,
+"lon": 6.52034
+},
+{
+"name": "",
+"art": "landeplatz",
+"lat": 46.53009,
+"lon": 6.33583
+},
+{
+"name": "VBS Sand / Schönbühl",
+"art": "landeplatz",
+"lat": 47.01136,
+"lon": 7.50226
+},
+{
+"name": "",
+"art": "landeplatz",
+"lat": 47.6618,
+"lon": 7.56544
+},
+{
+"name": "Gendarmerie",
+"art": "landeplatz",
+"lat": 46.44316,
+"lon": 6.29408
+},
+{
+"name": "",
+"art": "landeplatz",
+"lat": 45.89335,
+"lon": 10.59195
+},
+{
+"name": "Elisuperficie Castano",
+"art": "landeplatz",
+"lat": 46.199,
+"lon": 9.48245
+},
+{
+"name": "Ex Elisuperficie Mascioni",
+"art": "landeplatz",
+"lat": 45.89802,
+"lon": 8.72305
+},
+{
+"name": "",
+"art": "landeplatz",
+"lat": 46.50054,
+"lon": 8.05278
+},
+{
+"name": "",
+"art": "landeplatz",
+"lat": 45.97155,
+"lon": 7.94491
+},
+{
+"name": "",
+"art": "landeplatz",
+"lat": 46.42394,
+"lon": 8.33505
+},
+{
+"name": "",
+"art": "landeplatz",
+"lat": 45.86385,
+"lon": 9.16047
+},
+{
+"name": "",
+"art": "landeplatz",
+"lat": 45.76483,
+"lon": 10.11907
+},
+{
+"name": "",
+"art": "landeplatz",
+"lat": 46.02521,
+"lon": 9.74364
+},
+{
+"name": "",
+"art": "landeplatz",
+"lat": 45.99143,
+"lon": 9.75316
+},
+{
+"name": "",
+"art": "landeplatz",
+"lat": 47.78657,
+"lon": 9.20899
+},
+{
+"name": "",
+"art": "landeplatz",
+"lat": 47.16658,
+"lon": 8.72833
+},
+{
+"name": "SANTA BRIGIDA",
+"art": "landeplatz",
+"lat": 45.98206,
+"lon": 9.62329
+},
+{
+"name": "",
+"art": "landeplatz",
+"lat": 47.15628,
+"lon": 6.55978
+},
+{
+"name": "HUBI FINK",
+"art": "landeplatz",
+"lat": 47.13172,
+"lon": 8.79458
+},
+{
+"name": "",
+"art": "landeplatz",
+"lat": 46.67195,
+"lon": 6.89447
+},
+{
+"name": "",
+"art": "landeplatz",
+"lat": 45.77228,
+"lon": 6.63806
+},
+{
+"name": "",
+"art": "landeplatz",
+"lat": 47.09092,
+"lon": 7.29243
+},
+{
+"name": "",
+"art": "landeplatz",
+"lat": 46.21863,
+"lon": 6.11459
+},
+{
+"name": "",
+"art": "landeplatz",
+"lat": 46.27163,
+"lon": 6.02241
+},
+{
+"name": "",
+"art": "landeplatz",
+"lat": 46.93567,
+"lon": 8.99532
+},
+{
+"name": "",
+"art": "landeplatz",
+"lat": 46.73152,
+"lon": 8.18278
+},
+{
+"name": "",
+"art": "landeplatz",
+"lat": 46.28423,
+"lon": 7.46581
+},
+{
+"name": "",
+"art": "landeplatz",
+"lat": 48.05494,
+"lon": 7.08983
+},
+{
+"name": "",
+"art": "landeplatz",
+"lat": 47.60118,
+"lon": 8.17935
+},
+{
+"name": "",
+"art": "landeplatz",
+"lat": 47.60225,
+"lon": 8.18312
+},
+{
+"name": "Steinhausen",
+"art": "landeplatz",
+"lat": 47.19221,
+"lon": 8.47385
+},
+{
+"name": "Schindler Aufzüge Ebikon",
+"art": "landeplatz",
+"lat": 47.08986,
+"lon": 8.35149
+},
+{
+"name": "",
+"art": "landeplatz",
+"lat": 45.8103,
+"lon": 10.53712
+},
+{
+"name": "",
+"art": "landeplatz",
+"lat": 47.09288,
+"lon": 8.30222
+},
+{
+"name": "",
+"art": "landeplatz",
+"lat": 45.79073,
+"lon": 10.27032
+},
+{
+"name": "",
+"art": "landeplatz",
+"lat": 46.00889,
+"lon": 10.51321
+},
+{
+"name": "",
+"art": "landeplatz",
+"lat": 46.01681,
+"lon": 10.38327
+},
+{
+"name": "",
+"art": "landeplatz",
+"lat": 46.02005,
+"lon": 10.40472
+},
+{
+"name": "",
+"art": "landeplatz",
+"lat": 47.8059,
+"lon": 8.82089
+},
+{
+"name": "",
+"art": "landeplatz",
+"lat": 46.05248,
+"lon": 8.74191
+},
+{
+"name": "",
+"art": "landeplatz",
+"lat": 45.80876,
+"lon": 8.76828
+},
+{
+"name": "",
+"art": "landeplatz",
+"lat": 45.8685,
+"lon": 8.78008
+},
+{
+"name": "VILMINORE",
+"art": "landeplatz",
+"lat": 45.99431,
+"lon": 10.09387
+},
+{
+"name": "",
+"art": "landeplatz",
+"lat": 45.76283,
+"lon": 10.59258
+},
+{
+"name": "",
+"art": "landeplatz",
+"lat": 46.40246,
+"lon": 6.63425
+},
+{
+"name": "",
+"art": "landeplatz",
+"lat": 46.36717,
+"lon": 6.78621
+},
+{
+"name": "",
+"art": "landeplatz",
+"lat": 46.03519,
+"lon": 9.18468
+},
+{
+"name": "",
+"art": "landeplatz",
+"lat": 46.13322,
+"lon": 9.45814
+},
+{
+"name": "",
+"art": "landeplatz",
+"lat": 47.79733,
+"lon": 10.33342
+},
+{
+"name": "",
+"art": "landeplatz",
+"lat": 47.41832,
+"lon": 9.18375
+},
+{
+"name": "",
+"art": "landeplatz",
+"lat": 47.48792,
+"lon": 9.55683
+},
+{
+"name": "Darfo Boario Terme",
+"art": "landeplatz",
+"lat": 45.87559,
+"lon": 10.18757
+},
+{
+"name": "CPE Endine Gaiano",
+"art": "landeplatz",
+"lat": 45.80003,
+"lon": 10.01109
+},
+{
+"name": "CENTRALE IDROELETTRICA CAMPEGLIO",
+"art": "landeplatz",
+"lat": 46.04659,
+"lon": 10.45193
+},
+{
+"name": "",
+"art": "landeplatz",
+"lat": 46.29001,
+"lon": 8.99273
+},
+{
+"name": "",
+"art": "landeplatz",
+"lat": 45.88763,
+"lon": 8.72862
+},
+{
+"name": "",
+"art": "landeplatz",
+"lat": 47.08994,
+"lon": 8.30451
+},
+{
+"name": "",
+"art": "landeplatz",
+"lat": 46.84201,
+"lon": 6.92643
+},
+{
+"name": "",
+"art": "landeplatz",
+"lat": 46.85387,
+"lon": 6.93065
+},
+{
+"name": "",
+"art": "landeplatz",
+"lat": 47.08961,
+"lon": 8.30703
+},
+{
+"name": "",
+"art": "landeplatz",
+"lat": 46.04678,
+"lon": 7.306
+},
+{
+"name": "PAISCO LOVENO",
+"art": "landeplatz",
+"lat": 46.06704,
+"lon": 10.2484
+},
+{
+"name": "",
+"art": "landeplatz",
+"lat": 45.77659,
+"lon": 9.13097
+},
+{
+"name": "Costa Valle Imagna",
+"art": "landeplatz",
+"lat": 45.79302,
+"lon": 9.52298
+},
+{
+"name": "",
+"art": "landeplatz",
+"lat": 45.82925,
+"lon": 8.10655
+},
+{
+"name": "",
+"art": "landeplatz",
+"lat": 46.24941,
+"lon": 10.31277
+},
+{
+"name": "",
+"art": "landeplatz",
+"lat": 45.99962,
+"lon": 9.86366
+},
+{
+"name": "",
+"art": "landeplatz",
+"lat": 46.90354,
+"lon": 9.87613
+},
+{
+"name": "",
+"art": "landeplatz",
+"lat": 45.77974,
+"lon": 8.96344
+},
+{
+"name": "",
+"art": "landeplatz",
+"lat": 45.77262,
+"lon": 9.185
+},
+{
+"name": "",
+"art": "landeplatz",
+"lat": 45.99725,
+"lon": 10.52306
+}
+]
+}

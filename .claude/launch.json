@@ -1,0 +1,11 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    {
+      "name": "epaper-server",
+      "runtimeExecutable": "python",
+      "runtimeArgs": ["L:/epaper-display/server/app.py"],
+      "port": 8090
+    }
+  ]
+}

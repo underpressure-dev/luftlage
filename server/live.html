@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Display live</title>
+<style>
+  :root { color-scheme: dark; }
+  body { margin: 0; min-height: 100vh; display: grid; place-items: center; background: #1b1c1e;
+         font: 14px/1.4 "Segoe UI", system-ui, sans-serif; color: #9a9ca0; }
+  .wrap { width: min(94vw, 980px); }
+  .geraet { background: linear-gradient(160deg, #f4f3ef, #dcdad4); border-radius: 10px; padding: 3.2% 3.2% 6.5%;
+            box-shadow: 0 30px 60px rgba(0,0,0,.55), inset 0 1px 0 #fff; position: relative; }
+  .geraet::after { content: ""; position: absolute; left: 47%; right: 47%; bottom: 2.6%; height: 4px;
+                   border-radius: 2px; background: #c9c6be; }
+  canvas { display: block; width: 100%; aspect-ratio: 800 / 480; border: 1px solid #bdbab2;
+           background: #e6e4dd; image-rendering: pixelated; }
+  .leiste { display: flex; gap: 14px; flex-wrap: wrap; align-items: center; margin-top: 18px; }
+  .leiste b { color: #e8e8e8; font-weight: 600; }
+  select, button { background: #2a2b2e; color: #e8e8e8; border: 1px solid #3a3b3f; border-radius: 6px;
+                   padding: 5px 10px; font: inherit; }
+  button { cursor: pointer; }
+  .rechts { margin-left: auto; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="geraet"><canvas id="c" width="800" height="480"></canvas></div>
+  <div class="leiste">
+    <span>Gerät <b id="dev"></b></span>
+    <label>Seite <select id="page">
+      <option value="">Rotation wie am Gerät</option>
+      <option value="adsb">ADS-B</option>
+      <option value="weather">Wetter</option>
+    </select></label>
+    <label>Neu laden alle <select id="takt">
+      <option value="10">10 s (Demo)</option>
+      <option value="20" selected>20 s</option>
+      <option value="30">30 s</option>
+      <option value="60">60 s (wie am Netzteil)</option>
+    </select></label>
+    <button id="jetzt">Jetzt</button>
+    <span class="rechts" id="info">verbinde …</span>
+  </div>
+</div>
+<script>
+const dev = location.pathname.split("/")[2] || "michael";
+document.getElementById("dev").textContent = dev;
+const cv = document.getElementById("c"), ctx = cv.getContext("2d");
+const PAPIER = [230, 228, 221], TINTE = [28, 28, 30];   // Farben eines echten E-Paper-Panels
+let letztes = "", timer = null, naechster = 0;
+
+function malen(bits) {
+  const im = ctx.createImageData(800, 480);
+  for (let i = 0; i < bits.length; i++) {
+    const c = bits[i] > 127 ? PAPIER : TINTE;
+    im.data.set([c[0], c[1], c[2], 255], i * 4);
+  }
+  ctx.putImageData(im, 0, 0);
+}
+
+// Teil-Aktualisierung wie beim Panel: nur geänderte Kacheln blinken kurz, der Rest bleibt stehen.
+// Alle VOLL_ALLE Wechsel ein voller Neuaufbau, damit sich keine Geisterbilder ansammeln.
+const KACHEL = 16, VOLL_ALLE = 30;
+let wechsel = 0, alt = null;
+function kacheln(a, b) {
+  const out = [];
+  for (let ty = 0; ty < 480; ty += KACHEL) for (let tx = 0; tx < 800; tx += KACHEL) {
+    let diff = false;
+    for (let y = ty; y < ty + KACHEL && !diff; y++) for (let x = tx; x < tx + KACHEL; x++)
+      if (a[y * 800 + x] !== b[y * 800 + x]) { diff = true; break; }
+    if (diff) out.push([tx, ty]);
+  }
+  return out;
+}
+function teil(bits, liste) {
+  ctx.fillStyle = `rgb(${TINTE})`;
+  liste.forEach(([x, y]) => ctx.fillRect(x, y, KACHEL, KACHEL));
+  setTimeout(() => malen(bits), 180);
+}
+function flackern(bits) {   // voller Bildwechsel: schwarz, weiss, neues Bild
+  const schritte = [() => { ctx.fillStyle = `rgb(${TINTE})`; ctx.fillRect(0, 0, 800, 480); },
+                    () => { ctx.fillStyle = `rgb(${PAPIER})`; ctx.fillRect(0, 0, 800, 480); },
+                    () => malen(bits)];
+  schritte.forEach((f, k) => setTimeout(f, k * 350));
+}
+function anzeigen(bits) {
+  if (!alt) { malen(bits); alt = bits; return "erstes Bild"; }
+  const liste = kacheln(alt, bits);
+  alt = bits;
+  if (!liste.length) return "keine Änderung";
+  wechsel++;
+  if (wechsel % VOLL_ALLE === 0) { flackern(bits); return "voller Neuaufbau"; }
+  teil(bits, liste);
+  return `Teil-Aktualisierung, ${Math.round(100 * liste.length / (50 * 30))} % der Fläche`;
+}
+
+async function laden() {
+  const seite = document.getElementById("page").value;
+  const takt = document.getElementById("takt").value;
+  const url = `/d/${dev}.png?epd=1&usb=1&cycle=${takt * 3}${seite ? "&page=" + seite : ""}&t=${Date.now()}`;
+  try {
+    const r = await fetch(url, { cache: "no-store" });
+    if (!r.ok) throw new Error(r.status);
+    const bmp = await createImageBitmap(await r.blob());
+    const tmp = new OffscreenCanvas(800, 480), tc = tmp.getContext("2d");
+    tc.drawImage(bmp, 0, 0);
+    const d = tc.getImageData(0, 0, 800, 480).data, bits = new Uint8Array(800 * 480);
+    for (let i = 0; i < bits.length; i++) bits[i] = d[i * 4];
+    const art = anzeigen(bits);
+    document.getElementById("info").textContent =
+      `Stand ${new Date().toLocaleTimeString("de-CH")}, ${art}`;
+  } catch (e) {
+    document.getElementById("info").textContent = "Server nicht erreichbar";
+  }
+  naechster = Date.now() + document.getElementById("takt").value * 1000;
+}
+
+function planen() { clearInterval(timer); timer = setInterval(() => { if (Date.now() >= naechster) laden(); }, 500); }
+document.getElementById("jetzt").onclick = laden;
+document.getElementById("page").onchange = laden;
+document.getElementById("takt").onchange = () => { naechster = 0; };
+laden(); planen();
+</script>
+</body>
+</html>

@@ -1,0 +1,11 @@
+# Vorlage für cloudflared. einrichten.ps1 erzeugt daraus config.yml (nicht im Repo).
+tunnel: TUNNEL_ID
+credentials-file: CREDENTIALS_PFAD
+
+ingress:
+  # Nur die Wege, die ein Gerät braucht. Der Server prüft dort zusätzlich den Geräteschlüssel.
+  - hostname: HOSTNAME
+    path: ^/(d|api/state|api/control)/
+    service: http://localhost:8090
+  # Alles andere (Steuerseite, Simulator, Konfiguration) ist von aussen gar nicht erreichbar.
+  - service: http_status:404

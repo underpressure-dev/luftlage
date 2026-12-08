@@ -1,0 +1,95 @@
+{
+  "defaults": {
+    "pages": [
+      "adsb",
+      "weather",
+      "tag"
+    ],
+    "interval_usb_s": 60,
+    "interval_battery_s": 900,
+    "rotate_s": 60,
+    "adsb_source": "mix",
+    "adsb_local_url": "file:///L:/epaper-display/receiver/aircraft.json",
+    "adsb_radius_km": 60,
+    "map_radius_km": 40,
+    "map_rings_km": [
+      10,
+      25
+    ],
+    "adsb_military_priority": false,
+    "military_hex": [],
+    "military_types": [],
+    "pinned_page": "",
+    "rotate_180": false,
+    "black_is_one": false,
+    "betrieb": "auto"
+  },
+  "devices": {
+    "michael": {
+      "name": "Michael",
+      "place_name": "Kriens",
+      "lat": 47.0,
+      "lon": 8.25,
+      "adsb_military_priority": false,
+      "military_types": [
+        "PC21",
+        "PC7",
+        "F18H",
+        "F5",
+        "F35"
+      ],
+      "pages": [
+        "adsb",
+        "weather",
+        "tag"
+      ],
+      "pinned_page": "",
+      "adsb_source": "mix",
+      "map_radius_km": 60,
+      "interval_usb_s": 30,
+      "interval_battery_s": 300,
+      "rotate_s": 30,
+      "betrieb": "netz"
+    },
+    "papa": {
+      "name": "Papa",
+      "place_name": "Auggen",
+      "lat": 47.8,
+      "lon": 7.5,
+      "pages": [
+        "weather",
+        "adsb",
+        "tag"
+      ],
+      "ortsnamen": true,
+      "sprueche": "rentner",
+      "feiertage": "BW",
+      "hoehenton": 0.22,
+      "betrieb": "netz"
+    },
+    "kommandant": {
+      "name": "Kommandant",
+      "place_name": "Emmen",
+      "lat": 47.0,
+      "lon": 8.25,
+      "adsb_military_priority": false,
+      "military_types": [
+        "PC21",
+        "PC7",
+        "F18H",
+        "F5",
+        "F35"
+      ],
+      "pages": [
+        "adsb",
+        "weather",
+        "tag"
+      ],
+      "betrieb": "netz",
+      "einheiten": "luftfahrt"
+    }
+  },
+  "aliase": {
+    "michaeltablet": "michael"
+  }
+}

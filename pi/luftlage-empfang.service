@@ -1,0 +1,16 @@
+[Unit]
+Description=Luftlage: ADS-B-Empfang mit dem RTL-SDR
+After=network.target
+
+[Service]
+User=__NUTZER__
+WorkingDirectory=/opt/luftlage/receiver
+ExecStart=/usr/bin/python3 -u live.py /run/luftlage/aircraft.json
+RuntimeDirectory=luftlage
+RuntimeDirectoryPreserve=yes
+Restart=always
+RestartSec=10
+Nice=-5
+
+[Install]
+WantedBy=multi-user.target

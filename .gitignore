@@ -1,0 +1,52 @@
+secrets.h
+__pycache__/
+*.pyc
+config.json.tmp
+
+# 3D-Modelle aus FlightGear (GPLv2+), nicht ins Repo
+server/modelle/roh/
+
+# Geräteschlüssel für den Zugriff von aussen
+server/schluessel.json
+server/ortung_k.json
+server/ereignisse.json
+server/boden.json
+server/tunnel/config.yml
+server/geheim.json
+server/dabs/
+server/iss_tle.txt
+server/karte/radar_farben.csv
+server/flugdienst.json
+
+# Firmware: WLAN-Zugang und Schlüssel
+firmware/**/config.h
+
+# aus FlightGear-Modellen abgeleitet (GPLv2+), nicht ins Repo
+server/modelle/fertig/
+server/modelle/vorschau*.png
+
+# Laufdaten und Testbilder
+receiver/*.png
+receiver/aircraft.json
+receiver/live.log
+*.tmp
+
+# gross oder abgeleitet: wird von den Skripten neu erzeugt
+staender/staender_relief.stl
+server/karte/*_teil.npz
+server/karte/*_vor_nord.npz
+*.log
+# Gehäusemodell des Herstellers (fremde Datei, Lizenz unklar)
+staender/original.step
+server/aktivitaet.json
+server/flugwege.npz
+server/ortung_sektoren.json
+
+# Firmware je Gerät für das Update per WLAN (enthält den Geräteschlüssel)
+server/firmware/
+server/geraete_status.json
+server/geraete_status.json.tmp
+server/daten_roh/
+server/karte/icao_typen.json
+server/uebergabe.json
+server/sicherheitsnachweis.md

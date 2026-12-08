@@ -1,0 +1,12 @@
+[Unit]
+Description=Luftlage: SDR fürs Netz freigeben (rtl_tcp, z. B. für SDR++ auf dem Laptop)
+# Solange freigegeben, pausiert der eigene Empfang; die Displays laufen über die Netzdienste weiter
+Conflicts=luftlage-empfang.service
+
+[Service]
+User=__NUTZER__
+ExecStart=/usr/bin/rtl_tcp -a 0.0.0.0 -p 1234
+Restart=no
+
+[Install]
+WantedBy=multi-user.target
